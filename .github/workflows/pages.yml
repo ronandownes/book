@@ -67,8 +67,34 @@ jobs:
           grep -q '<objectives>' source/jc-number-sets.ptx
           grep -q '<objectives>' source/jc-number-representation.ptx
           grep -q '<objectives>' source/jc-algebra-language.ptx
+      - name: Reconstruct complete official geometry Appendix B
+        run: |
+          set -euo pipefail
+          python scripts/build_appendix_b_pretext.py
       - name: Build web textbook
         run: pretext build web
+      - name: Verify complete geometry appendix in built textbook
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          from lxml import etree, html
+          root=Path('output/web')
+          doc=etree.parse('source/appendix-b-geometry.ptx')
+          ids=set(doc.xpath('//@xml:id',namespaces={'xml':'http://www.w3.org/XML/1998/namespace'}))
+          pages=list(root.glob('geometry-app-b-*.html'))+[root/'geometry-appendix-b.html']
+          assert all(p.is_file() for p in pages)
+          rendered=set()
+          for p in pages:
+              h=html.fromstring(p.read_text(encoding='utf-8'))
+              rendered.update(h.xpath('//@id'))
+          required={f'geometry-app-b-definition-{i}' for i in range(1,47)} | {f'geometry-app-b-theorem-{i}' for i in range(1,22)} | {f'geometry-app-b-figure-{i}' for i in range(1,32)}
+          assert required <= ids, sorted(required-ids)
+          assert required <= rendered, sorted(required-rendered)
+          for i in range(1,32):
+              assert (root/'external'/'geometry-appendix-b'/f'figure-{i}.svg').is_file(), i
+          print('Verified complete geometry Appendix B in the actual web build')
+          PY
       - name: Apply Learning Intentions reading panels
         run: |
           set -euo pipefail
