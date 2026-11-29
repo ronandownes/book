@@ -138,6 +138,15 @@
 <statement><p>For the sequence <m>24,19,14,9,\ldots</m>, determine the signed common difference, boxed term zero and general term.</p></statement>
 <answer><p>The difference is <m>-5</m>. Therefore <m>T_0=24-(-5)=29</m> and <m>T_n=-5n+29</m>.</p></answer>
 </exercise>
+<assemblage xml:id="arithmetic-sequences-conclusion">
+<title>Conclusion — What have we learned?</title>
+<p>Learn this conclusion. Be ready to explain it aloud or in writing, without looking at the text. Understand each statement and be able to illustrate it with a sequence of your own.</p>
+<p>An arithmetic sequence is a sequence in which the difference between consecutive terms is constant. This constant is called the common difference. The difference is calculated by subtracting the earlier term from the later term, retaining the sign.</p>
+<p>Starting with the first term, we repeatedly add the common difference. The number of common differences added on lags behind the term position by one. To reach the nth term, we add the common difference n minus one times: the predecessor of the term index tells us how many additions are required.</p>
+<p>We can extend the sequence backwards by subtracting the common difference from the first term to obtain term zero. Starting from term zero, the number of common differences added on corresponds exactly to the term position. The first term is term zero plus the common difference. The second term is the first term plus the common difference.</p>
+<p>There is a linear relationship between term position and term value. The plotted terms lie on a straight line, although the sequence itself consists of discrete points. The common difference corresponds to the slope, and term zero corresponds to the vertical intercept. A positive common difference produces an increasing sequence, a negative common difference produces a decreasing sequence, and a zero common difference produces a constant sequence.</p>
+<p>For a decreasing sequence, the first negative term must have a negative value and its predecessor, if it is among the listed terms, must be non-negative. A sequence may pass from positive to negative without containing zero.</p>
+</assemblage>
 </section>
 <section xml:id="sequences-three-terms">
 <title>Three consecutive terms and the missing middle</title>
