@@ -2,7 +2,7 @@
 <chapter xml:id="lc-hl-calculus">
   <title>Calculus</title>
   <objectives><title>Learning Intentions</title><introduction><p>By the end of this chapter, you should be able to:</p></introduction><ol><li><p>Recognise a composite function and identify its component functions.</p></li><li><p>Differentiate composite functions using the chain rule.</p></li><li><p>Apply derivatives to rates of change, and connect these with earlier work on gradients.</p></li></ol></objectives>
-  <introduction><p>Higher Level builds on Ordinary Level differentiation. Before proceeding, recall the power rule and <xref ref="lc-ol-stationary-points"/>. This chapter begins with composite functions; further differentiation rules and integration will be developed in this strand.</p><p><em>Curriculum connection:</em> Leaving Certificate Mathematics, Strand 5, topic 5.2 Calculus: differentiation of compositions of functions. See the <url href="https://www.curriculumonline.ie/senior-cycle/senior-cycle-subjects/mathematics/" visual="official syllabus"/>.</p></introduction>
+  <introduction><p>Higher Level builds on Ordinary Level differentiation. Before proceeding, recall the power rule and <xref ref="lc-ol-stationary-points"/>. This chapter begins with composite functions; further differentiation rules and integration will be developed in this strand.</p></introduction>
   <section xml:id="lc-hl-composite-functions">
     <title>Composite Functions</title>
     <objectives><title>Learning Intentions</title><ol><li><p>Identify the inner and outer functions in a composite expression.</p></li><li><p>Express a composition using function notation.</p></li></ol></objectives>
