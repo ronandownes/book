@@ -78,6 +78,8 @@
     <part xml:id="part-jc-number">
       <title>JC · Number</title>
       <xi:include href="./jc-number-outcomes.ptx" />
+      <xi:include href="./jc-looking-at-numbers.ptx" />
+      <xi:include href="./jc-working-with-numbers.ptx" />
       <xi:include href="./jc-number-representation.ptx" />
       <xi:include href="./jc-number-operations.ptx" />
       <xi:include href="./jc-number-powers-roots.ptx" />
