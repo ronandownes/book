@@ -70,6 +70,7 @@ jobs:
       - name: Reconstruct complete official geometry Appendix B
         run: |
           set -euo pipefail
+          python -m pip install pymupdf==1.26.7
           python scripts/build_appendix_b_pretext.py
       - name: Build web textbook
         run: pretext build web
