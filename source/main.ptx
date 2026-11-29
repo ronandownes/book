@@ -14,13 +14,14 @@
       </titlepage>
 
       <preface xml:id="welcome">
-        <title>Welcome to Well Connected Maths</title>
+        <title>Preface</title>
         <p>Whether you're reading this or listening to it, you're very welcome.</p>
         <p><em>This book is different.</em> It's not like any maths book you've ever seen before. You're going to enjoy it.</p>
         <p>Want to use an app to understand something better or explore it more deeply? Just click. Want more practice? Just click.</p>
         <p>If you're having trouble with the reading, click to simplify the language or listen instead.</p>
         <p>Everything is at your fingertips — at the click of a mouse or the touch of a screen.</p>
         <p>Now, take out a pen and a piece of paper and get to work. Enjoy!</p>
+        <p>Click <em>Aa</em> at the top of any page to adjust the text size, line spacing or background. Click the reading icon to listen.</p>
       </preface>
 
       <preface xml:id="about-the-author">
@@ -457,7 +458,7 @@
         <caption>Unifying Strand: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="jc-official-unifying-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=jc&amp;strand=unifying" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 <section xml:id="jc-outcomes-number">
     <title>Number</title>
@@ -473,7 +474,7 @@
         <caption>Number: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="jc-official-number-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=jc&amp;strand=number" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 <section xml:id="jc-outcomes-geometry">
     <title>Geometry and Trigonometry</title>
@@ -489,7 +490,7 @@
         <caption>Geometry and Trigonometry: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="jc-official-geometry-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=jc&amp;strand=geometry" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 <section xml:id="jc-outcomes-algebra">
     <title>Algebra and Functions</title>
@@ -505,7 +506,7 @@
         <caption>Algebra and Functions: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="jc-official-algebra-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=jc&amp;strand=algebra" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 <section xml:id="jc-outcomes-statistics">
     <title>Statistics and Probability</title>
@@ -521,7 +522,7 @@
         <caption>Statistics and Probability: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="jc-official-statistics-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=jc&amp;strand=statistics" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 </appendix>
 
@@ -564,7 +565,7 @@
         <caption>Statistics and Probability: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="lc-official-statistics-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=lc&amp;strand=statistics" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 <section xml:id="lc-ol-outcomes-geometry">
     <title>Geometry and Trigonometry</title>
@@ -580,7 +581,7 @@
         <caption>Geometry and Trigonometry: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="lc-official-geometry-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=lc&amp;strand=geometry" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 <section xml:id="lc-ol-outcomes-number">
     <title>Number</title>
@@ -596,7 +597,7 @@
         <caption>Number: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="lc-official-number-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=lc&amp;strand=number" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 <section xml:id="lc-ol-outcomes-algebra">
     <title>Algebra</title>
@@ -612,7 +613,7 @@
         <caption>Algebra: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="lc-official-algebra-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=lc&amp;strand=algebra" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 <section xml:id="lc-ol-outcomes-functions">
     <title>Functions</title>
@@ -628,7 +629,7 @@
         <caption>Functions: NCCA source viewed through the accessible reader. The original PDF remains authoritative for mathematical notation and level distinctions.</caption>
         <interactive xml:id="lc-official-functions-interactive" iframe="https://ronandownes.github.io/book/syllabus/reader.html?course=lc&amp;strand=functions" width="100%" aspect="4:5"/>
       </figure>
-    </subsection
+    </subsection>
   </section>
 
   <section xml:id="lc-examinations-external-candidates">
