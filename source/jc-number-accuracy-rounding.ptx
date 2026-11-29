@@ -12,6 +12,13 @@
     <introduction><p>Measurements and calculations should be reported to a degree of accuracy appropriate to the context. Decimal places, significant figures and rounding describe different kinds of precision.</p></introduction>
     <p>Truncation discards digits beyond a specified place. Rounding selects the value to a specified precision using an agreed rule.</p>
   </section>
+  <section xml:id="accuracy-calculator-precision"><title>Calculator Precision</title>
+    <p><em>Literacy.</em> Decimal places count digits after the decimal point. Significant figures count from the first non-zero digit.</p>
+    <p>The Casio fx-83GT X and fx-83GT CW families generally display decimal results to up to ten significant figures and use fifteen digits for internal calculation. For a single calculation, the stated accuracy is generally within one unit of the tenth significant digit.</p>
+    <example><statement><p>How many significant figures and decimal places are shown in the calculator approximation <m>3.141592654</m> to <m>\pi</m>?</p></statement><solution><p>Ten significant figures and nine decimal places.</p></solution></example>
+    <p><em>Concept.</em> Why should we use the stored answer (Ans) in a subsequent calculation rather than re-entering an intermediate rounded value?</p>
+    <p>Sources: <url href="https://support.casio.com/global/en/calc/manual/fx-83GTCW_85GTCW_en/" visual="Casio CW user guide"/> and <url href="https://support.casio.com/global/en/calc/manual/fx-83GTX_85GTX_en/" visual="Casio X user guide"/>.</p>
+  </section>
   <section xml:id="accuracy-decimal-places"><title>Truncation as a Step in Rounding</title>
     <p><em>Heuristic.</em> Count the required decimal places. Mark the boundary with an upward-pointing arrow. Truncate mentally: identify the retained portion and the first discarded digit. If that digit is 0 to 4, leave the retained portion unchanged; if it is 5 to 9, increase its magnitude by one unit of the last retained place. For halfway cases, we round away from zero.</p>
     <p>For example, rounding <m>9.8763215</m> to two decimal places means identifying <m>9.87</m> and inspecting the next digit, 6. Add one hundredth to obtain <m>9.88</m>. Truncation is an intermediate step in the rounding heuristic, even when the question asks only for rounding.</p>
