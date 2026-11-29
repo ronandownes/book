@@ -122,13 +122,13 @@
     </example>
   </section>
   <section xml:id="af3-factorisation-revisit">
-<title>AF3-01: Revisit, Recognise, Reverse</title>
+<title>Revisit, Recognise, Reverse</title>
 <objectives><title>Learning Intentions</title><ol>
 <li><p>Recognise and use the sum-centre pattern.</p></li>
 <li><p>Recognise and use the product-plus-one centre pattern.</p></li>
 <li><p>Write a factorisation as an identity and check it by expanding.</p></li>
 </ol></objectives>
-<paragraphs xml:id="af2-factorisation-signpost"><title>Curriculum signpost — AF2: Algebraic expressions</title><p><em>Interpret, substitute, understand equality.</em> Return to familiar expressions with a new purpose. Recognise the coefficients, check selected numerical values and explain why the factorised expression is equal to the original for every permitted input. AF3 concerns the transformation itself; AF7 provides a graphical connection.</p><p>Revisit the <xref ref="af2-expansion-signpost" text="title"/> for the original curriculum connection.</p></paragraphs>
+<paragraphs xml:id="af2-factorisation-signpost"><title>Checking equivalence</title><p>Recognise the coefficients, check selected numerical values and explain why the factorised expression is equal to the original for every permitted input. Revisit <xref ref="af2-expansion-signpost" text="title"/> to connect expansion with factorisation.</p></paragraphs>
 <paragraphs xml:id="af3-revisit-learning-to-learn"><title>Learning to Learn — Working Backwards</title>
 <p>Factorisation is the inverse operation of expanding brackets. If we recognise a pattern when expanding brackets, we can use that pattern to reverse the operation. We begin with two special cases involving positive coefficients. Revisit <xref ref="af3-01-positive-factors-unit-factor"/> to see the original expansion using the inline, display and area-model representations.</p>
 </paragraphs>
