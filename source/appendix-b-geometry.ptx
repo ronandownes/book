@@ -1,87 +1,140 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="geometry-appendix-b">
-  <title>Geometry for Post-primary School Mathematics</title>
-  <introduction>
-    <p>This reference is being rebuilt as native mathematical markup, with individual definitions, axioms, theorems, proofs and diagrams. The source numbering follows <url href="https://curriculumonline.ie/getmedia/ed7de7ab-2376-44f0-9c7c-b511e470c0a7/Appendix_B_English.pdf" visual="Geometry for Post-primary School Mathematics (NCCA, Appendix B)"/>. The official document remains the authority for exact wording and syllabus requirements.</p>
-    <p><em>Reconstruction status:</em> the opening theory, length, angles and degree measurement are available below, including the first theorem and its proof. The remaining material is not yet transcribed. Full-page facsimiles are deliberately excluded from this semantic edition.</p>
-  </introduction>
-
-  <section xml:id="geometry-app-b-terms">
-    <title>Starting concepts and terminology</title>
-    <p>Some concepts are taken as starting points rather than formally defined in terms of simpler geometric concepts. Appendix B identifies nine undefined terms: angle, degree, length, line, plane, point, ray, real number and set. An <term>axiom</term><idx>axiom</idx> is a starting assumption, whereas a <term>theorem</term><idx>theorem</idx> is established by deductive reasoning.</p>
-    <p>A definition fixes the meaning of a term. A proof uses accepted assumptions and previously established results. A drawing can help us understand the argument, but measuring a drawing is not a substitute for proof.</p>
-  </section>
-  <section xml:id="geometry-app-b-theory">
-    <title>The Theory</title>
-    <p>Line is short for straight line. Take a fixed plane, once and for all, and consider just lines that lie in it. The plane and the lines are sets of points. Each line is a subset of the plane, i.e. each element of a line is a point of the plane. Each line is endless, extending forever in both directions. Each line has infinitely-many points. The points on a line can be taken to be ordered along the line in a natural way. As a consequence, given any three distinct points on a line, exactly one of them lies between the other two. Points that are not on a given line can be said to be on one or other side of the line. The sides of a line are sometimes referred to as half-planes.</p>
-    <p>Notation 1. We denote points by roman capital letters A, B, C, etc., and lines by lower-case roman letters l, m, n, etc.</p>
-    <p>Axioms are statements we will accept as true.</p>
-    <axiom xml:id="geometry-app-b-axiom-1"><title>Axiom 1 (Two Points Axiom)</title><statement><p>There is exactly one line through any two given points. (We denote the line through A and B by AB.)</p></statement></axiom>
-    <definition xml:id="geometry-app-b-definition-1"><title>Definition 1</title><statement><p>The line segment [AB] is the part of the line AB between A and B (including the endpoints). The point A divides the line AB into two pieces, called rays. The point A lies between all points of one ray and all points of the other. We denote the ray that starts at A and passes through B by [AB. Rays are sometimes referred to as half-lines.</p></statement></definition>
-    <p>Three points usually determine three different lines.</p>
-    <definition xml:id="geometry-app-b-definition-2"><title>Definition 2</title><statement><p>If three or more points lie on a single line, we say they are collinear.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-3"><title>Definition 3</title><statement><p>Let A, B and C be points that are not collinear. The triangle ∆ABC is the piece of the plane enclosed by the three line segments [AB], [BC] and [CA]. The segments are called its sides, and the points are called its vertices (singular vertex).</p></statement></definition>
-  </section>
-  <section xml:id="geometry-app-b-length-distance"><title>Length and Distance</title>
-    <p>We denote the set of all real numbers by <m>\mathbb{R}</m>.</p>
-    <definition xml:id="geometry-app-b-definition-4"><title>Definition 4</title><statement><p>We denote the distance between the points A and B by <m>|AB|</m>. We define the length of the segment [AB] to be <m>|AB|</m>.</p></statement></definition>
-    <p>We often denote the lengths of the three sides of a triangle by <m>a</m>, <m>b</m>, and <m>c</m>. The usual thing for a triangle ∆ABC is to take <m>a=|BC|</m>, i.e. the length of the side opposite the vertex A, and similarly <m>b=|CA|</m> and <m>c=|AB|</m>.</p>
-    <axiom xml:id="geometry-app-b-axiom-2"><title>Axiom 2 (Ruler Axiom)</title><statement><p>The distance between points has the following properties:</p>
-      <ol>
-        <li><p>the distance <m>|AB|</m> is never negative;</p></li>
-        <li><p><m>|AB|=|BA|</m>;</p></li>
-        <li><p>if C lies on AB, between A and B, then <m>|AB|=|AC|+|CB|</m>;</p></li>
-        <li><p>(marking off a distance) given any ray from A, and given any real number <m>k\geq 0</m>, there is a unique point B on the ray whose distance from A is <m>k</m>.</p></li>
-      </ol></statement></axiom>
-    <definition xml:id="geometry-app-b-definition-5"><title>Definition 5</title><statement><p>The midpoint of the segment [AB] is the point M of the segment with <m>|AM|=|MB|=\frac{|AB|}{2}</m>.</p></statement></definition>
-  </section>
-  <section xml:id="geometry-app-b-angles"><title>Angles</title>
-    <definition xml:id="geometry-app-b-definition-6"><title>Definition 6</title><statement><p>A subset of the plane is convex if it contains the whole segment that connects any two of its points.</p></statement></definition>
-    <p>For example, one side of any line is a convex set, and triangles are convex sets.</p>
-    <p>We do not define the term angle formally. Instead we say: There are things called angles. To each angle is associated:</p>
-    <ol><li><p>a unique point A, called its vertex;</p></li>
-    <li><p>two rays [AB and [AC, both starting at the vertex, and called the arms of the angle;</p></li>
-    <li><p>a piece of the plane called the inside of the angle.</p></li></ol>
-    <p>An angle is either a null angle, an ordinary angle, a straight angle, a reflex angle or a full angle. Unless otherwise specified, you may take it that any angle we talk about is an ordinary angle.</p>
-    <definition xml:id="geometry-app-b-definition-7"><title>Definition 7</title><statement><p>An angle is a null angle if its arms coincide with one another and its inside is the empty set.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-8"><title>Definition 8</title><statement><p>An angle is an ordinary angle if its arms are not on one line, and its inside is a convex set.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-9"><title>Definition 9</title><statement><p>An angle is a straight angle if its arms are the two halves of one line, and its inside is one of the sides of that line.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-10"><title>Definition 10</title><statement><p>An angle is a reflex angle if its arms are not on one line, and its inside is not a convex set.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-11"><title>Definition 11</title><statement><p>An angle is a full angle if its arms coincide with one another and its inside is the rest of the plane.</p></statement></definition>
-      <definition xml:id="geometry-app-b-definition-12"><title>Definition 12 — Angle notation</title><statement><p>For non-collinear points <m>A,B,C</m>, the ordinary angle formed by rays from <m>A</m> through <m>B</m> and <m>C</m> is denoted by <m>\angle BAC</m> or <m>\angle CAB</m>. The middle letter is the vertex. The same notation is used for a straight angle when <m>A</m> lies between <m>B</m> and <m>C</m>. Greek letters may also name angles.</p></statement></definition>
-  </section>
-  <section xml:id="geometry-app-b-degrees"><title>Degrees</title>
-    <p>Use <m>|\angle BAC|</m> for the numerical degree measure of an angle. Distinguish the angle itself from its measure.</p>
-    <axiom xml:id="geometry-app-b-axiom-3"><title>Axiom 3 — Protractor Axiom</title><statement><p>Angle measures lie between <m>0^\circ</m> and <m>360^\circ</m>, with ordinary angles strictly between <m>0^\circ</m> and <m>180^\circ</m>. A straight angle measures <m>180^\circ</m>. Given a ray and an ordinary angle measure, a unique ray on each side of the associated line forms that angle. When <m>D</m> lies inside the ordinary angle <m>\angle BAC</m>,</p><me>|\angle BAC|=|\angle BAD|+|\angle DAC|.</me></statement></axiom>
-    <p>A null angle measures <m>0^\circ</m>, a full angle <m>360^\circ</m>, and the reflex angle associated with an ordinary angle of measure <m>\theta</m> measures <m>360^\circ-\theta</m>.</p>
-    <definition xml:id="geometry-app-b-definition-13"><title>Definition 13 — Angle bisector</title><statement><p>The ray from <m>A</m> through <m>D</m> bisects <m>\angle BAC</m> when it divides the angle into two equal parts:</p><me>|\angle BAD|=|\angle DAC|=\frac{|\angle BAC|}{2}.</me></statement></definition>
-    <definition xml:id="geometry-app-b-definition-14"><title>Definition 14 — Right angle</title><statement><p>A right angle has measure <m>90^\circ</m>.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-15"><title>Definition 15 — Acute and obtuse angles</title><statement><p>An ordinary angle is acute when its measure is less than <m>90^\circ</m>, and obtuse when its measure is greater than <m>90^\circ</m>.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-16"><title>Definition 16 — Supplementary angles</title><statement><p>When <m>\angle BAC</m> is straight and <m>D</m> is not on line <m>BC</m>, the angles <m>\angle BAD</m> and <m>\angle DAC</m> are supplementary: their measures add to <m>180^\circ</m>.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-17"><title>Definition 17 — Perpendicular lines</title><statement><p>Two intersecting lines are perpendicular if they form a right angle at their point of intersection.</p></statement></definition>
-    <definition xml:id="geometry-app-b-definition-18"><title>Definition 18 — Vertically opposite angles</title><statement><p>Suppose two lines <m>BC</m> and <m>DE</m> meet at <m>A</m>, with <m>A</m> between <m>B</m> and <m>C</m> and between <m>D</m> and <m>E</m>. The angles <m>\angle BAD</m> and <m>\angle CAE</m> are vertically opposite.</p></statement></definition>
-    <figure xml:id="geometry-app-b-figure-1"><caption>Two intersecting lines: vertically opposite angles.</caption>
-      <image width="65%"><description>Lines BC and DE intersect at A. B lies to the left, C to the right, D above right and E below left. The opposing angles BAD and CAE are marked with equal arcs.</description><latex-image-code><![CDATA[
-\begin{tikzpicture}[scale=0.9]
-\coordinate (A) at (0,0);
-\coordinate (B) at (-3,0);
-\coordinate (C) at (3,0);
-\coordinate (D) at (2,1.5);
-\coordinate (E) at (-2,-1.5);
-\draw[thick] (B)--(C);
-\draw[thick] (D)--(E);
-\draw (0.65,0) arc[start angle=0,end angle=-143.13,radius=0.65];
-\draw (-0.65,0) arc[start angle=180,end angle=36.87,radius=0.65];
-\fill (A) circle (1.4pt);
-\node[below right] at (A) {$A$};
-\node[left] at (B) {$B$};
-\node[right] at (C) {$C$};
-\node[above right] at (D) {$D$};
-\node[below left] at (E) {$E$};
-\end{tikzpicture}
-]]></latex-image-code></image>
-    </figure>
-    <theorem xml:id="geometry-app-b-theorem-1"><title>Theorem 1 — Vertically opposite angles</title><statement><p>Vertically opposite angles are equal in measure.</p></statement><proof><p>In <xref ref="geometry-app-b-figure-1"/>, use the straight angles on lines <m>BC</m> and <m>DE</m> and the angle-addition property of <xref ref="geometry-app-b-axiom-3" text="title"/>.</p><md><mrow>|\angle BAD|+|\angle BAE|&amp;=180^\circ,</mrow><mrow>|\angle CAE|+|\angle BAE|&amp;=180^\circ.</mrow></md><p>Subtracting the common angle measure gives</p><me>|\angle BAD|=|\angle CAE|.</me><p>The same reasoning applies to the other pair of vertically opposite angles.</p></proof></theorem>
-    <definition xml:id="geometry-app-b-definition-19"><title>Definition 19 — Congruent triangles</title><statement><p>Two triangles are congruent when their corresponding side lengths and corresponding angle measures are equal. The order of the vertex names identifies the correspondence.</p></statement></definition>
-  </section>
+<title>Geometry for Post-primary School Mathematics</title>
+<introduction>
+<p>Updated for the 2018 Junior Cycle Mathematics Specification</p>
+<p><url href="https://curriculumonline.ie/getmedia/ed7de7ab-2376-44f0-9c7c-b511e470c0a7/Appendix_B_English.pdf" visual="Complete official geometry reference (NCCA PDF)"/>. The native transcription below currently extends through Section 6.4; the linked official document contains the complete theory, constructions and syllabus summaries.</p>
+<paragraphs xml:id="geometry-app-b-contents"><title>Contents</title>
+<p>1. <xref ref="geometry-app-b-introduction" text="custom">Introduction</xref></p>
+<p>2. <xref ref="geometry-app-b-system" text="custom">The system of geometry used for the purposes of formal proofs</xref></p>
+<p>3. <xref ref="geometry-app-b-guiding-principles" text="custom">Guiding Principles</xref></p>
+<p>4. <xref ref="geometry-app-b-outline" text="custom">Outline of the Level 2 Account</xref></p>
+<p>5. <xref ref="geometry-app-b-terms" text="custom">Terms</xref></p>
+<p>6. <xref ref="geometry-app-b-theory" text="custom">The Theory</xref></p>
+<p>6.1 <xref ref="geometry-app-b-length-distance" text="custom">Length and Distance</xref></p>
+<p>6.2 <xref ref="geometry-app-b-angles" text="custom">Angles</xref></p>
+<p>6.3 <xref ref="geometry-app-b-degrees" text="custom">Degrees</xref></p>
+<p>6.4 <xref ref="geometry-app-b-congruent-triangles" text="custom">Congruent Triangles</xref></p>
+</paragraphs>
+</introduction>
+<section xml:id="geometry-app-b-introduction"><title>Introduction</title>
+<p>The Junior Certificate and Leaving Certificate mathematics course committees of the National Council for Curriculum and Assessment (NCCA) accepted the recommendation contained in the paper [4] to base the logical structure of post-primary school geometry on the level 1 account in Professor Barry’s book [1].</p>
+<p>To quote from [4]: We distinguish three levels:</p>
+<p><em>Level 1:</em> The fully-rigorous level, likely to be intelligible only to professional mathematicians and advanced third- and fourth-level students.</p>
+<p><em>Level 2:</em> The semiformal level, suitable for digestion by many students from (roughly) the age of 14 and upwards.</p>
+<p><em>Level 3:</em> The informal level, suitable for younger children.</p>
+<p>This document sets out the agreed geometry for post-primary schools. It has been updated to reflect the changes to the study of geometry introduced in the 2018 Junior Cycle Mathematics specification. Readers should refer to the Junior Cycle Mathematics specification and the Leaving Certificate Mathematics syllabus document for the expected learning outcomes at each level. A summary of the corresponding content is given in sections 9–13 of this document.</p>
+</section>
+<section xml:id="geometry-app-b-system"><title>The system of geometry used for the purposes of formal proofs</title>
+<p>In the following, Geometry refers to plane geometry.</p>
+<p>There are many formal presentations of geometry in existence, each with its own set of axioms and primitive concepts. What constitutes a valid proof in the context of one system might therefore not be valid in the context of another. Given that students will be expected to present formal proofs in the examinations, it is therefore necessary to specify the system of geometry that is to form the context for such proofs.</p>
+<p>The formal underpinning for the system of geometry on the Junior and Leaving Certificate courses is that described by Prof. Patrick D. Barry in [1]. A properly formal presentation of such a system has the serious disadvantage that it is not readily accessible to students at this level. Accordingly, what is presented below is a necessarily simplified version that treats many concepts far more loosely than a truly formal presentation would demand. Any readers who wish to rectify this deficiency are referred to [1] for a proper scholarly treatment of the material.</p>
+<p>Barry’s system has the primitive undefined terms <em>plane, point, line,</em> <m>&lt;_l</m> (precedes on a line), <em>(open) half-plane, distance,</em> and <em>degree-measure,</em> and seven axioms: <m>A_1</m>: about incidence, <m>A_2</m>: about order on lines, <m>A_3</m>: about how lines separate the plane, <m>A_4</m>: about distance, <m>A_5</m>: about degree measure, <m>A_6</m>: about congruence of triangles, <m>A_7</m>: about parallels.</p>
+</section>
+<section xml:id="geometry-app-b-guiding-principles"><title>Guiding Principles</title>
+<p>In constructing a level 2 account, we respect the principles about the relationship between the levels laid down in [4, Section 2].</p>
+<p>The choice of material to study should be guided by applications (inside and outside Mathematics proper).</p>
+<p>The most important reason to study synthetic geometry is to prepare the ground logically for the development of trigonometry, coordinate geometry, and vectors, which in turn have myriad applications.</p>
+<p>We aim to keep the account as simple as possible.</p>
+<p>We also take it as desirable that the official Irish syllabus should avoid imposing terminology that is nonstandard in international practice, or is used in a nonstandard way.</p>
+<p>No proof should be allowed at level 2 that cannot be expanded to a complete rigorous proof at level 1, or that uses axioms or theorems that come later in the logical sequence. We aim to supply adequate proofs for all the theorems, but do not propose that only those proofs will be acceptable. It should be open to teachers and students to think about other ways to prove the results, provided they are correct and fit within the logical framework. Indeed, such activity is to be encouraged. Naturally, teachers and students will need some assurance that such variant proofs will be acceptable if presented in examination. We suggest that the discoverer of a new proof should discuss it with students and colleagues, and (if in any doubt) should refer it to the National Council for Curriculum and Assessment and/or the State Examinations Commission.</p>
+<p>It may be helpful to note the following non-exhaustive list of salient differences between Barry’s treatment and our less formal presentation.</p>
+<ul><li><p>Whereas we may use set notation and we expect students to understand the conceptualisation of geometry in terms of sets, we more often use the language that is common when discussing geometry informally, such as “the point is/lies on the line”, “the line passes through the point”, etc.</p></li>
+<li><p>We accept and use a much lesser degree of precision in language and notation (as is apparent from some of the other items on this list).</p></li>
+<li><p>We state five explicit axioms, employing more informal language than Barry’s, and we do not explicitly state axioms corresponding to Axioms A2 and A3 – instead we make statements without fanfare in the text.</p></li>
+<li><p>We accept a much looser understanding of what constitutes an angle, making no reference to angle-supports. We do not define the term angle. We mention reflex angles from the beginning (but make no use of them until we come to angles in circles), and quietly assume (when the time comes) that axioms that are presented by Barry in the context of wedge-angles apply also in the naturally corresponding way to reflex angles.</p></li>
+<li><p>When naming an angle, it is always assumed that the non-reflex angle is being referred to, unless the word “reflex” precedes or follows.</p></li>
+<li><p>We make no reference to results such as Pasch’s property and the “crossbar theorem”. (That is, we do not expect students to consider the necessity to prove such results or to have them given as axioms.)</p></li>
+<li><p>We refer to “the number of degrees” in an angle, whereas Barry treats this more correctly as “the degree-measure” of an angle.</p></li>
+<li><p>We take it that the definitions of parallelism, perpendicularity and “sidedness” are readily extended from lines to half-lines and line segments. (Hence, for example, we may refer to the opposite sides of a particular quadrilateral as being parallel, meaning that the lines of which they are subsets are parallel).</p></li>
+<li><p>We do not refer explicitly to triangles being congruent “under the correspondence <m>(A,B,C)\to(D,E,F)</m>”, taking it instead that the correspondence is the one implied by the order in which the vertices are listed. That is, when we say “<m>\Delta ABC</m> is congruent to <m>\Delta DEF</m>” we mean, using Barry’s terminology, “Triangle [A,B,C] is congruent to triangle [D,E,F] under the correspondence <m>(A,B,C)\to(D,E,F)</m>”.</p></li>
+<li><p>We do not always retain the distinction in language between an angle and its measure, relying frequently instead on the context to make the meaning clear. However, we continue the practice of distinguishing notationally between the angle <m>\angle ABC</m> and the number <m>|\angle ABC|</m> of degrees in the angle<fn>In practice, the examiners do not penalise students who leave out the bars.</fn>. In the same spirit, we may refer to two angles being equal, or one being equal to the sum of two others, (when we should more precisely say that the two are equal in measure, or that the measure of one is equal to the sum of the measures of the other two). Similarly, with length, we may loosely say, for example: “opposite sides of a parallelogram are equal”, or refer to “a circle of radius <m>r</m>”. Where ambiguity does not arise, we may refer to angles using a single letter. That is, for example, if a diagram includes only two rays or segments from the point <m>A</m>, then the angle concerned may be referred to as <m>\angle A</m>.</p></li></ul>
+<p>Having pointed out these differences, it is perhaps worth mentioning some significant structural aspects of Barry’s geometry that are retained in our less formal version:</p>
+<ul><li><p>The primitive terms are almost the same, subject to the fact that their properties are conceived less formally. We treat angle as an extra undefined term.</p></li>
+<li><p>We assume that results are established in the same order as in Barry [1], up to minor local rearrangement. The exception to this is that we state all the axioms as soon as they are useful, and we bring the theorem on the angle-sum in a triangle forward to the earliest possible point (short of making it an axiom). This simplifies the proofs of a few theorems, at the expense of making it easy to see which results are theorems of so-called Neutral Geometry<fn>Geometry without the axiom of parallels. This is not a concern in secondary school.</fn>.</p></li>
+<li><p>Area is not taken to be a primitive term or a given property of regions. Rather, it is defined for triangles following the establishment of the requisite result that the products of the lengths of the sides of a triangle with their corresponding altitudes are equal, and then extended to convex quadrilaterals.</p></li>
+<li><p>Isometries or other transformations are not taken as primitive. Indeed, in our case, the treatment does not extend as far as defining them. Thus they can play no role in our proofs.</p></li></ul>
+</section>
+<section xml:id="geometry-app-b-outline"><title>Outline of the Level 2 Account</title>
+<p>We present the account by outlining:</p>
+<ol><li><p>A list ( Section 5), of the terminology for the geometrical concepts. Each term in a theory is either undefined or defined, or at least definable. There have to be some undefined terms. (In textbooks, the undefined terms will be introduced by descriptions, and some of the defined terms will be given explicit definitions, in language appropriate to the level. We assume that previous level 3 work will have laid a foundation that will allow students to understand the undefined terms. We do not give the explicit definitions of all the definable terms. Instead we rely on the student’s ordinary language, supplemented sometimes by informal remarks. For instance, we do not write out in cold blood the definition of the side opposite a given angle in a triangle, or the definition (in terms of set membership) of what it means to say that a line passes through a given point. The reason why some terms must be given explicit definitions is that there are alternatives, and the definition specifies the starting point; the alternative descriptions of the term are then obtained as theorems.</p></li>
+<li><p>A logical account (Section 6) of the synthetic geometry theory. All the material through to LC higher is presented. The individual syllabuses will identify the relevant content by referencing it by number (e.g. Theorems 1,2, 9).</p></li>
+<li><p>The geometrical constructions (Section 7) that will be studied. Again, the individual syllabuses will refer to the items on this list by number when specifying what is to be studied.</p></li>
+<li><p>Some guidance on teaching (Section 8).</p></li>
+<li><p>Syllabus content summaries for each of JC-OL, JC-HL, LC-FL, LC-OL, LC-HL.</p></li></ol>
+</section>
+<section xml:id="geometry-app-b-terms"><title>Terms</title>
+<p><em>Undefined Terms:</em> angle, degree, length, line, plane, point, ray, real number, set.</p>
+<p><em>Most important Defined Terms:</em> area, parallel lines, parallelogram, right angle, triangle, congruent triangles, similar triangles, tangent to a circle, area.</p>
+<p><em>Other Defined terms:</em> acute angle, alternate angles, angle bisector, arc, area of a disc, base and corresponding apex and height of triangle or parallelogram, chord, circle, circumcentre, circumcircle, circumference of a circle, circumradius, collinear points, concurrent lines, convex quadrilateral, corresponding angles, diameter, disc, distance, equilateral triangle, exterior angles of a triangle, full angle, hypotenuse, incentre, incircle, inradius, interior opposite angles, isosceles triangle, median lines, midpoint of a segment, null angle, obtuse angle, perpendicular bisector of a segment, perpendicular lines, point of contact of a tangent, polygon, quadrilateral, radius, ratio, rectangle, reflex angle ordinary angle, rhombus, right-angled triangle, scalene triangle, sector, segment, square, straight angle, subset, supplementary angles, transversal line, vertically-opposite angles.</p>
+<p><em>Definable terms used without explicit definition:</em> angles, adjacent sides, arms or sides of an angle, centre of a circle, endpoints of segment, equal angles, equal segments, line passes through point, opposite sides or angles of a quadrilateral, or vertices of triangles or quadrilaterals, point lies on line, side of a line, side of a polygon, the side opposite an angle of a triangle, vertex, vertices (of angle, triangle, polygon).</p>
+</section>
+<section xml:id="geometry-app-b-theory"><title>The Theory</title>
+<introduction>
+<p>Line<fn>Line is undefined.</fn> is short for straight line. Take a fixed plane<fn>Undefined term</fn>, once and for all, and consider just lines that lie in it. The plane and the lines are sets<fn>Undefined term</fn> of points<fn>Undefined term</fn>. Each line is a subset of the plane, i.e. each element of a line is a point of the plane. Each line is endless, extending forever in both directions. Each line has infinitely-many points. The points on a line can be taken to be ordered along the line in a natural way. As a consequence, given any three distinct points on a line, exactly one of them lies between the other two. Points that are not on a given line can be said to be on one or other side of the line. The sides of a line are sometimes referred to as half-planes.</p>
+<p><em>Notation 1.</em> We denote points by roman capital letters <m>A,B,C</m>, etc., and lines by lower-case roman letters <m>l,m,n</m>, etc.</p>
+<p>Axioms are statements we will accept as true<fn>An axiom is a statement accepted without proof, as a basis for argument. A theorem is a statement deduced from the axioms by logical argument.</fn>.</p>
+<paragraphs xml:id="geometry-app-b-axiom-1"><title>Axiom 1 (Two Points Axiom).</title><p>There is exactly one line through any two given points. (We denote the line through <m>A</m> and <m>B</m> by <m>AB</m>.)</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-1"><title>Definition 1.</title><p>The <term>line segment</term> <m>[AB]</m> is the part of the line <m>AB</m> between <m>A</m> and <m>B</m> (including the endpoints). The point <m>A</m> divides the line <m>AB</m> into two pieces, called <term>rays</term>. The point <m>A</m> lies between all points of one ray and all points of the other. We denote the ray that starts at <m>A</m> and passes through <m>B</m> by <m>[AB</m>. Rays are sometimes referred to as half-lines.</p></paragraphs>
+<p>Three points usually determine three different lines.</p>
+<paragraphs xml:id="geometry-app-b-definition-2"><title>Definition 2.</title><p>If three or more points lie on a single line, we say they are <term>collinear</term>.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-3"><title>Definition 3.</title><p>Let <m>A,B</m> and <m>C</m> be points that are not collinear. The <term>triangle</term> <m>\Delta ABC</m> is the piece of the plane enclosed by the three line segments <m>[AB]</m>, <m>[BC]</m> and <m>[CA]</m>. The segments are called its <term>sides</term>, and the points are called its <term>vertices</term> (singular <term>vertex</term>).</p></paragraphs>
+</introduction>
+<subsection xml:id="geometry-app-b-length-distance"><title>Length and Distance</title>
+<p>We denote the set of all real numbers<fn>Undefined term</fn> by <m>\mathbb{R}</m>.</p>
+<paragraphs xml:id="geometry-app-b-definition-4"><title>Definition 4.</title><p>We denote the distance<fn>Undefined term</fn> between the points <m>A</m> and <m>B</m> by <m>|AB|</m>. We define the <term>length</term> of the segment <m>[AB]</m> to be <m>|AB|</m>.</p></paragraphs>
+<p>We often denote the lengths of the three sides of a triangle by <m>a,b,</m> and <m>c</m>. The usual thing for a triangle <m>\Delta ABC</m> is to take <m>a=|BC|</m>, i.e. the length of the side opposite the vertex <m>A</m>, and similarly <m>b=|CA|</m> and <m>c=|AB|</m>.</p>
+<paragraphs xml:id="geometry-app-b-axiom-2"><title>Axiom 2 (Ruler Axiom).</title><p>The distance between points has the following properties:<fn>Teachers used to traditional treatments that follow Euclid closely should note that this axiom (and the later Protractor Axiom) guarantees the existence of various points (and lines) without appeal to postulates about constructions using straight-edge and compass. They are powerful axioms.</fn></p>
+<ol><li><p>the distance <m>|AB|</m> is never negative;</p></li>
+<li><p><m>|AB|=|BA|</m>;</p></li>
+<li><p>if <m>C</m> lies on <m>AB</m>, between <m>A</m> and <m>B</m>, then <m>|AB|=|AC|+|CB|</m>;</p></li>
+<li><p>(marking off a distance) given any ray from <m>A</m>, and given any real number <m>k\geq 0</m>, there is a unique point <m>B</m> on the ray whose distance from <m>A</m> is <m>k</m>.</p></li></ol>
+</paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-5"><title>Definition 5.</title><p>The <term>midpoint</term> of the segment <m>[AB]</m> is the point <m>M</m> of the segment with<fn>Students may notice that the first equality implies the second.</fn></p><me>|AM|=|MB|=\frac{|AB|}{2}.</me></paragraphs>
+</subsection>
+<subsection xml:id="geometry-app-b-angles"><title>Angles</title>
+<paragraphs xml:id="geometry-app-b-definition-6"><title>Definition 6.</title><p>A subset of the plane is <term>convex</term> if it contains the whole segment that connects any two of its points.</p></paragraphs>
+<p>For example, one side of any line is a convex set, and triangles are convex sets.</p>
+<p>We do not define the term <term>angle</term> formally. Instead we say: There are things called angles. To each angle is associated:</p>
+<ol><li><p>a unique point <m>A</m>, called its <term>vertex</term>;</p></li>
+<li><p>two rays <m>[AB</m> and <m>[AC</m>, both starting at the vertex, and called the <term>arms</term> of the angle;</p></li>
+<li><p>a piece of the plane called the <term>inside</term> of the angle.</p></li></ol>
+<p>An angle is either a null angle, an ordinary angle, a straight angle, a reflex angle or a full angle, Unless otherwise specified, you may take it that any angle we talk about is an ordinary angle.</p>
+<paragraphs xml:id="geometry-app-b-definition-7"><title>Definition 7.</title><p>An angle is a <term>null angle</term> if its arms coincide with one another and its inside is the empty set.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-8"><title>Definition 8.</title><p>An angle is an <term>ordinary angle</term> if its arms are not on one line, and its inside is a convex set.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-9"><title>Definition 9.</title><p>An angle is a <term>straight angle</term> if its arms are the two halves of one line, and its inside is one of the sides of that line.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-10"><title>Definition 10.</title><p>An angle is a <term>reflex angle</term> if its arms are not on one line, and its inside is not a convex set.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-11"><title>Definition 11.</title><p>An angle is a <term>full angle</term> if its arms coincide with one another and its inside is the rest of the plane.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-12"><title>Definition 12.</title><p>Suppose that <m>A,B,</m> and <m>C</m> are three noncollinear points. We denote the (ordinary) angle with arms <m>[AB</m> and <m>[AC</m> by <m>\angle BAC</m> (and also by <m>\angle CAB</m>). We shall also use the notation <m>\angle BAC</m> to refer to straight angles, where <m>A,B,C</m> are collinear, and <m>A</m> lies between <m>B</m> and <m>C</m> (either side could be the inside of this angle).</p><p>Sometimes we want to refer to an angle without naming points, and in that case we use lower-case Greek letters, <m>\alpha,\beta,\gamma</m>, etc.</p></paragraphs>
+</subsection>
+<subsection xml:id="geometry-app-b-degrees"><title>Degrees</title>
+<p><em>Notation 2.</em> We denote the number of degrees in an angle <m>\angle BAC</m> or <m>\alpha</m> by the symbol <m>|\angle BAC|</m>, or <m>|\angle\alpha|</m>, as the case may be.</p>
+<paragraphs xml:id="geometry-app-b-axiom-3"><title>Axiom 3 (Protractor Axiom).</title><p>The number of degrees in an angle (also known as its degree-measure) is always a number between <m>0^\circ</m> and <m>360^\circ</m>. The number of degrees of an ordinary angle is less than <m>180^\circ</m>. It has these properties:</p><ol><li><p>A straight angle has <m>180^\circ</m>.</p></li>
+<li><p>Given a ray <m>[AB</m>, and a number <m>d</m> between 0 and 180, there is exactly one ray from <m>A</m> on each side of the line <m>AB</m> that makes an (ordinary) angle having <m>d</m> degrees with the ray <m>[AB</m>.</p></li>
+<li><p>If <m>D</m> is a point inside an angle <m>\angle BAC</m>, then <m>|\angle BAC|=|\angle BAD|+|\angle DAC|.</m></p></li></ol></paragraphs>
+<p>Null angles are assigned <m>0^\circ</m>, full angles <m>360^\circ</m>, and reflex angles have more than <m>180^\circ</m>. To be more exact, if <m>A,B,</m> and <m>C</m> are noncollinear points, then the reflex angle “outside” the angle <m>\angle BAC</m> measures <m>360^\circ-|\angle BAC|</m>, in degrees.</p>
+<paragraphs xml:id="geometry-app-b-definition-13"><title>Definition 13.</title><p>The ray <m>[AD</m> is the <term>bisector</term> of the angle <m>\angle BAC</m> if</p><me>|\angle BAD|=|\angle DAC|=\frac{|\angle BAC|}{2}.</me></paragraphs>
+<p>We say that an angle is ‘an angle of’ (for instance) <m>45^\circ</m>, if it has 45 degrees in it.</p>
+<paragraphs xml:id="geometry-app-b-definition-14"><title>Definition 14.</title><p>A <term>right angle</term> is an angle of exactly <m>90^\circ</m>.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-15"><title>Definition 15.</title><p>An angle is <term>acute</term> if it has less than <m>90^\circ</m>, and <term>obtuse</term> if it has more than <m>90^\circ</m>.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-16"><title>Definition 16.</title><p>If <m>\angle BAC</m> is a straight angle, and <m>D</m> is off the line <m>BC</m>, then <m>\angle BAD</m> and <m>\angle DAC</m> are called <term>supplementary angles</term>. They add to <m>180^\circ</m>.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-17"><title>Definition 17.</title><p>When two lines <m>AB</m> and <m>AC</m> cross at a point <m>A</m>, they are <term>perpendicular</term> if <m>\angle BAC</m> is a right angle.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-18"><title>Definition 18.</title><p>Let <m>A</m> lie between <m>B</m> and <m>C</m> on the line <m>BC</m>, and also between <m>D</m> and <m>E</m> on the line <m>DE</m>. Then <m>\angle BAD</m> and <m>\angle CAE</m> are called <term>vertically-opposite angles</term>.</p></paragraphs>
+<image xml:id="geometry-app-b-figure-1" source="geometry-appendix-b/figure-1.svg" width="40%"><description>Lines BC and DE cross at A; B is upper left, D lower left, E upper right, and C lower right. The acute vertically opposite angles are marked.</description></image><p><em>Figure 1.</em></p>
+<paragraphs xml:id="geometry-app-b-theorem-1"><title>Theorem 1 (Vertically-opposite Angles).</title><p><em>Vertically opposite angles are equal in measure.</em></p><p><em>Proof.</em> See <xref ref="geometry-app-b-figure-1" text="custom">Figure 1</xref>. The idea is to add the same supplementary angles to both, getting <m>180^\circ</m>. In detail,</p><md><mrow>|\angle BAD|+|\angle BAE|&amp;=180^\circ,</mrow><mrow>|\angle CAE|+|\angle BAE|&amp;=180^\circ,</mrow></md><p>so subtracting gives:</p><md><mrow>|\angle BAD|-|\angle CAE|&amp;=0^\circ,</mrow><mrow>|\angle BAD|&amp;=|\angle CAE|.</mrow></md></paragraphs>
+</subsection>
+<subsection xml:id="geometry-app-b-congruent-triangles"><title>Congruent Triangles</title>
+<paragraphs xml:id="geometry-app-b-definition-19"><title>Definition 19.</title><p>Let <m>A,B,C</m> and <m>A',B',C'</m> be triples of non-collinear points. We say that the triangles <m>\Delta ABC</m> and <m>\Delta A'B'C'</m> are <term>congruent</term> if all the sides and angles of one are equal to the corresponding sides and angles of the other, i.e. <m>|AB|=|A'B'|</m>, <m>|BC|=|B'C'|</m>, <m>|CA|=|C'A'|</m>, <m>|\angle ABC|=|\angle A'B'C'|</m>, <m>|\angle BCA|=|\angle B'C'A'|</m>, and <m>|\angle CAB|=|\angle C'A'B'|</m>. See <xref ref="geometry-app-b-figure-2" text="custom">Figure 2</xref>.</p></paragraphs>
+<image xml:id="geometry-app-b-figure-2" source="geometry-appendix-b/figure-2.svg" width="50%"><description>Two congruent triangles ABC and A prime B prime C prime, drawn in different orientations, with corresponding vertices labelled.</description></image><p><em>Figure 2.</em></p>
+<p><em>Notation 3.</em> Usually, we abbreviate the names of the angles in a triangle, by labelling them by the names of the vertices. For instance, we write <m>\angle A</m> for <m>\angle CAB</m>.</p>
+<paragraphs xml:id="geometry-app-b-axiom-4"><title>Axiom 4 (SAS+ASA+SSS).</title>
+<p><em>If (1) <m>|AB|=|A'B'|</m>, <m>|AC|=|A'C'|</m> and <m>|\angle A|=|\angle A'|</m>,</em></p>
+<p>or</p><p><em>(2) <m>|BC|=|B'C'|</m>, <m>|\angle B|=|\angle B'|</m>, and <m>|\angle C|=|\angle C'|</m>,</em></p>
+<p>or</p><p><em>(3) <m>|AB|=|A'B'|</m>, <m>|BC|=|B'C'|</m>, and <m>|CA|=|C'A'|</m></em></p>
+<p><em>then the triangles <m>\Delta ABC</m> and <m>\Delta A'B'C'</m> are congruent.</em><fn>It would be possible to prove all the theorems using a weaker axiom (just SAS). We use this stronger version to shorten the course.</fn></p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-20"><title>Definition 20.</title><p>A triangle is called <term>right-angled</term> if one of its angles is a right angle. The other two angles then add to <m>90^\circ</m>, by Theorem 4, so are both acute angles. The side opposite the right angle is called the <term>hypotenuse</term>.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-definition-21"><title>Definition 21.</title><p>A triangle is called <term>isosceles</term> if two sides are equal<fn>The simple “equal” is preferred to “of equal length”</fn>. It is <term>equilateral</term> if all three sides are equal. It is <term>scalene</term> if no two sides are equal.</p></paragraphs>
+<paragraphs xml:id="geometry-app-b-theorem-2"><title>Theorem 2 (Isosceles Triangles).</title><p><em>(1) In an isosceles triangle the angles opposite the equal sides are equal.</em></p><p><em>(2) Conversely, If two angles are equal, then the triangle is isosceles.</em></p><p><em>Proof.</em> (1) Suppose the triangle <m>\Delta ABC</m> has <m>AB=AC</m> (as in <xref ref="geometry-app-b-figure-3" text="custom">Figure 3</xref>). Then</p><p><m>\Delta ABC</m> is congruent to <m>\Delta ACB</m> [SAS]</p><me>\therefore\angle B=\angle C.</me><image xml:id="geometry-app-b-figure-3" source="geometry-appendix-b/figure-3.svg" width="23%"><description>An isosceles triangle ABC with A at the apex, B at the lower left, C at the lower right, and equal-side double tick marks on AB and AC.</description></image><p><em>Figure 3.</em></p><p>(2) Suppose now that <m>\angle B=\angle C</m>. Then</p><p><m>\Delta ABC</m> is congruent to <m>\Delta ACB</m> [ASA]</p><p><m>\therefore |AB|=|AC|</m>, <m>\Delta ABC</m> is isosceles.</p><p><em>Acceptable Alternative Proof of (1).</em> Let <m>D</m> be the midpoint of <m>[BC]</m>, and use SSS to show that the triangles <m>\Delta ABD</m> and <m>\Delta ACD</m> are congruent. (This proof is more complicated, but has the advantage that it yields the extra information that the angles <m>\angle ADB</m> and <m>\angle ADC</m> are equal, and hence both are right angles (since they add to a straight angle)).</p></paragraphs>
+</subsection>
+</section>
 </appendix>
