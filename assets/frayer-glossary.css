@@ -46,3 +46,85 @@
 .glossary-die-grid span{display:flex;align-items:center;justify-content:center;aspect-ratio:1.35;border:2px solid #5c849f;border-radius:9px;background:#f2f8fc;font:bold 1.7rem system-ui,sans-serif}
 @media(max-width:620px){.glossary-shape-grid{grid-template-columns:1fr 1fr}.glossary-shape-grid figure:last-child{grid-column:1/-1;max-width:220px;justify-self:center}.glossary-simpson svg{max-height:210px}}
 @media print{.glossary-visual svg{max-height:200px}}
+
+/* Screen-first Frayer cards: use horizontal space before vertical space.
+   Keep text readable; preserve diagram geometry and allow a narrow-screen
+   fallback rather than clipping content or shrinking it beyond legibility. */
+@media screen {
+  .frayer-dialog {
+    box-sizing:border-box;
+    width:min(1360px,calc(100vw - 2rem));
+    max-width:none;
+    max-height:calc(100dvh - 1.5rem);
+    overflow-y:auto;
+    overscroll-behavior:contain;
+  }
+  .frayer-inner {
+    box-sizing:border-box;
+    padding:clamp(.85rem,1.8vw,1.5rem);
+    font-size:1rem;
+    line-height:1.4;
+  }
+  .frayer-top {gap:.5rem}
+  .frayer-close {flex:none;width:2rem;height:2rem;font-size:1.4rem}
+  .frayer-title {font-size:clamp(1.5rem,2.8vw,2.15rem);margin:.2rem 0 .65rem;line-height:1.15}
+  .frayer-definition {padding:.75rem .9rem;margin:0 0 .65rem}
+  .frayer-definition h3,.frayer-cell h3 {margin:0 0 .35rem}
+  .frayer-definition-content,.frayer-definition-content p {font-size:clamp(1rem,1.65vw,1.2rem);line-height:1.4}
+  .frayer-grid {gap:.65rem;align-items:stretch}
+  .frayer-cell {min-height:0;padding:.75rem .85rem}
+  .frayer-cell p,.frayer-cell .glossary-panel-content {font-size:1rem;line-height:1.4}
+  .frayer-cell .glossary-example-list {gap:.25rem;padding-left:1.15rem}
+  .frayer-cell .glossary-example-list li {font-size:1rem;line-height:1.4;overflow-wrap:break-word}
+  .glossary-visual {padding:.45rem;margin:0 0 .65rem;min-width:0}
+  .glossary-visual svg {width:100%;height:auto;max-height:min(26dvh,200px);object-fit:contain}
+  .glossary-visual figcaption {font-size:.9rem;line-height:1.35;margin:.2rem 0 0}
+  .glossary-venn {max-width:100%;margin:0 auto!important}
+  .glossary-shape-grid {gap:.35rem}
+  .glossary-shape-grid figure {padding:.25rem}
+  .glossary-shape-grid svg {max-height:min(18dvh,135px)}
+  .glossary-die-grid {grid-template-columns:repeat(6,minmax(0,1fr));gap:.35rem;max-width:420px;margin:.3rem auto}
+  .glossary-die-grid span {aspect-ratio:1;font-size:1.35rem}
+}
+@media screen and (min-width:800px) {
+  .frayer-inner {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:.6rem .8rem;
+    align-items:stretch;
+  }
+  .frayer-top,.frayer-title,.frayer-grid {grid-column:1/-1}
+  .frayer-title {margin:0}
+  .frayer-definition {grid-column:1/-1;margin:0;min-width:0}
+  .frayer-inner:has(.glossary-visual:not([hidden])) .frayer-definition {
+    grid-column:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  .frayer-inner:has(.glossary-visual:not([hidden])) .glossary-visual {
+    grid-column:2;
+    margin:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+  .frayer-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media screen and (min-width:1100px) {
+  .frayer-grid {grid-template-columns:1.1fr 1fr 1fr}
+}
+@media screen and (max-width:799px) {
+  .frayer-dialog {width:calc(100vw - 1rem)}
+  .frayer-title {text-align:left}
+  .frayer-grid {grid-template-columns:1fr}
+  .glossary-visual svg {max-height:25dvh}
+}
+@media screen and (max-height:650px) and (min-width:800px) {
+  .frayer-inner {padding:.65rem;gap:.35rem .6rem}
+  .frayer-title {font-size:1.6rem}
+  .frayer-definition,.frayer-cell {padding:.55rem .7rem}
+  .glossary-visual svg {max-height:20dvh}
+  .glossary-shape-grid svg {max-height:14dvh}
+  .frayer-cell .glossary-example-list {gap:.12rem}
+}
