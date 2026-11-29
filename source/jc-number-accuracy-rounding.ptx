@@ -12,6 +12,18 @@
     <introduction><p>Measurements and calculations should be reported to a degree of accuracy appropriate to the context. Decimal places, significant figures and rounding describe different kinds of precision.</p></introduction>
     <p>Truncation discards digits beyond a specified place. Rounding selects the value to a specified precision using an agreed rule.</p>
   </section>
+  <section xml:id="accuracy-decimal-places"><title>Truncation as a Step in Rounding</title>
+    <p><em>Heuristic.</em> Count the required decimal places. Mark the boundary with an upward-pointing arrow. Truncate mentally: identify the retained portion and the first discarded digit. If that digit is 0 to 4, leave the retained portion unchanged; if it is 5 to 9, increase its magnitude by one unit of the last retained place. For halfway cases, we round away from zero.</p>
+    <p>For example, rounding <m>9.8763215</m> to two decimal places means identifying <m>9.87</m> and inspecting the next digit, 6. Add one hundredth to obtain <m>9.88</m>. Truncation is an intermediate step in the rounding heuristic, even when the question asks only for rounding.</p>
+    <p>Keep the original calculated value for subsequent calculations. Round only when reporting an answer.</p>
+  </section>
+  <section xml:id="accuracy-rounding-with-carry"><title>Rounding with Carrying</title>
+    <p><em>Concept.</em> What happens when adding one unit to the last retained place causes a carry? The effect may extend across several digits, even across the decimal point.</p>
+    <example><statement><p>Round <m>9.9987</m> to two decimal places.</p></statement><solution><p>The retained portion is <m>9.99</m>. The next digit is 8, so add one hundredth:</p><me>9.99+0.01=10.00.</me><p>Retain both zeros to show two decimal places.</p></solution></example>
+    <example><statement><p>Round <m>99.9999</m> to two decimal places.</p></statement><solution><me>99.99+0.01=100.00.</me></solution></example>
+    <exercise><statement><p>Round each number to two decimal places: <m>9.9898</m>, <m>3.995</m>, <m>0.999</m>, <m>19.999</m>.</p></statement><answer><p><m>9.99</m>, <m>4.00</m>, <m>1.00</m>, <m>20.00</m>.</p></answer></exercise>
+    <p><url href="https://ronandownes.github.io/calculator/compare/#scientific" visual="Explore rounding on the calculator"/>.</p>
+  </section>
   <section xml:id="accuracy-standard-form-practice">
     <title>Worked Example and Practice</title>
     <example xml:id="example-accuracy-standard-form">
