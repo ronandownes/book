@@ -1,65 +1,134 @@
-"""Generate all Appendix B source pages as PreTeXt figure sections before the book build.
-
-The SVGs preserve original text and original diagrams. This is a source-page
-facsimile within PreTeXt, NOT yet a fully semantic per-theorem transcription.
+"""Build the complete Appendix B from the exact supplied 2018 source.
+Reflow ordinary text; preserve original vector figures and complex notation.
+Do not substitute another edition or silently drop numbered statements.
 """
 from pathlib import Path
 from urllib.request import Request, urlopen
-import fitz
-import xml.etree.ElementTree as ET
+from hashlib import sha256
+import fitz, re, sys, xml.etree.ElementTree as ET
 
-URL = "https://www.curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf"
-PDF = Path("assets/syllabus/JC_Mathematics_Specification.pdf")
-FIGURES = Path("assets/geometry-appendix-b")
-OUTPUT = Path("source/appendix-b-native")
-PDF.parent.mkdir(parents=True, exist_ok=True)
-FIGURES.mkdir(parents=True, exist_ok=True)
-OUTPUT.mkdir(parents=True, exist_ok=True)
+URL = 'https://curriculumonline.ie/getmedia/ed7de7ab-2376-44f0-9c7c-b511e470c0a7/Appendix_B_English.pdf'
+HASH = 'e9bb4bab1d96a980a9f99ed313db3ff6d5e0ca626efae67582fd0fffc2cbf7ba'
+source = Path(sys.argv[1]) if len(sys.argv)>1 else Path('assets/syllabus/Appendix_B_English.pdf')
+if not source.exists():
+    source.parent.mkdir(parents=True,exist_ok=True)
+    source.write_bytes(urlopen(Request(URL,headers={'User-Agent':'Well Connected Maths educational reference'}),timeout=90).read())
+assert sha256(source.read_bytes()).hexdigest()==HASH, 'Source PDF differs from supplied edition'
+doc=fitz.open(source)
+assert len(doc)==50
+out=Path('source/appendix-b-geometry.ptx'); assets=Path('assets/geometry-appendix-b'); assets.mkdir(parents=True,exist_ok=True); out.parent.mkdir(parents=True,exist_ok=True)
+xmlid='{http://www.w3.org/XML/1998/namespace}id'
+root=ET.Element('appendix',{xmlid:'geometry-appendix-b'}); ET.SubElement(root,'title').text='Geometry for Post-primary School Mathematics'
+intro=ET.SubElement(root,'introduction'); p=ET.SubElement(intro,'p');p.text='Updated for the 2018 Junior Cycle Mathematics Specification. '; ET.SubElement(p,'url',{'href':URL,'visual':'Official source PDF (NCCA)'});toc=ET.SubElement(intro,'paragraphs',{xmlid:'geometry-app-b-contents'});ET.SubElement(toc,'title').text='Contents'
+slugs={'1':'introduction','2':'system','3':'guiding-principles','4':'outline','5':'terms','6':'theory','6.1':'length-distance','6.2':'angles','6.3':'degrees','6.4':'congruent-triangles','6.5':'parallels','6.6':'perpendicular-lines','6.7':'quadrilaterals','6.8':'ratios-similarity','6.9':'pythagoras','6.10':'area','6.11':'circles','6.12':'special-triangle-points','7':'constructions','8':'teaching-approaches','9':'jcol','10':'jchl','11':'lcfl','12':'lcol','13':'lchl'}
+figures=set(); counts={}; serial=0; headings=[]; main=None; current=intro; block=None
 
-if not PDF.exists():
-    with urlopen(Request(URL, headers={"User-Agent": "Irish School Maths educational reference"}), timeout=120) as response:
-        PDF.write_bytes(response.read())
-doc = fitz.open(PDF)
-if len(doc) != 76 or "Geometry for" not in doc[26].get_text() or "Government of Ireland" not in doc[75].get_text():
-    raise SystemExit("Unexpected specification: stopping rather than publishing incorrect source")
+def norm(t):
+    return t.translate(str.maketrans({'ﬁ':'fi','ﬂ':'fl','ﬀ':'ff','ﬃ':'ffi','ﬄ':'ffl','\u00ad':''})).replace('◦','°')
+def plain(b):
+    return norm(' '.join(''.join(s['text'] for s in l['spans']).strip() for l in b['lines'])).strip()
+def target(): return block if block is not None else current
+def para(parent,t):
+    ET.SubElement(parent,'p').text=t
 
-# Pages are numbered as in the parent JC specification. Every page is included exactly once.
-groups = [
-    ("at-a-glance", "At a glance: definitions, axioms, theorems and corollaries", 27, 29),
-    ("introduction", "1 Introduction", 30, 30),
-    ("system-guiding-principles", "2–3 Formal system and guiding principles", 31, 33),
-    ("level-two-account", "4 Outline of the Level 2 Account", 34, 34),
-    ("terms", "5 Terms", 35, 35),
-    ("theory", "6 The Theory", 36, 36),
-    ("length-distance", "6.1 Length and Distance", 37, 37),
-    ("angles", "6.2 Angles", 38, 38),
-    ("degrees", "6.3 Degrees", 39, 39),
-    ("congruent-triangles", "6.4 Congruent Triangles", 40, 41),
-    ("parallels", "6.5 Parallels", 42, 48),
-    ("perpendicular-quadrilaterals", "6.6–6.7 Perpendicular Lines and Quadrilaterals", 49, 51),
-    ("ratios-similarity", "6.8 Ratios and Similarity", 52, 67),
-    ("constructions", "7 Constructions to Study", 68, 69),
-    ("teaching", "8 Teaching Approaches", 70, 71),
-    ("jcol", "9 JCOL Content", 72, 72),
-    ("jchl", "10 Additional Content for JCHL", 73, 73),
-    ("leaving-certificate", "11–13 Leaving Certificate geometry syllabus content", 74, 75),
-    ("copyright", "Source copyright information", 76, 76),
-]
-assert [n for _,_,a,b in groups for n in range(a,b+1)] == list(range(27,77))
+def svg(parent,page,rect,name,description,width=None,mask=None):
+    clip=fitz.Rect(rect)&page.rect
+    if clip.is_empty: raise ValueError(name)
+    temp=fitz.open();new=temp.new_page(width=clip.width,height=clip.height)
+    new.draw_rect(new.rect,fill=(1,1,1),color=None)
+    new.show_pdf_page(new.rect,doc,page.number,clip=clip)
+    if mask is not None:
+        rr=fitz.Rect(mask);rr-= (clip.x0,clip.y0,clip.x0,clip.y0)
+        new.draw_rect(rr,fill=(1,1,1),color=None,overlay=True)
+    (assets/(name+'.svg')).write_text(new.get_svg_image(text_as_path=True),encoding='utf8');temp.close()
+    sb=ET.SubElement(parent,'sidebyside',{'widths':width or str(min(100,max(12,round(clip.width/389*100))))+'%'})
+    im=ET.SubElement(sb,'image',{'source':'geometry-appendix-b/'+name+'.svg'}); ET.SubElement(im,'description').text=description
 
-for slug, title, first, last in groups:
-    root = ET.Element("section", {"{http://www.w3.org/XML/1998/namespace}id": "geometry-b-source-"+slug})
-    ET.SubElement(root, "title").text = title
-    for n in range(first, last+1):
-        page = doc[n-1]
-        svg = page.get_svg_image(text_as_path=False)
-        svgpath = FIGURES / f"official-page-{n}.svg"
-        svgpath.write_text(svg, encoding="utf-8")
-        figure = ET.SubElement(root, "figure", {"{http://www.w3.org/XML/1998/namespace}id": f"geometry-b-page-{n}"})
-        ET.SubElement(figure, "caption").text = f"Official Appendix B, source page {n}"
-        ET.SubElement(figure, "image", {"source": f"geometry-appendix-b/official-page-{n}.svg", "width": "100%"})
-    ET.ElementTree(root).write(OUTPUT / (slug+".ptx"), encoding="unicode", xml_declaration=True)
+def heading(number,title):
+    global main,current,block
+    slug=slugs.get(number,number.replace('.','-')); ident='geometry-app-b-'+slug
+    if '.' not in number:
+        main=ET.SubElement(root,'section',{xmlid:ident}); current=main
+    else:
+        if main is None:raise RuntimeError(number)
+        if not any(e.tag=='subsection' for e in main):
+            children=list(main)[1:]
+            if children:
+                lead=ET.Element('introduction'); main.insert(1,lead)
+                for c in children:main.remove(c);lead.append(c)
+        current=ET.SubElement(main,'subsection',{xmlid:ident})
+    ET.SubElement(current,'title').text=number+' '+title;headings.append((number,title,ident));block=None
 
-assert len(list(FIGURES.glob("official-page-*.svg"))) == 50
-assert len(list(OUTPUT.glob("*.ptx"))) == len(groups)
-print("Appendix B: generated 50 vector pages in",len(groups),"native PreTeXt sections")
+def cleaned(t):
+    t=re.sub(r'-\s+(?=[a-z])','-',t)
+    for a,b in (('commit-tees','committees'),('Certifi-cate','Certificate'),('Profes-sor','Professor'),('ac-cepted','accepted'),('Isosce-les','Isosceles'),('Pythago-ras','Pythagoras'),('The-orem','Theorem'),('Theo-rem','Theorem'),('an-gles','angles'),('circumfer-ence','circumference'),('com-plete','complete'),('con-tact','contact'),('cor-respondence','correspondence'),('corol-lary','corollary'),('de-finable','definable'),('dif-ferences','differences'),('equilat-eral','equilateral'),('foun-dation','foundation'),('hy-potenuse','hypotenuse'),('in-centre','incentre'),('num-ber','number'),('paral-lel','parallel'),('per-pendicular','perpendicular'),('pre-scribed','prescribed'),('pre-sented','presented'),('pro-gramme','programme'),('prop-erties','properties'),('pur-poses','purposes'),('quadri-lateral','quadrilateral'),('reg-ular','regular'),('rela-tionship','relationship'),('sev-eral','several'),('sid-edness','sidedness'),('stu-dents','students'),('supplemen-tary','supplementary'),('syl-labuses','syllabuses'),('touch-ing','touching'),('transver-sal','transversal'),('tri-angle','triangle'),('trian-gles','triangles')):
+        t=t.replace(a,b)
+    return t
+
+def body_group(page,group):
+    global block,serial
+    t=' '.join(plain(b) for b in group); t=cleaned(t)
+    if not t:return
+    if any(ord(c)<32 for c in t):risk=True
+    else:
+        spans=[s for b in group for l in b['lines'] for s in l['spans']]
+        risk=(len(group)>1 or any((s['size']<10 and s['text'].strip() not in ('′','′′','◦','°','')) or s['font'].startswith('CMEX') for s in spans) or (group[0]['bbox'][0]>183 and page.number>=9))
+    m=re.match(r'^(Definition|Axiom|Theorem|Corollary|Proposition|Notation|Remark)\s+(\d+)\b',t)
+    if m:
+        k,n=m.groups();ident=f'geometry-app-b-{k.lower()}-{n}'
+        counts.setdefault(k,set()).add(int(n));block=ET.SubElement(current,'paragraphs',{xmlid:ident})
+        if risk:
+            serial+=1; r=fitz.Rect(group[0]['bbox']);[r.include_rect(fitz.Rect(b['bbox'])) for b in group[1:]]
+            first=group[0]['lines'][0]['spans'][0]; label=norm(first['text']).strip(); assert label.startswith(k+' '+n),(label,k,n)
+            ET.SubElement(block,'title').text=label
+            svg(block,page,(r.x0-1,r.y0-1,r.x1+1,r.y1+1),f'math-block-{serial}',k+' '+n+' — original text and notation', '100%',mask=first['bbox']);return
+        label=re.match(r'^(?:Definition|Axiom|Theorem|Corollary|Proposition|Notation|Remark)\s+\d+(?:\s*\([^)]*\))?\.?',t).group(0)
+        ET.SubElement(block,'title').text=label; rest=t[len(label):].strip()
+        if rest:para(block,rest)
+        return
+    if risk:
+        serial+=1; r=fitz.Rect(group[0]['bbox']);[r.include_rect(fitz.Rect(b['bbox'])) for b in group[1:]]; svg(target(),page,(r.x0-1,r.y0-1,r.x1+1,r.y1+1),f'math-block-{serial}', 'Original mathematical notation and layout from source page '+str(page.number+1),'100%')
+    else:para(target(),t)
+
+index=ET.SubElement(root,'section',{xmlid:'geometry-app-b-at-a-glance'}); ET.SubElement(index,'title').text='At a glance: Definitions, Axioms, Theorems and Corollaries'
+for i in range(3):
+    for b in doc[i].get_text('blocks'):
+        if b[0]<130 or (i==0 and b[1]<330):continue
+        t=norm(b[4]).strip().replace('\n',' ')
+        if t and b[1]<790:para(index,cleaned(t))
+
+for i in range(3,49):
+    page=doc[i]; blocks=[b for b in page.get_text('dict')['blocks'] if b['type']==0 and b['bbox'][0]>=130 and b['bbox'][1]<720 and plain(b)]
+    groups=[];pending=[]
+    for b in blocks:
+        if pending and b['bbox'][1]>=max(c['bbox'][3] for c in pending)-2:groups.append(pending);pending=[]
+        pending.append(b)
+    if pending:groups.append(pending)
+    previous=100; j=0
+    while j<len(groups):
+        g=groups[j];t=' '.join(plain(b) for b in g); r=fitz.Rect(g[0]['bbox']);[r.include_rect(fitz.Rect(b['bbox'])) for b in g[1:]]
+        f=re.fullmatch(r'Figure (\d+)\.',t)
+        if re.fullmatch(r'\(a\)\s+\(b\)',t) and j+1<len(groups) and re.fullmatch(r'Figure 8\.', ' '.join(plain(b) for b in groups[j+1])):j+=1;g=groups[j];t=' '.join(plain(b) for b in g);r=fitz.Rect(g[0]['bbox']);f=re.fullmatch(r'Figure (\d+)\.',t)
+        if f:
+            n=int(f.group(1));figures.add(n); block=None; section=ET.SubElement(current,'paragraphs',{xmlid:f'geometry-app-b-figure-{n}'});ET.SubElement(section,'title').text='Figure '+str(n)+'.'
+            svg(section,page,(137,max(95,previous+2),536,r.y0-1),f'figure-{n}',f'Original Figure {n}', '100%');previous=r.y1;j+=1;continue
+        spans=[s for b in g for l in b['lines'] for s in l['spans']]
+        if spans[0]['size']>=14 and spans[0]['font'].startswith('CMBX') and re.match(r'^\d+(?:\.\d+)?\s',t):
+            number,title=t.split(' ',1);heading(number,cleaned(title))
+        elif t=='References':
+            current=ET.SubElement(root,'section',{xmlid:'geometry-app-b-references'});ET.SubElement(current,'title').text='References';headings.append(('','References','geometry-app-b-references'));block=None
+        else:body_group(page,g)
+        previous=r.y1;j+=1
+assert figures==set(range(1,32)),figures
+assert counts.get('Definition')==set(range(1,47)),counts.get('Definition')
+assert counts.get('Axiom')==set(range(1,6)),counts.get('Axiom')
+assert counts.get('Theorem')==set(range(1,22)),counts.get('Theorem')
+assert counts.get('Proposition')==set(range(1,21)),counts.get('Proposition')
+assert counts.get('Corollary')==set(range(1,7)),counts.get('Corollary')
+assert set(slugs).issubset({n for n,_,_ in headings}),headings
+for n,title,ident in [('', 'At a glance: Definitions, Axioms, Theorems and Corollaries','geometry-app-b-at-a-glance')]+headings:
+    p=ET.SubElement(toc,'p');ET.SubElement(p,'xref',{'ref':ident,'text':'custom'}).text=(n+' '+title).strip()
+para(current,'© 2017 Government of Ireland')
+ET.indent(root);ET.ElementTree(root).write(out,encoding='utf-8',xml_declaration=True)
+ids=[e.get(xmlid) for e in root.iter() if e.get(xmlid)];assert len(ids)==len(set(ids))
+print('Complete Appendix B:',len(headings),'headings,',len(figures),'figures,',serial,'notation panels;', {k:len(v) for k,v in counts.items()})
