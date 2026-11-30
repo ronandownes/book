@@ -19,7 +19,6 @@ PARTS = {
     "part-jc-algebra": "algebra",
     "part-jc-statistics": "statistics",
     "part-lc-ol-statistics": "statistics",
-    "part-lc-ol-geometry": "geometry",
     "part-lc-ol-number": "number",
     "part-lc-ol-algebra": "algebra",
     "part-lc-ol-functions": "algebra",
