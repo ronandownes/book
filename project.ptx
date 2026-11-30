@@ -4,6 +4,7 @@
     <target name="web" format="html" deploy-dir=".">
       <stringparams html.css.extra="external/custom-styles.css"/>
     </target>
+    <target name="print-latex" format="latex" output-dir="print-latex" output-filename="main.tex"/>
     <target name="print" format="pdf" output-filename="well-connected-maths.pdf" deploy-dir="downloads"/>
     <target name="runestone" format="html" platform="runestone"/>
   </targets>

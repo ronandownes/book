@@ -13,7 +13,7 @@ Source files use course and strand prefixes, for example `source/jc-algebra-fact
 - Run `python -m pip install -r requirements.txt` to install PreTeXt.
 - Run `pretext build web` to generate the HTML textbook in `output/web`.
 - Run `python scripts/prepare_print_assets.py` to prepare the cover and print-ready versions of the vector diagrams.
-- Run `pretext build print` to generate `output/print/well-connected-maths.pdf`.
+- Run `python scripts/prepare_print_assets.py`, then `python scripts/build_print_pdf.py` to generate `output/print/well-connected-maths.pdf`.
 - Run `pretext view web` for a local preview.
 - Run `pretext deploy --stage-only` to assemble the website in `output/stage` for review.
 - GitHub Actions builds and publishes the home page, web edition and PDF when changes are pushed to `main`.

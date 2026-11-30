@@ -311,7 +311,7 @@ jobs:
       - name: Prepare print assets
         run: python scripts/prepare_print_assets.py
       - name: Build print PDF
-        run: pretext build print
+        run: python scripts/build_print_pdf.py
       - name: Stage the home page, web book and PDF
         run: pretext deploy --stage-only
       - name: Upload GitHub Pages artifact
