@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="chapter-glossary">
- <title>Mathematical Glossary</title>
+ <title>Mathematical and Learning Glossary</title>
  <glossary xml:id="glossary-mathematics">
  <title>Definitions</title>
   <gi xml:id="glossary-absolute-value"><title>absolute value</title><p>The non-negative magnitude of a real number, written <m>\lvert x\rvert</m>. For example, <m>\lvert -5\rvert=5</m>.</p></gi>
@@ -57,5 +57,21 @@
   <gi xml:id="glossary-union"><title>union</title><p>The set of elements belonging to at least one of the given sets.</p></gi>
   <gi xml:id="glossary-variable"><title>variable</title><p>A symbol used to represent a quantity whose value may change or may be unknown.</p></gi>
   <gi xml:id="glossary-volume"><title>volume</title><p>The amount of three-dimensional space occupied by an object, measured in cubic units.</p></gi>
+  <gi xml:id="glossary-care"><title>Care</title><p>Taking an active interest in students' wellbeing and learning.</p></gi>
+  <gi xml:id="glossary-respect"><title>Respect</title><p>Treating every learner with dignity and taking their ideas seriously.</p></gi>
+  <gi xml:id="glossary-community"><title>Community</title><p>Creating a sense of belonging and shared responsibility for learning.</p></gi>
+  <gi xml:id="glossary-equality-of-opportunity"><title>Equality of opportunity</title><p>Giving every student a genuine opportunity to participate, learn and succeed.</p></gi>
+  <gi xml:id="glossary-problem-solving"><title>Problem-solving</title><p>Using reasoning and strategies to tackle a question whose method is not immediately obvious.</p></gi>
+  <gi xml:id="glossary-formative-assessment"><title>Formative assessment</title><p>Gathering evidence of learning and using it to decide what to do next.</p></gi>
+  <gi xml:id="glossary-immediate-feedback"><title>Immediate feedback</title><p>Timely information about a response that helps a learner decide the next step.</p></gi>
+  <gi xml:id="glossary-individuality"><title>Individuality</title><p>Recognising that each learner brings different experiences, strengths and needs.</p></gi>
+  <gi xml:id="glossary-language-accessibility"><title>Language accessibility</title><p>Making mathematical language and instructions understandable while retaining precision.</p></gi>
+  <gi xml:id="glossary-learning-gradients"><title>Learning gradients</title><p>The changes in demand between successive steps in learning.</p></gi>
+  <gi xml:id="glossary-scaffolding"><title>Scaffolding</title><p>Temporary support that helps a student perform a task and is gradually withdrawn.</p></gi>
+  <gi xml:id="glossary-low-floor-high-ceiling"><title>Low floor, high ceiling</title><p>A task with an accessible starting point and scope for increasingly sophisticated thinking.</p></gi>
+  <gi xml:id="glossary-multimodal-learning"><title>Multimodal learning</title><p>Learning through complementary representations and ways of responding.</p></gi>
+  <gi xml:id="glossary-digital-learning"><title>Digital learning</title><p>Using digital tools purposefully to support understanding, practice and feedback.</p></gi>
+  <gi xml:id="glossary-resource-design"><title>Resource design</title><p>Deliberately planning learning materials to meet learning goals and learner needs.</p></gi>
+  <gi xml:id="glossary-professional-oversight"><title>Professional oversight</title><p>An educator taking responsibility for the pedagogical quality of learning resources.</p></gi>
  </glossary>
 </appendix>

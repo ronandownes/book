@@ -57,6 +57,22 @@
     "union":["Every element in either set, counted once.",["{1,2} ∪ {2,3} = {1,2,3}","A ∪ ∅ = A","A ∪ A = A"],["A ∩ B is intersection","A \\ B is set difference","Listing only shared members gives intersection, not union"]],
     "variable":["Symbol for an unknown or changing quantity.",["x in 2x + 3","n for the number of students","t representing elapsed time"],["The 5 in 2x + 5 is constant","π is a mathematical constant","cm is a unit of measurement, not a variable"]],
     "volume":["Three-dimensional space occupied; cubic units.",["Cuboid 2 × 3 × 4 cm: 24 cm³","Cube side 3 cm: 27 cm³","Cylinder of radius 1 cm and height 2 cm: 2π cm³"],["Surface area is measured in cm²","Base area alone is not volume","Height in cm is a length, not volume"]],
+    "care":["Noticing needs and responding sensitively while maintaining high expectations.",["Checking in with a student","Providing a manageable starting point","Encouraging a student after a mistake"],["Ignoring distress","Making fun of mistakes","Lowering expectations without considering support"]],
+    "respect":["Listening, using considerate language and valuing different perspectives.",["Listening to a student's explanation","Correcting an error constructively","Giving thinking time"],["Ridiculing an answer","Interrupting every explanation","Dismissing a learner's question"]],
+    "community":["Students and teachers support one another while respecting individuality.",["Discussing different solutions","Sharing helpful strategies","Working constructively with a partner"],["Excluding a learner","Allowing one person to do all the work","Treating classmates as obstacles"]],
+    "equality-of-opportunity":["Removing avoidable barriers and providing appropriate support without abandoning ambition.",["Accessible instructions","Alternative ways to access a concept","Extension tasks and scaffolds"],["One inaccessible format for everyone","Excluding learners from challenging work","Assuming equal treatment always means equal access"]],
+    "problem-solving":["Explore, choose a strategy, justify and check the result.",["Draw a diagram","Test a conjecture","Work backwards"],["Copying a solution without thinking","Guessing without checking","Following a memorised method regardless of context"]],
+    "formative-assessment":["Assessment informs teaching and helps the learner improve.",["A diagnostic question","A short exit ticket","Adapting the next task after checking understanding"],["Recording a mark without using it","Giving a test solely to rank learners","Moving on despite clear misconceptions"]],
+    "immediate-feedback":["Useful feedback identifies progress or a misconception and supports another attempt.",["Check an answer and retry","See a hint after an error","Compare your reasoning with a worked solution"],["A mark weeks after practice with no guidance","Showing the answer before the learner tries","Giving praise without actionable information"]],
+    "individuality":["Offer flexible pathways without assigning fixed learning-style labels.",["Allow different starting points","Offer alternative representations","Adjust support as understanding grows"],["Assuming everyone needs identical support","Labelling students as permanently visual or auditory learners","Ignoring prior knowledge"]],
+    "language-accessibility":["Explain vocabulary, symbols and wording without removing mathematical challenge.",["Define an unfamiliar term","Pair a symbol with a diagram","Offer a plain-language explanation"],["Unexplained jargon","Removing important mathematical meaning","Using unnecessarily complicated instructions"]],
+    "learning-gradients":["Manage jumps in difficulty and revisit prerequisites when needed.",["One new idea at a time","A worked example before independent practice","A bridge task between simple and complex cases"],["Jumping straight to a complex task","Repeating easy tasks indefinitely","Introducing several unfamiliar ideas without support"]],
+    "scaffolding":["Support is adjusted to need and builds independence.",["A partially completed example","A prompt to draw a diagram","Removing hints after successful practice"],["Doing the whole task for the learner","Leaving support permanently unchanged","Withholding needed guidance"]],
+    "low-floor-high-ceiling":["Everyone can begin; further reasoning remains available.",["Explore a simple pattern and generalise it","Find one solution then all solutions","Start with numbers and develop a proof"],["A task no student can enter","A task with no scope for further thought","Giving advanced learners only more identical questions"]],
+    "multimodal-learning":["Choose modes that fit the content and offer flexible access, not fixed learning styles.",["Explain a graph in words","Sketch a diagram and write an equation","Use speech, symbols and an interactive model"],["Decorative images unrelated to learning","Requiring only long written answers when a diagram suffices","Assigning one fixed mode to each student"]],
+    "digital-learning":["Technology serves the learning goal rather than replacing thought.",["Explore a dynamic graph","Practise with feedback","Revisit a recorded explanation"],["Clicking without thinking","Replacing reasoning with copied output","Using technology only for novelty"]],
+    "resource-design":["Sequence, representation, accessibility, challenge and feedback are considered together.",["A carefully sequenced worksheet","A diagram paired with notation","Practice with graduated support"],["Unconnected tasks without purpose","Cluttered instructions","A resource that assumes unexplained prerequisites"]],
+    "professional-oversight":["Check accuracy, accessibility, suitability and impact, including when using AI.",["Reviewing generated mathematics","Testing an app before use","Revising an explanation after student feedback"],["Publishing unchecked AI output","Delegating educational judgement to software","Ignoring known errors"]],
   };
 
 
@@ -66,7 +82,7 @@
   const dialog = document.createElement("dialog");
   dialog.className = "frayer-dialog";
   dialog.setAttribute("aria-label","Mathematical glossary");
-  dialog.innerHTML = '<div class="frayer-inner"><div class="frayer-top"><span>MATHEMATICAL GLOSSARY</span><button class="frayer-close" type="button" aria-label="Close definition">×</button></div><h2 class="frayer-title"></h2><div class="frayer-definition"><h3>Definition</h3><div class="frayer-definition-content"></div></div><div class="glossary-visual" hidden></div><div class="frayer-grid"><section class="frayer-cell"><h3>Characteristics</h3><div class="glossary-panel-content"></div></section><section class="frayer-cell"><h3>Examples</h3><div class="glossary-panel-content"></div></section><section class="frayer-cell"><h3>Non-examples</h3><div class="glossary-panel-content"></div></section></div></div>';
+  dialog.innerHTML = '<div class="frayer-inner"><div class="frayer-top"><span>GLOSSARY</span><button class="frayer-close" type="button" aria-label="Close definition">×</button></div><h2 class="frayer-title"></h2><div class="frayer-definition"><h3>Definition</h3><div class="frayer-definition-content"></div></div><div class="glossary-visual" hidden></div><div class="frayer-grid"><section class="frayer-cell"><h3>Characteristics</h3><div class="glossary-panel-content"></div></section><section class="frayer-cell"><h3>Examples</h3><div class="glossary-panel-content"></div></section><section class="frayer-cell"><h3>Non-examples</h3><div class="glossary-panel-content"></div></section></div></div>';
   document.body.append(dialog);
   const closeButton = dialog.querySelector(".frayer-close");
   let lastTrigger = null;
@@ -151,6 +167,9 @@
     if(!dialog.open)dialog.showModal();
     if(!definition.querySelector("mjx-container") && window.MathJax?.typesetPromise)
       window.MathJax.typesetPromise([definition]).catch(()=>{});
+    let fullLink=dialog.querySelector(".frayer-full-entry");
+    if(!fullLink){fullLink=document.createElement("a");fullLink.className="frayer-full-entry";fullLink.textContent="View in glossary";dialog.querySelector(".frayer-inner").append(fullLink);}
+    fullLink.href="chapter-glossary.html#glossary-"+slug;
     closeButton.focus();
   }
   async function openTerm(slug,trigger,fallbackUrl) {
@@ -188,6 +207,22 @@
     mounted++;
   }
 
+  // Enhance native preface links; without JavaScript they still navigate to the glossary.
+  const prefaceIcons={"care":"♡","respect":"◇","community":"◎","equality-of-opportunity":"=","problem-solving":"?","formative-assessment":"✓","immediate-feedback":"↻","individuality":"◉","language-accessibility":"Aa","learning-gradients":"↗","scaffolding":"▤","low-floor-high-ceiling":"⇧","multimodal-learning":"◫","digital-learning":"▣","resource-design":"✎","professional-oversight":"⊙"};
+  for(const id of ["preface-values","preface-principles"]){
+    const group=document.getElementById(id);
+    if(!group)continue;
+    const links=[...group.querySelectorAll("a[href]")];
+    if(!links.length)continue;
+    group.classList.add("wc-preface-grid");
+    group.replaceChildren(...links.map(link=>{
+      const slug=new URL(link.href,document.baseURI).hash.replace("#glossary-","");
+      const label=link.textContent.trim();
+      const icon=document.createElement("span");icon.className="wc-preface-icon";icon.setAttribute("aria-hidden","true");icon.textContent=prefaceIcons[slug]||"•";
+      const text=document.createElement("span");text.textContent=label;
+      link.replaceChildren(icon,text);link.classList.add("wc-preface-tile");return link;
+    }));
+  }
   // Links to definitions from chapters also open in place, without changing page.
   document.addEventListener("click",e=>{
     const link=e.target.closest("a[href]");

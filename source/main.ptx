@@ -32,31 +32,21 @@
         <p>You can reach these resources at any time by clicking the five-dot logo.</p>
         <p>Don't worry about finding your way around. Everything is connected for you.</p>
         <p>You are in control of how you learn. You can read, listen, watch, explore and practise.</p>
+        <p>Keep a pen, paper, your calculator, printed formula tables and drawing equipment nearby. Practise writing solutions for your pen-and-paper examination. Use worked examples, interactive apps and recorded explanations where available; pause, revisit and practise at your own pace.</p>
         <p>That's why it's called <em>Well Connected</em>.</p>
       </preface>
 
       <preface xml:id="welcome">
         <title>Preface</title>
-        <p>You're very welcome!</p>
-        <p>Perhaps you have found maths difficult in the past. You might be good at art, music, sport or writing. Perhaps you find mathematical symbols difficult, or you find it hard to concentrate.</p>
-        <p>Whatever your strengths or difficulties, I want to help you find your own path to success.</p>
-        <p><em>Missed a few classes?</em> The next best thing is a recorded class. Each lesson has, or will have, a video to help you learn. You can pause, go back and watch again. You can also join live classes when they are available.</p>
-        <p>But watching a lesson is not the only way to learn. You can explore interactive apps, study worked examples and practise at your own pace. Everything is designed to help you learn in short, manageable steps.</p>
-        <p><em>Always have a pen and paper beside you.</em></p>
-        <p>Your final written maths exam is a pen-and-paper exam. Although this book gives you access to online versions of the older and newer calculators and to formula tables, get into the habit of using your own calculator and printed formula tables too.</p>
-        <p>Keep your drawing equipment close by, especially your pencil and rubber. Have a small ruler, compass and the rest of your drawing kit ready to use.</p>
-        <p>When we meet a barrier to learning, we will find a way around it, remove it or make it easier to overcome.</p>
-        <p>I want to help you achieve as much as you possibly can — and enjoy yourself along the way.</p>
-        <p>Let's get to work and learn together!</p>
-      </preface>
-
-      <preface xml:id="about-the-author">
-        <title>About the Author</title>
-        <p>I am a mathematics teacher with a master's degree in Mathematics and approximately fifteen years of teaching experience. I currently teach mathematics and provide learning support at Glenstal Abbey School. I bring to teaching a deep knowledge of my subject, an enthusiasm for learning and a commitment to helping every student develop confidence, competence and independence.</p>
-        <p>I believe that mathematics should make sense. I want students to understand why mathematics works, recognise connections between ideas and develop the confidence to tackle unfamiliar problems. My teaching emphasises mathematical language, visual representations, carefully sequenced learning and purposeful practice. I aim to create a calm, respectful classroom with high expectations, positive relationships and a culture in which mistakes are opportunities to learn. Through questioning, formative assessment and feedback, I continually adapt my teaching to the needs of my students.</p>
-        <p>Inclusion is central to my approach. Drawing on cognitive load theory and Universal Design for Learning, I pay particular attention to prior knowledge, working memory, literacy and accessibility. I provide scaffolding where needed, gradually withdraw it as students develop independence, and challenge those who are ready to progress further. Accessibility and academic ambition belong together.</p>
-        <p>Well Connected is a practical expression of my educational philosophy. Its interactive textbook, mathematical applications and connected learning resources reflect my belief that technology should make learning clearer, more accessible and more effective. I value professional collaboration, sharing resources and contributing to the wider life of a school. In an era of artificial intelligence, I believe sound pedagogy, academic integrity, independent thinking and the human relationships at the heart of education are more important than ever.</p>
-        <p>I am a lifelong learner and continue to study mathematics at master's level for the sheer pleasure of learning, with particular interests in financial mathematics, statistics, physics, computing and data analysis. My wider professional experience in telecommunications, photography, video production and web design informs my approach to problem-solving and creativity. Above all, I want to contribute to a school culture that values intellectual curiosity, inclusion, high expectations, collaboration and continuous improvement.</p>
+        <p><em>Well Connected Maths — every learner, every stage of learning, many ways to learn.</em></p>
+        <p>I'm not just writing a book. I'm building a learning platform, shaped by nine years of learning from my students. Student learning comes first. Every student working, thinking, appropriately challenged and progressing.</p>
+        <p><em>Our values</em></p>
+        <p xml:id="preface-values"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-equality-of-opportunity" visual="Equality of opportunity"/></p>
+        <p><em>Designed into learning — choose any idea to explore it.</em></p>
+        <p xml:id="preface-principles"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-problem-solving" visual="Problem-solving"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-formative-assessment" visual="Formative assessment"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-immediate-feedback" visual="Immediate feedback"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-individuality" visual="Individuality"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-language-accessibility" visual="Language accessibility"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-learning-gradients" visual="Learning gradients"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-scaffolding" visual="Scaffolding"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Low floor, high ceiling"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-multimodal-learning" visual="Multimodal learning"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-digital-learning" visual="Digital learning"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-resource-design" visual="Resource design"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-professional-oversight" visual="Professional oversight"/></p>
+        <p>AI accelerates the technical work. The educational judgement, care and responsibility for every resource remain mine.</p>
+        <p>Ronan Downes — Professional Educator, Mathematics, Science and Computer Science Teacher.</p>
+        <p><xref ref="how-to-use-this-book" text="title"/>.</p>
       </preface>
     </frontmatter>
 
