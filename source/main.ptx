@@ -230,6 +230,11 @@
 
     
 
+    <part xml:id="part-lc-ol-geometry">
+      <title>LC OL · Geometry and Trigonometry</title>
+      <xi:include href="./lc-ol-geometry-chapter.ptx"/>
+    </part>
+
     <part xml:id="part-lc-ol-number">
       <title>LC OL · Number</title>
       <xi:include href="./lc-ol-number-complex-numbers.ptx"/>
