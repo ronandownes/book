@@ -136,3 +136,13 @@
 .wc-preface-icon{font-size:1.6rem;line-height:1;color:#3478c8;font-weight:600}
 #preface-values a:nth-child(1) .wc-preface-icon{color:#d84545}#preface-values a:nth-child(2) .wc-preface-icon{color:#3478c8}#preface-values a:nth-child(3) .wc-preface-icon{color:#329854}#preface-values a:nth-child(4) .wc-preface-icon{color:inherit}
 .frayer-full-entry{grid-column:1/-1;text-align:right;font-size:.85rem}
+
+/* Reusable, print-friendly glossary line art. */
+.wc-line-art svg{background:#fff;max-width:100%;height:auto;color:#202020}
+.wc-diagram-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem;align-items:center;margin:.2rem 0 .45rem;font-size:.75rem}
+.wc-diagram-actions button{font:inherit;padding:.22rem .5rem;border:1px solid #87939d;border-radius:.25rem;background:transparent;color:inherit;cursor:pointer}
+.wc-diagram-actions button:focus-visible{outline:2px solid #3478c8;outline-offset:2px}
+.wc-math-profile{border-top:1px solid #87939d;padding:.6rem 0;text-align:left;font-size:.9rem;line-height:1.4}
+.wc-math-profile dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem .6rem;margin:.5rem 0}
+.wc-math-profile dt{font-weight:bold}.wc-math-profile dd{margin:0}.wc-math-profile p{font-size:.8rem}
+@media print{.wc-diagram-actions{display:none!important}.wc-line-art svg{max-height:none!important}}
