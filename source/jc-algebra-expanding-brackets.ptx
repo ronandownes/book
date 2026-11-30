@@ -11,7 +11,7 @@
 <section xml:id="algebra-spiral-practice">
 <title>Revisit, Connect, Extend</title>
 <objectives><title>Learning Intentions</title><ol><li><p>Recognise the same algebraic structure when its coefficients or signs change.</p></li><li><p>Retrieve a familiar method, practise it and decide when to extend it.</p></li></ol></objectives>
-<p>Learning mathematics is more like climbing a spiral than walking around a circle. We return to familiar ideas, practise them again and gradually build a more connected and flexible schema. See <xref ref="teaching-approach" text="title"/>.</p>
+<p>Learning mathematics is more like climbing a spiral than walking around a circle. We return to familiar ideas, practise them again and gradually build a more connected and flexible schema.</p>
 <figure xml:id="algebra-learning-helix">
 <caption>Repeated returns to a perfect square: each turn develops the same structure. The changing colours distinguish the turns, not separate mathematical rules.</caption>
 <image width="88%"><description>A rising helix has four coloured turns, from positive coefficients to varied positive coefficients, then subtraction, then retrieval and transfer. Revisiting an earlier turn is always possible.</description>

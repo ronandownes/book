@@ -12,7 +12,7 @@
     <p>The guide number guides the search: we seek two numbers whose product is <m>AC</m> and whose sum is <m>B</m>. We are interested in the pair that meets both conditions. A complete prime factorisation of the guide number is not a necessary step; use familiar products, systematic factor pairs or another efficient strategy. The guide number is a consequence of the structure, not an unexplained rule.</p>
     </paragraphs>
     <paragraphs xml:id="algebra-factorisation-metacognition"><title>Learning to Learn — Working Backwards</title>
-    <p>Expansion and factorisation are not unrelated skills. Recognising their shared structure helps build a reusable algebraic schema. Working backwards is one of the heuristics explored by Pólya. See <xref ref="problem-solving-heuristics" text="title"/>.</p>
+    <p>Expansion and factorisation are not unrelated skills. Recognising their shared structure helps build a reusable algebraic schema. Working backwards is one of the heuristics explored by Pólya; see <xref ref="ref-polya"/>.</p>
     <example xml:id="factorisation-polya-example"><title>From an unknown factorisation to a familiar structure</title>
     <statement><p>Factorise <m>4x^2+15x+9</m>.</p></statement>
     <solution>
