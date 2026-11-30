@@ -209,6 +209,16 @@
         const source=()=>{const copy=drawing.cloneNode(true);copy.setAttribute("xmlns","http://www.w3.org/2000/svg");return new XMLSerializer().serializeToString(copy);};
         const status=document.createElement("span");status.setAttribute("role","status");
         const button=(label,action)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.addEventListener("click",action);controls.append(b);};
+        button("Copy image",async()=>{try{
+          if(!navigator.clipboard?.write||typeof ClipboardItem==="undefined")throw Error("Image clipboard unavailable");
+          const png=new Promise((resolve,reject)=>{
+            const url=URL.createObjectURL(new Blob([source()],{type:"image/svg+xml;charset=utf-8"}));
+            const image=new Image();
+            image.onload=()=>{try{const box=drawing.viewBox.baseVal;const width=box.width||400;const height=box.height||170;const canvas=document.createElement("canvas");const scale=Math.min(3,1800/Math.max(width,height));canvas.width=Math.ceil(width*scale);canvas.height=Math.ceil(height*scale);const ctx=canvas.getContext("2d");ctx.fillStyle="#fff";ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(image,0,0,canvas.width,canvas.height);canvas.toBlob(blob=>blob?resolve(blob):reject(Error("Image encoding failed")),"image/png");}catch(e){reject(e);}finally{URL.revokeObjectURL(url);}};
+            image.onerror=()=>{URL.revokeObjectURL(url);reject(Error("SVG image unavailable"));};image.src=url;
+          });
+          await navigator.clipboard.write([new ClipboardItem({"image/png":png})]);status.textContent="Image copied.";
+        }catch{status.textContent="Image clipboard unavailable; use Save SVG."; }});
         button("Copy SVG",async()=>{try{await navigator.clipboard.writeText(source());status.textContent="SVG copied.";}catch{status.textContent="Clipboard unavailable; use Save SVG."; }});
         button("Save SVG",()=>{const url=URL.createObjectURL(new Blob([source()],{type:"image/svg+xml"}));const a=document.createElement("a");a.href=url;a.download=slug+"-"+(index+1)+".svg";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);});
         controls.append(status);drawing.after(controls);
