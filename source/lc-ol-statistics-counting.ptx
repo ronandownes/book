@@ -9,7 +9,7 @@
     </ul>
   </objectives>
   <introduction>
-    <p>This chapter develops the two Ordinary Level outcomes in <xref ref="lc-ol-statistics-1-1"/>. We will learn one general counting principle and see how factorials and permutations follow from it.</p>
+    <p>We will learn one general counting principle and see how factorials and permutations follow from it.</p>
   </introduction>
   <section xml:id="lc-ol-counting-principle">
     <title>Fundamental Principle of Counting</title>
