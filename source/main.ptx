@@ -15,13 +15,22 @@
 
       <preface xml:id="welcome">
         <title>Preface</title>
-        <p>Whether you're reading this or listening to it, you're very welcome.</p>
-        <p><em>This book is different.</em> It's not like any maths book you've ever seen before. You're going to enjoy it.</p>
-        <p>Want to use an app to understand something better or explore it more deeply? Just click. Want more practice? Just click.</p>
-        <p>If you're having trouble with the reading, click to simplify the language or listen instead.</p>
-        <p>Everything is at your fingertips — at the click of a mouse or the touch of a screen.</p>
-        <p>Now, take out a pen and a piece of paper and get to work. Enjoy!</p>
-        <p>Click <em>Aa</em> at the top of any page to adjust the text size, line spacing or background. Click the reading icon to listen.</p>
+        <p>If you would prefer to listen, click the reading icon above. To make the writing bigger or more spaced out, click <em>Aa</em>.</p>
+        <p>Perhaps you have found maths difficult in the past. Perhaps you have not always enjoyed it.</p>
+        <p>This book is designed to help you.</p>
+        <p>You can learn at your own pace. You can explore ideas using interactive apps, follow worked examples and get more practice when you need it.</p>
+        <p>You can change how the book looks, simplify the language or listen instead of reading.</p>
+        <p>Maths is about understanding ideas and seeing how they connect.</p>
+        <p>Take out a pen and some paper, and let's get started.</p>
+        <p>Enjoy!</p>
+      </preface>
+
+      <preface xml:id="how-to-use-this-book">
+        <title>How to Use This Book</title>
+        <p>Make the book work for you. Click <em>Aa</em> to change the size of the writing, the space between lines or the background. Click the reading icon to listen.</p>
+        <p>Use Contents to find a topic. Read the learning intentions to see what you will learn.</p>
+        <p>Follow the worked examples, then try the tasks yourself. Use the apps to explore ideas. Go back to earlier topics whenever you need to.</p>
+        <p>Keep a pen and paper nearby. Try things out, make mistakes and learn from them.</p>
       </preface>
 
       <preface xml:id="about-the-author">
