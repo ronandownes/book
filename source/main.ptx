@@ -15,9 +15,9 @@
 
       <preface xml:id="how-to-use-this-book">
         <title>How to Use Well Connected</title>
-        <p xml:id="preface-accessibility">Prefer to listen? Click the <em>Read Aloud</em> icon. Want bigger writing or more space between lines? Click <em>Aa</em>.</p>
-        <p>You are free to explore. Play around with an app, watch a few videos or try some maths questions.</p>
-        <p>You can move freely between:
+        <p xml:id="preface-accessibility">Would you rather listen? Select the <em>Read Aloud</em> icon. To make the text bigger or add more space between lines, select <em>Aa</em>.</p>
+        <p>You can explore the book in any order. Try an app, watch a video or answer a maths question.</p>
+        <p>This book links to other resources:
           <ul>
             <li><p><url href="https://ronandownes.github.io/book/" visual="The Maths Book"/></p></li>
             <li><p><url href="https://www.youtube.com/@ronandownes3699" visual="My YouTube Channel"/></p></li>
@@ -29,23 +29,21 @@
             <li><p><url href="https://ronandownes.github.io/formulas/" visual="Additional Formulas"/></p></li>
           </ul>
         </p>
-        <p>You can reach these resources at any time by clicking the five-dot logo.</p>
-        <p>Don't worry about finding your way around. Everything is connected for you.</p>
-        <p>You are in control of how you learn. You can read, listen, watch, explore and practise.</p>
-        <p>Keep a pen, paper, your calculator, printed formula tables and drawing equipment nearby. Practise writing solutions for your pen-and-paper examination. Use worked examples, interactive apps and recorded explanations where available; pause, revisit and practise at your own pace.</p>
+        <p>Select the five-dot logo to open these resources at any time.</p>
+        <p>The links help you move between the book and its other resources.</p>
+        <p>Choose how you learn: read, listen, watch, try activities and practise.</p>
+        <p>Keep a pen, paper, a calculator, printed formula tables and drawing tools nearby. In exams, you will need to show your working on paper. Use worked examples, apps and videos when they help. Pause, go back and practise again at your own pace.</p>
         <p>That's why it's called <em>Well Connected</em>.</p>
       </preface>
 
       <preface xml:id="welcome">
         <title>Preface</title>
         <p>Welcome to Well Connected Maths.</p>
-        <p>Everything here is focused on doing everything possible to make student learning, the student experience and student outcomes excellent.</p>
-        <p><em>Our values</em></p>
-        <p xml:id="preface-values"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-equality-of-opportunity" visual="Equality of opportunity"/></p>
-        <p><em>Designed into learning — choose any idea to explore it.</em></p>
-        <p xml:id="preface-principles"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-problem-solving" visual="Problem-solving"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-formative-assessment" visual="Formative assessment"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-immediate-feedback" visual="Immediate feedback"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-individuality" visual="Individuality"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-language-accessibility" visual="Language accessibility"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-learning-gradients" visual="Learning gradients"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-scaffolding" visual="Scaffolding"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Low floor, high ceiling"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-multimodal-learning" visual="Multimodal learning"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-digital-learning" visual="Digital learning"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-resource-design" visual="Resource design"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-professional-oversight" visual="Professional oversight"/></p>
-        <p>AI accelerates the technical work. The educational judgement, care and responsibility for every resource remain mine.</p>
-        <p>Ronan Downes — Professional Educator, Mathematics, Science and Computer Science Teacher.</p>
+        <p>This book and its online resources are here to help you learn maths, enjoy learning it and make progress.</p>
+        <p><em>What matters to us</em></p>
+        <p xml:id="preface-values"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p>
+        <p><em>How learning works: choose a topic and explore it.</em></p>
+        <p xml:id="preface-principles"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-problem-solving" visual="Solve problems"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-formative-assessment" visual="Check what you know"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-immediate-feedback" visual="Get feedback right away"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-individuality" visual="Your learning path"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-language-accessibility" visual="Clear language"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-learning-gradients" visual="Small steps"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-scaffolding" visual="Help as you learn"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Start simply; go further"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-multimodal-learning" visual="Learn in different ways"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-digital-learning" visual="Use digital tools"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-resource-design" visual="Resources made for learning"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-professional-oversight" visual="Teacher checks"/></p>
         <p><xref ref="how-to-use-this-book" text="title"/>.</p>
       </preface>
     </frontmatter>
