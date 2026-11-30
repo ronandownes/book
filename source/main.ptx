@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-GB">
+  <docinfo>
+    <math-package latex-name="cancel" mathjax-name="cancel"/>
+  </docinfo>
   <book xml:id="mathematics-book">
     <title>Well Connected Maths</title>
     <subtitle>Revisit. Connect. Extend.</subtitle>
