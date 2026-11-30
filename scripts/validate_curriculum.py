@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the four frozen user-supplied curriculum sources and their rendered pages."""
+"""Check frozen curriculum sources and verify the requested published back matter."""
 from pathlib import Path
 import hashlib,json,sys
 from lxml import etree,html
@@ -27,9 +27,11 @@ if '--rendered' not in sys.argv:
     sys.exit(0)
 book=etree.parse(str(ROOT/'main.ptx'));book.xinclude();back=book.find('.//backmatter')
 app_ids=[a.get(ID) for a in back.findall('appendix')]
-assert app_ids[:6]==['chapter-glossary','geometry-appendix-b','jc-learning-outcomes-appendix','lc-ol-introduction','lc-hl-introduction','lc-fl-learning-outcomes-appendix'],app_ids
-for i in ids:
-    assert len(back.xpath('.//*[@xml:id=$i]',namespaces=ns,i=i))==1,i
+assert app_ids==['chapter-glossary','geometry-appendix-b'],app_ids
+references=back.findall('references')
+assert len(references)==1 and references[0].get(ID)=='book-bibliography'
+assert references[0].findtext('title')=='Bibliography'
+assert not set(back.xpath('.//@xml:id',namespaces=ns)).intersection(ids)
 for part in book.findall('.//part'):
     for el in part.xpath('.//chapter|.//section|.//subsection|.//paragraphs'):
         title=(el.findtext('title') or '').lower()
@@ -41,5 +43,6 @@ seen=set()
 for p in Path('output/web').glob('*.html'):
     doc=html.fromstring(p.read_text(encoding='utf-8'))
     seen.update(doc.xpath('//@id'))
-assert set(ids)<=seen, sorted(set(ids)-seen)
-print('Verified all 100 outcome/topic anchors in native rendered pages; Foundation is last among the curriculum appendices and all curricula are in backmatter.')
+assert 'book-bibliography' in seen, 'Bibliography is not rendered'
+assert not set(ids).intersection(seen), sorted(set(ids).intersection(seen))
+print('Verified the rendered book contains Appendices A and B plus the bibliography; curriculum outcomes are not rendered.')

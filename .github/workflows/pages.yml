@@ -213,10 +213,8 @@ jobs:
               if "</head>" in text:
                   page.write_text(text.replace("</head>", "  " + tag + "\n</head>", 1), encoding="utf-8")
           PY
-      - name: Verify all 100 native curriculum outcomes and topics
+      - name: Verify curriculum source and published back matter
         run: python scripts/validate_curriculum.py --rendered
-      - name: Preserve curriculum permalinks
-        run: python scripts/redirect_curriculum_links.py
       - name: Verify active JC, LC Ordinary and Higher Level Parts
         run: |
           set -euo pipefail
@@ -241,10 +239,9 @@ jobs:
           frontmatter_pages={p.get(xmlid)+".html" for p in doc.findall(".//frontmatter/preface") if p.get(xmlid)}
           found={p.name for p in site.glob("part-*.html")} - frontmatter_pages
           if all_parts!=found: raise SystemExit("Incorrect published Parts: "+str(sorted(found)))
-          required=["jc-learning-outcomes-appendix.html","lc-fl-learning-outcomes-appendix.html",
-             "lc-ol-introduction.html","lc-hl-introduction.html","jc-cba-assessment.html",
-             "sets-domain-codomain.html","chapter-functions.html","chapter-glossary.html",
-             "chapter-complex.html","chapter-sequences.html","lc-hl-calculus.html"]
+          required=["sets-domain-codomain.html","chapter-functions.html","chapter-glossary.html",
+             "geometry-appendix-b.html","chapter-complex.html","chapter-sequences.html",
+             "lc-hl-calculus.html"]
           missing=[x for x in required if not (site/x).is_file()]
           if missing: raise SystemExit("Missing pages: "+str(missing))
           for x in all_parts:
