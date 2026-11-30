@@ -175,7 +175,7 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           root=Path("output/web")
-          tag='<script defer src="quick-links.js?v=3" data-maths-quick-links="abcd"></script>'
+          tag='<script defer src="quick-links.js?v=4" data-maths-quick-links="abcd"></script>'
           updated=0
           for page in root.glob("*.html"):
               html=page.read_text(encoding="utf-8")
