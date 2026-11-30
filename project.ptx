@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project ptx-version="2">
+<project ptx-version="2" site="site" stage="output/stage">
   <targets>
-    <target name="web" format="html">
+    <target name="web" format="html" deploy-dir=".">
       <stringparams html.css.extra="external/custom-styles.css"/>
     </target>
-    <target name="print" format="pdf"/>
+    <target name="print" format="pdf" output-filename="well-connected-maths.pdf" deploy-dir="downloads"/>
     <target name="runestone" format="html" platform="runestone"/>
   </targets>
 </project>
