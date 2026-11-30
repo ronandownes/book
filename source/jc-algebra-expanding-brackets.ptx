@@ -54,7 +54,7 @@
 <p>Instead of adding or subtracting within the brackets first, we may multiply each term by the factor outside. Sometimes the terms inside cannot be combined because they are unlike terms. The distributive law still applies.</p>
 <figure xml:id="figure-expanding-distributive-law">
 <caption>One factor multiplies every term in a group.</caption>
-<image source="diagrams/distributive-law.svg" width="78%">
+<image source="diagrams/distributive-law" width="78%">
 <shortdescription>Two arrows show that 3 multiplies both x and 4 in 3(x+4), giving 3x+12.</shortdescription>
 <description><p>The expression <m>3(x+4)</m> is above two arrows originating from the factor <m>3</m>. The first arrow leads to <m>3\cdot x</m> and the second to <m>3\cdot 4</m>. These partial products combine to give <m>3x+12</m>.</p></description>
 </image>

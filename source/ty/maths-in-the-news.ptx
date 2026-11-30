@@ -21,7 +21,7 @@
       <title>Can a Computer Surprise Us?</title>
       <figure xml:id="ty-news-figure-route">
         <caption>Three stages of our story.</caption>
-        <image source="ty-news/story-route.svg" width="100%"><shortdescription>Chess in 1997, Go in 2016 and mathematical discovery in 2026.</shortdescription></image>
+        <image source="ty-news/story-route" width="100%"><shortdescription>Chess in 1997, Go in 2016 and mathematical discovery in 2026.</shortdescription></image>
       </figure>
       <p>A chess champion loses. A Go move surprises the experts. A mathematical conjecture turns out to be false.</p>
       <p>These are different achievements. We will look at what actually happened.</p>
@@ -42,7 +42,7 @@
       <title>1997: The Rematch Turns</title>
       <figure xml:id="ty-news-figure-chess-rematch">
         <caption>The result of each game, shown as points.</caption>
-        <image source="ty-news/chess-rematch.svg" width="100%"><shortdescription>Kasparov wins game one; Deep Blue wins game two; games three, four and five are draws; Deep Blue wins game six and the match.</shortdescription></image>
+        <image source="ty-news/chess-rematch" width="100%"><shortdescription>Kasparov wins game one; Deep Blue wins game two; games three, four and five are draws; Deep Blue wins game six and the match.</shortdescription></image>
       </figure>
       <p>Kasparov won the opener. Deep Blue won the next game. Three draws followed.</p>
       <p>Everything came down to the final game. Deep Blue won it, taking the match <m>3\frac12-2\frac12</m>.</p>
@@ -65,7 +65,7 @@
       <title>Go: A Few Simple Rules</title>
       <figure xml:id="ty-news-figure-go-rules">
         <caption>A small teaching board, separate from the match.</caption>
-        <image source="ty-news/go-capture.svg" width="100%"><shortdescription>A white stone has one remaining adjacent empty intersection; black fills it and captures the white stone.</shortdescription></image>
+        <image source="ty-news/go-capture" width="100%"><shortdescription>A white stone has one remaining adjacent empty intersection; black fills it and captures the white stone.</shortdescription></image>
       </figure>
       <p>Place black and white stones on <em>intersections</em>, taking turns. The full board has <m>19\times19</m> intersections.</p>
       <p>An adjacent empty intersection is a <em>liberty</em>. A group with no liberties is captured. Players aim to control territory.</p>
@@ -75,7 +75,7 @@
       <title>Game 2: The Move That Looked Wrong</title>
       <figure xml:id="ty-news-figure-move-37">
         <caption>The actual position after Black 37 at P10, highlighted in red. Original drawing from the <url href="https://homepages.cwi.nl/~aeb/go/games/games/AlphaGo/LeeSedol/2.sgf" visual="game record"/>.</caption>
-        <image source="ty-news/go-move-37.svg" width="100%"><shortdescription>The Go board after AlphaGo’s surprising move 37, a black stone at P10 on the fifth line from the right.</shortdescription></image>
+        <image source="ty-news/go-move-37" width="100%"><shortdescription>The Go board after AlphaGo’s surprising move 37, a black stone at P10 on the fifth line from the right.</shortdescription></image>
       </figure>
       <p>AlphaGo placed a black stone on the fifth line from the edge. Expert commentators were surprised; it looked like an unusual choice.</p>
       <p>The move helped AlphaGo win Game 2.</p>
@@ -87,7 +87,7 @@
       <title>Game 4: Lee Sedol Answers</title>
       <figure xml:id="ty-news-figure-move-78">
         <caption>The actual position after White 78 at L11, highlighted in red. Original drawing from the <url href="https://homepages.cwi.nl/~aeb/go/games/games/AlphaGo/LeeSedol/4.sgf" visual="game record"/>.</caption>
-        <image source="ty-news/go-move-78.svg" width="100%"><shortdescription>The Go board after Lee Sedol’s move 78, a white stone at L11 in the central fighting.</shortdescription></image>
+        <image source="ty-news/go-move-78" width="100%"><shortdescription>The Go board after Lee Sedol’s move 78, a white stone at L11 in the central fighting.</shortdescription></image>
       </figure>
       <p>After losing the first three games, Lee found his own surprising move: <em>White 78</em>.</p>
       <p>It helped him win Game 4. A very strong computer opponent could still make mistakes.</p>
@@ -109,7 +109,7 @@
       <title>AlphaZero and Stockfish</title>
       <figure xml:id="ty-news-figure-alphazero">
         <caption>The 1,000-game chess test reported in 2018. The bar is proportional to the results.</caption>
-        <image source="ty-news/alphazero-stockfish.svg" width="100%"><shortdescription>AlphaZero wins 155 games, draws 839 and loses 6 against Stockfish in the reported evaluation.</shortdescription></image>
+        <image source="ty-news/alphazero-stockfish" width="100%"><shortdescription>AlphaZero wins 155 games, draws 839 and loses 6 against Stockfish in the reported evaluation.</shortdescription></image>
       </figure>
       <p>AlphaZero learned through <em>self-play</em>: play games, learn from the results, and improve.</p>
       <p>It was tested against the chess engine <em>Stockfish</em>. Many games were draws.</p>
@@ -120,7 +120,7 @@
       <title>Erdős: Count the One-Unit Pairs</title>
       <figure xml:id="ty-news-figure-unit-pairs">
         <caption>Moving four points changes the number of pairs exactly one unit apart.</caption>
-        <image source="ty-news/unit-pairs.svg" width="100%"><shortdescription>A square has four unit pairs; a rhombus made of two equilateral triangles has five.</shortdescription></image>
+        <image source="ty-news/unit-pairs" width="100%"><shortdescription>A square has four unit pairs; a rhombus made of two equilateral triangles has five.</shortdescription></image>
       </figure>
       <p>Put points on a flat plane. Count pairs exactly <m>1</m> unit apart.</p>
       <p>Paul Erdős asked how large this count can become as the number of points grows.</p>
@@ -131,7 +131,7 @@
       <title>Why the Cube Does Not Settle It</title>
       <figure xml:id="ty-news-figure-cube">
         <caption>A unit cube, drawn in perspective. The picture represents a three-dimensional object.</caption>
-        <image source="ty-news/cube-distances.svg" width="100%"><shortdescription>The cube’s twelve edges have length one; a face diagonal has length square root two and a body diagonal square root three.</shortdescription></image>
+        <image source="ty-news/cube-distances" width="100%"><shortdescription>The cube’s twelve edges have length one; a face diagonal has length square root two and a body diagonal square root three.</shortdescription></image>
       </figure>
       <p>A cube has <m>8</m> vertices and <m>12</m> unit edges. Its face diagonals are <m>\sqrt2</m>; its body diagonals are <m>\sqrt3</m>.</p>
       <p>But the Erdős problem keeps <em>every point on a flat plane</em>. Flattening a cube changes its distances.</p>
@@ -141,7 +141,7 @@
       <title>May 2026: A Conjecture Fails</title>
       <figure xml:id="ty-news-figure-unit-result">
         <caption>The important distinction: a conjecture can be disproved by a checked construction.</caption>
-        <image source="ty-news/unit-distance-result.svg" width="100%"><shortdescription>A grid-based expectation is defeated by a different construction, which mathematicians check and explain.</shortdescription></image>
+        <image source="ty-news/unit-distance-result" width="100%"><shortdescription>A grid-based expectation is defeated by a different construction, which mathematicians check and explain.</shortdescription></image>
       </figure>
       <p>Mathematicians had expected grid-based constructions to be essentially best.</p>
       <p>An AI-generated construction beat the predicted growth. On <em>20 May 2026</em>, mathematicians published a human-verified explanation of the counterexample.</p>
@@ -165,7 +165,7 @@
       <title>September 2026: A Major Proof Claim</title>
       <figure xml:id="ty-news-figure-fluid-question">
         <caption>A sketch of the question, not a simulation or the claimed construction.</caption>
-        <image source="ty-news/fluid-question.svg" width="100%"><shortdescription>Smooth flow and a spiral illustrate the question of whether a mathematical fluid model can develop a singularity.</shortdescription></image>
+        <image source="ty-news/fluid-question" width="100%"><shortdescription>Smooth flow and a spiral illustrate the question of whether a mathematical fluid model can develop a singularity.</shortdescription></image>
       </figure>
       <p>Can initially smooth fluid motion develop a mathematical breakdown?</p>
       <p>On <em>8 September 2026</em>, OpenAI announced a proof claim involving a smooth external force and a finite-time singularity.</p>
@@ -181,7 +181,7 @@
       <title>October 2026: 722 Papers Arrive</title>
       <figure xml:id="ty-news-figure-722">
         <caption>Every small card represents one manuscript in the original release.</caption>
-        <image source="ty-news/722-manuscripts.svg" width="100%"><shortdescription>722 manuscript symbols arranged in 38 columns and 19 rows.</shortdescription></image>
+        <image source="ty-news/722-manuscripts" width="100%"><shortdescription>722 manuscript symbols arranged in 38 columns and 19 rows.</shortdescription></image>
       </figure>
       <p>On <em>6 October 2026</em>, OpenAI released <em>722 mathematical manuscripts</em>, grouped into <em>372 related families</em>.</p>
       <p>This was a collection of papers. Some results had computer-checked Lean proofs; others required further checking.</p>
@@ -193,7 +193,7 @@
       <title>Checking Can Change the Story</title>
       <figure xml:id="ty-news-figure-dependencies">
         <caption>One faulty argument can affect other work that depends on it.</caption>
-        <image source="ty-news/proof-dependencies.svg" width="100%"><shortdescription>A sign error in one manuscript affects two dependent manuscripts; three are withdrawn.</shortdescription></image>
+        <image source="ty-news/proof-dependencies" width="100%"><shortdescription>A sign error in one manuscript affects two dependent manuscripts; three are withdrawn.</shortdescription></image>
       </figure>
       <p>On <em>7 October</em>, three manuscripts were withdrawn after a sign error affected one argument and two dependent papers.</p>
       <p>Two further manuscripts were added on <em>26 October</em>. The catalogue checked for this lesson contains <em>721 manuscripts in 373 families</em>.</p>
@@ -204,7 +204,7 @@
       <title>Our Turn to Investigate</title>
       <figure xml:id="ty-news-figure-investigation">
         <caption>Four questions for our own work.</caption>
-        <image source="ty-news/our-investigation.svg" width="100%"><shortdescription>Ask a question, test it, explain the pattern and state what the evidence establishes.</shortdescription></image>
+        <image source="ty-news/our-investigation" width="100%"><shortdescription>Ask a question, test it, explain the pattern and state what the evidence establishes.</shortdescription></image>
       </figure>
       <p>You can investigate <em>recurring decimals, 142857, Goldbach, perfect numbers</em> and many other questions.</p>
       <p>Keep your claim small enough to check, show your working, and invite another student to verify it.</p>
@@ -214,7 +214,7 @@
       <title>Choose a Video and a Question</title>
       <figure xml:id="ty-news-figure-go-match">
         <caption>The AlphaGo match result; the videos show the people behind the numbers.</caption>
-        <image source="ty-news/go-match.svg" width="100%"><shortdescription>AlphaGo wins games one, two, three and five; Lee Sedol wins game four.</shortdescription></image>
+        <image source="ty-news/go-match" width="100%"><shortdescription>AlphaGo wins games one, two, three and five; Lee Sedol wins game four.</shortdescription></image>
       </figure>
       <p><url href="https://www.youtube.com/watch?v=5hRNlfAUeEE" visual="Chess: EndGame — Computer History Museum"/>. What changed from 1996 to 1997?</p>
       <p><url href="https://www.youtube.com/watch?v=JNrXgpSEEIE" visual="Go: Move 37 — live commentary"/>. How do experts respond to a surprise?</p>

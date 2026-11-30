@@ -18,7 +18,7 @@
     <p>A <term>set</term> is a collection of distinct objects, called its <term>elements</term>. Imagine an oval labelled <m>A</m> with four separate solid dots labelled Spring, Summer, Autumn and Winter. Each dot represents one season.</p>
     <figure xml:id="figure-seasons-set">
       <caption>A set of four seasons.</caption>
-      <image source="sets/seasons.svg" width="95%">
+      <image source="sets/seasons" width="95%">
         <shortdescription>An oval labelled A contains four dotted elements: Spring, Summer, Autumn and Winter.</shortdescription>
         <description><p>The oval is labelled <m>A</m>. Four separate solid dots inside it are labelled Spring, Summer, Autumn and Winter. Each dot represents one distinct element.</p></description>
       </image>
@@ -54,7 +54,7 @@
     </div>
     <figure xml:id="figure-set-properties-multimodal">
       <caption>Lists and notation lead to a picture of distinct elements and subset containment.</caption>
-      <image source="sets/set-properties.svg" width="95%">
+      <image source="sets/set-properties" width="95%">
         <shortdescription>Lists A and B contain the same four distinct elements despite different order and a repeated 2. Nested ovals show C containing 2 and 4 inside A, which also contains 6 and 8.</shortdescription>
         <description><p>The two lists show <m>A=\{2,4,6,8\}</m> and <m>B=\{8,6,4,2,2\}</m>. Their order differs and <m>B</m> repeats 2, but their distinct elements are the same, so <m>A=B</m> and <m>\#A=\#B=4</m>. In the lower diagram, oval <m>C</m> contains 2 and 4 inside oval <m>A</m>; 6 and 8 are also in <m>A</m>, so <m>C\subset A</m>.</p></description>
       </image>
@@ -79,7 +79,7 @@
     <p>Integers include zero, the positive counting numbers and their negative partners. The log tables write them as <m>\mathbb{Z}=\{\ldots,-3,-2,-1,0,1,2,3,\ldots\}</m>. We can also write <m>\mathbb{Z}=\{0,\pm1,\pm2,\pm3,\ldots\}</m>. The symbol <m>\pm2</m> is a compact way to show the pair <m>-2</m> and <m>2</m>; zero appears once.</p>
     <figure xml:id="figure-integer-roster">
       <caption>The integer list and the number line show negative and positive partners around zero.</caption>
-      <image source="sets/integer-roster.svg" width="95%">
+      <image source="sets/integer-roster" width="95%">
         <shortdescription>A number line marks the integers from negative three to positive three. Opposite numbers are paired around zero, and the roster form shows zero, plus or minus one, plus or minus two, and so on.</shortdescription>
         <description><p>The number line has labelled integer points at <m>-3,-2,-1,0,1,2,3</m>. The labels above pair <m>-1</m> with <m>1</m> and <m>-2</m> with <m>2</m>. Below, the roster form reads <m>\mathbb{Z}=\{0,\pm1,\pm2,\ldots\}</m>. The zero is a single integer; each <m>\pm k</m> contributes both <m>-k</m> and <m>k</m>.</p></description>
       </image>
@@ -88,7 +88,7 @@
     <p>Real numbers are all the numbers represented by points on the number line. They include rational numbers and numbers such as <m>\sqrt{2}</m> and <m>\pi</m>. We can picture the four sets nested inside one another:</p>
     <figure xml:id="figure-four-number-sets">
       <caption>The number sets grow from natural numbers to all real numbers.</caption>
-      <image source="sets/number-sets-hierarchy.svg" width="95%">
+      <image source="sets/number-sets-hierarchy" width="95%">
         <shortdescription>Four nested regions show natural numbers inside integers, integers inside rational numbers, and rational numbers inside real numbers.</shortdescription>
         <description><p>The outer region is the real numbers <m>\mathbb{R}</m> and includes examples such as <m>\sqrt{2}</m> and <m>\pi</m>. Inside it, the rational numbers <m>\mathbb{Q}</m> include fractions such as <m>-\frac{3}{4}</m> and <m>\frac{1}{2}</m>. The integers <m>\mathbb{Z}</m> include negative whole numbers, zero and positive whole numbers. The innermost region contains the natural numbers <m>\mathbb{N}=\{1,2,3,\ldots\}</m>. Thus <m>\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}</m>.</p></description>
       </image>
@@ -111,7 +111,7 @@
     <p>Place the 5 shared students first. Then <m>15-5=10</m> play football only, and <m>12-5=7</m> play an instrument only. These are the three regions inside the two ovals.</p>
     <figure xml:id="figure-two-set-regions">
       <caption>Two overlapping ovals show three regions.</caption>
-      <image source="sets/two-set-regions.svg" width="95%">
+      <image source="sets/two-set-regions" width="95%">
         <shortdescription>Ten students are in F only, five are in both sets, and seven are in M only; the union has 22 students.</shortdescription>
         <description><p>Two overlapping ovals are labelled <m>F</m> and <m>M</m>. The regions contain 10 in <m>F</m> only, 5 in <m>F\cap M</m>, and 7 in <m>M</m> only. The union contains <m>10+5+7=22</m> students. There is no universal-set rectangle.</p></description>
       </image>
@@ -147,7 +147,7 @@
     </ul>
     <figure xml:id="figure-even-set-representations">
       <caption>The rule, list and single oval describe the same set.</caption>
-      <image source="sets/even-set-representations.svg" width="95%">
+      <image source="sets/even-set-representations" width="95%">
         <shortdescription>A single oval E contains the even elements 2, 4, 6, 8 and 10. Each element has a solid dot. The odd candidates 1, 3, 5, 7, 9 and 11 are shown outside, with matching dots and label sizes.</shortdescription>
         <description><p>The diagram uses one oval labelled <m>E</m>. Inside it, the even elements 2, 4, 6, 8 and 10 are arranged in a loose pattern rather than a row; each number is paired with a solid element dot. Outside the oval, the odd candidates 1, 3, 5, 7, 9 and 11 have dots and labels of the same size. No universal-set rectangle is drawn. The rule says that <m>E</m> contains the even numbers in <m>D=\{1,2,3,4,5,6,7,8,9,10,11\}</m>, and the list gives <m>E=\{2,4,6,8,10\}</m>.</p></description>
       </image>
@@ -252,7 +252,7 @@
     <p>Now compare a different choice of <m>U</m>: the three traffic-light states red, amber and green. The diagram shows that the complement changes when the universal set changes.</p>
     <figure xml:id="figure-complement-depends-on-universe">
       <caption>The complement depends on the chosen universal set.</caption>
-      <image source="sets/complement-depends-on-U.svg" width="95%">
+      <image source="sets/complement-depends-on-U" width="95%">
         <shortdescription>Two Venn diagrams show the complement of red in different universes: black cards in a 52-card pack, and amber and green in the set of traffic-light states.</shortdescription>
         <description><p>The first rectangle represents a standard pack of 52 cards. An oval <m>A</m> contains the 26 red cards; the digitally shaded region inside <m>U</m> but outside <m>A</m> is <m>A^c</m>, the 26 black cards. The second rectangle represents the three traffic-light states <m>U=\{\text{red},\text{amber},\text{green}\}</m>. Its oval <m>A</m> contains the red state, while the shaded region contains amber and green, so <m>A^c=\{\text{amber},\text{green}\}</m>. In both diagrams, the rectangle sets the boundary: objects outside <m>U</m> are not part of the complement.</p></description>
       </image>
@@ -271,7 +271,7 @@
     <p>The <term>complement</term> of <m>A</m> is the part of <m>U</m> outside <m>A</m>. We write <m>A^c</m>, read “A complement”. It contains the elements in the specified universal set that are not in <m>A</m>.</p>
     <figure xml:id="figure-universe-complement">
       <caption>The complement is inside <m>U</m> and outside <m>A</m>.</caption>
-      <image source="sets/universe-complement.svg" width="95%">
+      <image source="sets/universe-complement" width="95%">
         <shortdescription>Digital shading marks the part of rectangle U outside oval A as A complement.</shortdescription>
         <description><p>The rectangle represents <m>U</m>, and the oval represents <m>A</m>. Digital shading marks the part within <m>U</m> but outside <m>A</m>, labelled <m>A^c</m>. On paper, leave the other region blank and use only a few clear hatch strokes in the complement.</p></description>
       </image>
@@ -308,7 +308,7 @@
     <p>Keep the universal set of 52 playing cards. Let <m>R</m> be the red cards and <m>B</m> the black cards. The two sets do not overlap, because a card cannot be both red and black.</p>
     <figure xml:id="figure-card-suits-disjoint">
       <caption>Spades and hearts are disjoint within a pack of cards.</caption>
-      <image source="sets/cards-disjoint.svg" width="95%">
+      <image source="sets/cards-disjoint" width="95%">
         <shortdescription>Separate ovals for spades and hearts sit inside U; clubs and diamonds lie outside both.</shortdescription>
         <description><p>The universal set is a standard pack of cards. Separate ovals show spades and hearts. Clubs and diamonds lie inside the rectangle but outside both ovals. Spades and hearts are disjoint, but they are not complements of one another.</p></description>
       </image>
@@ -331,7 +331,7 @@
   <p>Let <m>A=\{1,2,3\}</m> and <m>B=\{2,4,6,8\}</m>. Define <m>f:A\to B</m> by <m>f(x)=2x</m>. The <term>domain</term> is A, the set of allowed inputs. The <term>codomain</term> is B, the set declared to contain the outputs. The <term>image</term> (also called the range in some school texts) consists of the outputs actually reached: <m>f(A)=\{2,4,6\}</m>.</p>
   <figure xml:id="figure-sets-domain-codomain">
     <caption>Functions are mappings between sets. The codomain can contain elements that are never reached.</caption>
-    <image source="sets/domain-codomain.svg" width="95%">
+    <image source="sets/domain-codomain" width="95%">
       <shortdescription>Three inputs 1, 2, 3 map to outputs 2, 4, 6. Codomain B also contains 8, which is not reached.</shortdescription>
       <description><p>The left oval A contains 1, 2 and 3. The right oval B contains 2, 4, 6 and 8. Arrows connect 1 to 2, 2 to 4 and 3 to 6. Thus A is the domain, B is the codomain, and the image is the three-element set containing 2, 4 and 6. No arrow leads to 8.</p></description>
     </image>
@@ -379,7 +379,7 @@
     <p>A survey records set totals <m>\#A=20</m>, <m>\#B=18</m> and <m>\#C=15</m>. There are 5 in <m>A</m> and <m>B</m> only, 4 in <m>A</m> and <m>C</m> only, 3 in <m>B</m> and <m>C</m> only, and 2 in all three.</p>
     <figure xml:id="figure-three-set-regions">
       <caption>Three overlapping sets create seven regions in the union.</caption>
-      <image source="sets/three-set-regions.svg" width="95%">
+      <image source="sets/three-set-regions" width="95%">
         <shortdescription>Three overlapping circles show seven inside regions: 9, 8, 6, 5, 4, 3 and 2.</shortdescription>
         <description><p>Three overlapping circles labelled <m>A</m>, <m>B</m> and <m>C</m> create seven regions in the union: 9 in <m>A</m> only; 8 in <m>B</m> only; 6 in <m>C</m> only; 5 in <m>A</m> and <m>B</m> only; 4 in <m>A</m> and <m>C</m> only; 3 in <m>B</m> and <m>C</m> only; and 2 in all three. Together these regions contain 37 elements.</p></description>
       </image>

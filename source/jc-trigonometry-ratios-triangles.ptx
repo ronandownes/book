@@ -10,7 +10,7 @@
 <p>From the marked angle, name the sides: the <term>opposite</term> side is across from <m>\theta</m>; the <term>adjacent</term> side is the shorter side touching <m>\theta</m>; the <term>hypotenuse</term> is opposite the right angle. The diagrams use red for opposite, blue for adjacent and green for hypotenuse.</p>
 <figure xml:id="trig-included-angle-diagrams">
 <caption>Read the included angle between the two sides in each ratio. The colour of that angle matches the side opposite it: unmarked angle and adjacent side are blue; marked angle and opposite side are red; right angle and hypotenuse are green.</caption>
-<image source="trigonometry/trigonometry-included-angles.svg" width="100%">
+<image source="trigonometry/trigonometry-included-angles" width="100%">
 <description>Three flat right-angled triangles. In the sine triangle, dark arrows mark the red opposite side and green hypotenuse; the included angle at the top is highlighted blue and the omitted blue adjacent side is labelled a. In the cosine triangle, arrows mark the blue adjacent side and green hypotenuse; the included marked angle theta is highlighted red and the omitted red opposite side is labelled o. In the tangent triangle, arrows mark the red opposite side and blue adjacent side; their included right angle is highlighted green and the omitted green hypotenuse is labelled h. Each triangle has an interior marked-angle arc and a right-angle square labelled 90 degrees.</description>
 </image>
 </figure>
@@ -69,7 +69,7 @@
 <p>For acute angles, sine increases towards 1, cosine decreases towards 0, and tangent increases. The tangent graph does not turn into a wave in this right-triangle range: it rises without bound as the angle approaches 90 degrees and has a vertical asymptote there.</p>
 <figure xml:id="trig-ratio-graph">
 <caption>As the marked angle moves from 0 degrees to 90 degrees, sine rises, cosine falls, and tangent leaves its separate plotted scale as it approaches the vertical asymptote at 90 degrees. The two vertical scales are labelled.</caption>
-<image source="trigonometry/trigonometry-ratio-graph.svg" width="100%">
+<image source="trigonometry/trigonometry-ratio-graph" width="100%">
 <description>Axes show marked angle in degrees from 0 to 90. On the left scale from 0 to 1, red sine increases and blue cosine decreases. On the right scale from 0 to 5, dark tangent increases and leaves the plotted scale before 90 degrees. A vertical dashed line at 90 degrees marks the asymptote. The graph values at 0 and 90 degrees are approached as limits; the endpoints do not describe non-degenerate right triangles.</description>
 </image>
 </figure>

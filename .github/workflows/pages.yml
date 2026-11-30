@@ -308,21 +308,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra
-      - name: Prepare PDF cover image
-        run: |
-          set -euo pipefail
-          python - <<'PY'
-          from pathlib import Path
-          from PIL import Image
-
-          source = Path("assets/well-connected-maths-cover.webp")
-          destination = Path("assets/well-connected-maths-cover.pdf")
-          with Image.open(source) as image:
-              image.convert("RGB").save(destination, "PDF", resolution=300.0)
-          if destination.stat().st_size < 10000:
-              raise SystemExit("The prepared PDF cover is unexpectedly small.")
-          print(f"Prepared PDF cover from {source}: {destination.stat().st_size:,} bytes")
-          PY
+      - name: Prepare print assets
+        run: python scripts/prepare_print_assets.py
       - name: Build print PDF
         run: pretext build print
       - name: Stage the home page, web book and PDF
