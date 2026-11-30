@@ -304,10 +304,18 @@ jobs:
           assert count > 0, "No HTML pages received the shared favicon"
           print(f"Applied shared five-dot favicon to {count} pages")
           PY
+      - name: Install LaTeX for the print edition
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-latex-extra
+      - name: Build print PDF
+        run: pretext build print
+      - name: Stage the home page, web book and PDF
+        run: pretext deploy --stage-only
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: output/web
+          path: output/stage
 
   deploy:
     environment:
