@@ -413,6 +413,23 @@
     <p>The geometry reference distinguishes three levels: a fully rigorous account for advanced readers, a semiformal level suitable for many secondary students, and an informal level suited to younger learners. Different levels of explanation are legitimate, but we must not confuse illustrative evidence with deductive proof.</p>
     <p>See the opening sections of <xref ref="geometry-appendix-b" text="title"/> as its transcription is completed and verified.</p>
   </section>
+
+<section xml:id="mathematical-problem-solving"><title>Mathematical Problem-solving</title>
+<paragraphs xml:id="problem-solving-heuristics"><title>A toolkit for mathematical problem-solving</title>
+<p>A <term>heuristic</term><idx>heuristic</idx> is a useful strategy for making progress when a solution is not immediately apparent. It is not a guarantee of success. Pólya's <xref ref="ref-polya"/> contains a dictionary of such strategies. Throughout this book we will develop and revisit a toolkit of our own, including:</p>
+<ul>
+<li><p><em>Specialise.</em> Investigate a simpler or more manageable case.</p></li>
+<li><p><em>Use analogy.</em> Recall a related problem and adapt its solution.</p></li>
+<li><p><em>Change representation.</em> Draw a diagram, construct a table or express the relationship algebraically.</p></li>
+<li><p><em>Work backwards.</em> Start with the desired result and ask what would make it possible.</p></li>
+<li><p><em>Search systematically.</em> Organise possibilities, use constraints and eliminate impossible cases.</p></li>
+<li><p><em>Look for a pattern.</em> Use examples to form a conjecture, then establish whether it is true.</p></li>
+<li><p><em>Look back and generalise.</em> Check the result, compare methods and ask what can be reused.</p></li>
+</ul>
+<p>Learning to learn, or <term>metacognition</term><idx>metacognition</idx>, includes planning, monitoring and evaluating our own thinking. Ask yourself why you chose a method, whether it is working, what to change if you are stuck and what you could learn from the solution. We will return to these questions throughout the book.</p>
+<p>Our worked examples aim to expose the reasoning behind a solution, not just display its completed calculation. We gradually reduce the guidance as learners develop the knowledge and confidence to make their own decisions.</p>
+</paragraphs>
+</section>
 </appendix>
 
 
