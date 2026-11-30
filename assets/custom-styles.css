@@ -251,3 +251,29 @@
   color: #292b30 !important;
   border-left-color: #a3a19c !important;
 }
+
+
+/* Display the front cover on the digital book's front-matter page. */
+#ptx-content > section#mathematics-book-3.frontmatter::before {
+  content: "";
+  display: block;
+  width: min(100%, 28rem);
+  aspect-ratio: 2 / 3;
+  margin: 0 auto 1.25rem;
+  background: url("well-connected-maths-cover.webp") center / contain no-repeat;
+}
+
+/* Keep the title and author available to assistive technology while the
+   cover artwork supplies the visible title-page design. */
+#ptx-content > section#mathematics-book-3.frontmatter > .heading,
+#ptx-content > section#mathematics-book-3.frontmatter > .author {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
