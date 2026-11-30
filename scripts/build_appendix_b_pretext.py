@@ -21,7 +21,7 @@ xmlid='{http://www.w3.org/XML/1998/namespace}id'
 # The checked-in semantic transcription must survive the build.
 native=ET.parse(out).getroot() if out.exists() else None
 root=ET.Element('appendix',{xmlid:'geometry-appendix-b'}); ET.SubElement(root,'title').text='Geometry for Post-primary School Mathematics'
-intro=ET.SubElement(root,'introduction'); p=ET.SubElement(intro,'p');p.text='Updated for the 2018 Junior Cycle Mathematics Specification. '; ET.SubElement(p,'url',{'href':URL,'visual':'Official source PDF (NCCA)'});toc=ET.SubElement(intro,'paragraphs',{xmlid:'geometry-app-b-contents'});ET.SubElement(toc,'title').text='Contents'
+intro=ET.SubElement(root,'introduction'); p=ET.SubElement(intro,'p');p.text='Updated for the 2018 Junior Cycle Mathematics Specification. '; ET.SubElement(p,'url',{'href':URL,'visual':'Official source PDF (NCCA)'})
 slugs={'1':'introduction','2':'system','3':'guiding-principles','4':'outline','5':'terms','6':'theory','6.1':'length-distance','6.2':'angles','6.3':'degrees','6.4':'congruent-triangles','6.5':'parallels','6.6':'perpendicular-lines','6.7':'quadrilaterals','6.8':'ratios-similarity','6.9':'pythagoras','6.10':'area','6.11':'circles','6.12':'special-triangle-points','7':'constructions','8':'teaching-approaches','9':'jcol','10':'jchl','11':'lcfl','12':'lcol','13':'lchl'}
 figures=set(); counts={}; serial=0; headings=[]; main=None; current=intro; block=None
 
@@ -92,12 +92,7 @@ def body_group(page,group):
         serial+=1; r=fitz.Rect(group[0]['bbox']);[r.include_rect(fitz.Rect(b['bbox'])) for b in group[1:]]; svg(target(),page,(r.x0-1,r.y0-1,r.x1+1,r.y1+1),f'math-block-{serial}', 'Original mathematical notation and layout from source page '+str(page.number+1),'100%')
     else:para(target(),t)
 
-index=ET.SubElement(root,'section',{xmlid:'geometry-app-b-at-a-glance'}); ET.SubElement(index,'title').text='At a glance: Definitions, Axioms, Theorems and Corollaries'
-for i in range(3):
-    for b in doc[i].get_text('blocks'):
-        if b[0]<130 or (i==0 and b[1]<330):continue
-        t=norm(b[4]).strip().replace('\n',' ')
-        if t and b[1]<790:para(index,cleaned(t))
+index=ET.SubElement(root,'section',{xmlid:'geometry-app-b-at-a-glance'}); ET.SubElement(index,'title').text='Contents'
 
 for i in range(3,49):
     page=doc[i]; blocks=[b for b in page.get_text('dict')['blocks'] if b['type']==0 and b['bbox'][0]>=130 and b['bbox'][1]<720 and plain(b)]
@@ -136,8 +131,26 @@ assert counts.get('Theorem')==set(range(1,22)),counts.get('Theorem')
 assert counts.get('Proposition')==set(range(1,21)),counts.get('Proposition')
 assert counts.get('Corollary')==set(range(1,7)),counts.get('Corollary')
 assert set(slugs).issubset({n for n,_,_ in headings}),headings
-for n,title,ident in [('', 'At a glance: Definitions, Axioms, Theorems and Corollaries','geometry-app-b-at-a-glance')]+headings:
-    p=ET.SubElement(toc,'p');ET.SubElement(p,'xref',{'ref':ident,'text':'custom'}).text=(n+' '+title).strip()
+def toc_entry(parent,label,ident):
+    item=ET.SubElement(parent,'li')
+    p=ET.SubElement(item,'p')
+    ET.SubElement(p,'xref',{'ref':ident,'text':'custom'}).text=label
+    return item
+
+toc_list=ET.SubElement(index,'ul')
+toc_items={}
+toc_children={}
+for n,title,ident in headings:
+    label=(n+' '+title).strip()
+    if '.' in n:
+        parent_number=n.rsplit('.',1)[0]
+        if parent_number not in toc_items:
+            raise RuntimeError(f'Missing contents parent {parent_number} for {n}')
+        if parent_number not in toc_children:
+            toc_children[parent_number]=ET.SubElement(toc_items[parent_number],'ul')
+        toc_items[n]=toc_entry(toc_children[parent_number],label,ident)
+    else:
+        toc_items[n]=toc_entry(toc_list,label,ident)
 para(current,'© 2017 Government of Ireland')
 # Restore the reviewed native opening, including footnotes and LaTeX.
 # Keep the generated remainder, rather than replacing the complete appendix
