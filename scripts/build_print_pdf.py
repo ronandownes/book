@@ -11,42 +11,24 @@ LATEX_DIR = ROOT / "output" / "print-latex"
 LATEX_SOURCE = LATEX_DIR / "main.tex"
 LATEX_PDF = LATEX_DIR / "main.pdf"
 PRINT_PDF = ROOT / "output" / "print" / "well-connected-maths.pdf"
-SVG_GRAPHIC = re.compile(r"(external/[^{}\s]+)\.svg(?=})", re.IGNORECASE)
+SVG_SUFFIX = re.compile(r"\.svg\b", re.IGNORECASE)
+PDF_ASSET = re.compile(r"(external/[^\s{}]+\.pdf)", re.IGNORECASE)
 
 
 def use_prepared_pdf_graphics() -> int:
     source = LATEX_SOURCE.read_text(encoding="utf-8")
+    updated, count = SVG_SUFFIX.subn(".pdf", source)
 
-    def pdf_graphic(match: re.Match[str]) -> str:
-        relative_pdf = Path(match.group(1) + ".pdf")
-        pdf_path = LATEX_DIR / relative_pdf
-        if not pdf_path.is_file():
-            raise SystemExit(
-                "PreTeXt requested an SVG for print, but its prepared PDF is missing: "
-                + relative_pdf.as_posix()
-            )
-        return relative_pdf.as_posix()
+    missing = sorted(
+        relative
+        for relative in set(PDF_ASSET.findall(updated))
+        if not (LATEX_DIR / relative).is_file()
+    )
+    if missing:
+        raise SystemExit("Missing PDF graphics in the print folder: " + ", ".join(missing))
 
-    updated, count = SVG_GRAPHIC.subn(pdf_graphic, source)
-    if count == 0:
-        pdf_graphics = set(
-            re.findall(r"(external/[^{}\\s]+)\\.pdf(?=})", source, re.IGNORECASE)
-        )
-        if not pdf_graphics:
-            raise SystemExit(
-                "PreTeXt generated neither SVG references nor explicit prepared PDF graphics."
-            )
-        missing = sorted(
-            graphic + ".pdf"
-            for graphic in pdf_graphics
-            if not (LATEX_DIR / (graphic + ".pdf")).is_file()
-        )
-        if missing:
-            raise SystemExit("Prepared print graphics are missing: " + ", ".join(missing))
-        print(f"PreTeXt selected {len(pdf_graphics)} prepared PDF graphics directly.")
-        return 0
     LATEX_SOURCE.write_text(updated, encoding="utf-8")
-    print(f"Using prepared PDF versions of {count} SVG graphics in the print edition.")
+    print(f"Prepared LaTeX with {count} SVG references redirected to PDF assets.")
     return count
 
 
