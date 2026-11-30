@@ -75,6 +75,7 @@ def main() -> None:
     included = sorted({name for name in includes if name and
                       name not in SKIP and
                       not name.endswith("-appendix-section.ptx") and
+                      not name.startswith("curriculum/") and
                       not any(name.startswith(p) for p in SKIP_PREFIXES)})
     paths = [ROOT / "main.ptx", *(ROOT / name for name in included)]
     total = 0

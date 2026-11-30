@@ -45,21 +45,8 @@ jobs:
           test "$(wc -c < assets/cicadas/periodical-cicadas-tree-2024.jpg)" -gt 50000
           test "$(wc -c < assets/cicadas/magicicada-tredecim-2024.jpg)" -gt 50000
           test "$(wc -c < assets/cicadas/magicicada-septendecim-2024.jpg)" -gt 50000
-      - name: Generate JC and LC Ordinary Level learning outcomes
-        run: |
-          set -euo pipefail
-          python -m pip install requests beautifulsoup4 pymupdf
-          mkdir -p assets/syllabus
-          curl --fail --location --retry 3 --connect-timeout 15 --max-time 120 --silent --show-error "https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf" --output assets/syllabus/LC_Mathematics_Syllabus_2015.pdf
-          python scripts/build_intro_outcomes.py
-          python scripts/build_outcome_pages.py
-          python scripts/audit_mathematical_notation.py
-          for strand in number geometry algebra statistics; do
-            test -s "source/jc-${strand}-outcomes.ptx"
-          done
-          for strand in statistics geometry number algebra functions; do
-            test -s "source/lc-ol-${strand}-outcomes.ptx"
-          done
+      - name: Validate supplied curriculum sources
+        run: python scripts/validate_curriculum.py
       - name: Add section-start Learning Intentions
         run: |
           set -euo pipefail
@@ -211,22 +198,25 @@ jobs:
           cp assets/strand-outcomes.css output/web/strand-outcomes.css
           python - <<'PY'
           from pathlib import Path
-          from lxml import html
+          from lxml import etree, html
           root = Path("output/web")
-          prefix = ("jc-outcomes-", "lc-ol-statistics-", "lc-ol-geometry-", "lc-ol-number-", "lc-ol-algebra-", "lc-ol-functions-")
+          ns = {"xml": "http://www.w3.org/XML/1998/namespace"}
+          ids = set()
+          for source in Path("source/curriculum").glob("*.ptx"):
+              ids.update(etree.parse(str(source)).xpath("//@xml:id", namespaces=ns))
           for page in root.glob("*.html"):
               text = page.read_text(encoding="utf-8")
               doc = html.fromstring(text)
-              if not any((s.get("id") or "").startswith(prefix) for s in doc.xpath("//section[@id]")):
+              if not ids.intersection(doc.xpath("//section/@id | //article/@id")):
                   continue
-              tag = '<link rel="stylesheet" href="strand-outcomes.css?v=2" data-strand-outcomes="true"/>'
+              tag = '<link rel="stylesheet" href="strand-outcomes.css?v=3" data-strand-outcomes="true"/>'
               if "</head>" in text:
                   page.write_text(text.replace("</head>", "  " + tag + "\n</head>", 1), encoding="utf-8")
           PY
-      - name: Complete and verify all 55 JC and LC OL outcome displays
-        run: |
-          set -euo pipefail
-          python scripts/add_outcome_displays.py
+      - name: Verify all 100 native curriculum outcomes and topics
+        run: python scripts/validate_curriculum.py --rendered
+      - name: Preserve curriculum permalinks
+        run: python scripts/redirect_curriculum_links.py
       - name: Verify active JC, LC Ordinary and Higher Level Parts
         run: |
           set -euo pipefail

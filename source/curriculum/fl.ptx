@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<appendix xml:id="lc-fl-learning-outcomes-appendix"><title>Leaving Certificate Foundation Level — Learning Outcomes</title>
+<introduction><p><alert>Learning outcomes — Version 6.</alert> Source: Mathematics Syllabus, Foundation, Ordinary &amp; Higher Level, for examination from 2015 (pp. 15–43).</p>
+<p>This document contains the Foundation Level outcomes, separately from the other levels.</p>
+<p>The official Algebra and Functions strands are combined for consistency with Junior Cycle. The codes used here are editorial identifiers; the original syllabus topic numbers are shown throughout.</p></introduction>
+<section xml:id="lc-fl-common"><title>Learning outcomes common to all strands</title>
+<p><em>At each syllabus level students should be able to:</em></p>
+<p><ul><li xml:id="lc-fl-common-list-1-1"><p>explore patterns and formulate conjectures</p></li><li xml:id="lc-fl-common-list-1-2"><p>explain findings</p></li><li xml:id="lc-fl-common-list-1-3"><p>justify conclusions</p></li><li xml:id="lc-fl-common-list-1-4"><p>communicate mathematics verbally and in written form</p></li><li xml:id="lc-fl-common-list-1-5"><p>apply their knowledge and skills to solve problems in familiar and unfamiliar contexts</p></li><li xml:id="lc-fl-common-list-1-6"><p>analyse information presented verbally and translate it into mathematical form</p></li><li xml:id="lc-fl-common-list-1-7"><p>devise, select and use appropriate mathematical models, formulae or techniques to process information and to draw relevant conclusions.</p></li></ul></p>
+</section>
+<section xml:id="lc-fl-number-strand"><title>Number strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="lc-fl-n1"><title>N1 — Number systems</title>
+<p><em>Official syllabus: 3.1; pp. 28, 30</em></p>
+<p><alert>Descriptor:</alert> N: the set of natural numbers, <m>\mathbb N=\{1,2,3,4,\ldots\}</m>. Z: the set of integers, including 0. Q: the set of rational numbers. Number: they develop a unified understanding of number, recognising fractions, decimals (that have a finite or a repeating decimal representation), and percentages as different representations of rational numbers. Addition, subtraction, multiplication, and division and extend their whole number understanding to rational numbers, maintaining the properties of operations and the relationships between addition and subtraction, and multiplication and division. Explaining and interpreting the rules for addition, subtraction, multiplication and division with negative numbers by applying the properties of arithmetic, and by viewing negative numbers in terms of everyday contexts (e.g., amounts owed or temperatures below zero) Representing problems set in context, using diagrams to solve the problems so they can appreciate how the mathematical concepts are related to real life. Solve problems involving fractional amounts set in context.</p>
+<p><ul><li xml:id="lc-fl-n1-list-1-1"><p>revisit the operations of addition, multiplication, subtraction and division in the following domains:<ul><li xml:id="lc-fl-n1-list-1-1-1"><p>N of natural numbers</p></li><li xml:id="lc-fl-n1-list-1-1-2"><p>Z of integers</p></li><li xml:id="lc-fl-n1-list-1-1-3"><p>Q of rational numbers and use the number line to represent the order of these numbers</p></li></ul></p></li><li xml:id="lc-fl-n1-list-1-2"><p>investigate models such as decomposition, skip counting, arranging items in arrays and accumulating groups of equal size to make sense of the operations of addition, subtraction, multiplication and division, in N where the answer is in N including their inverse operations</p></li><li xml:id="lc-fl-n1-list-1-3"><p>investigate the properties of arithmetic: commutative, associative and distributive laws and the relationships between them</p></li><li xml:id="lc-fl-n1-list-1-4"><p>appreciate the order of operations, including the use of brackets</p></li><li xml:id="lc-fl-n1-list-1-5"><p>investigate models, such as the number line, to illustrate the operations of addition, subtraction, multiplication and division in Z</p></li><li xml:id="lc-fl-n1-list-1-6"><p>generalise and articulate observations of arithmetic operations</p></li><li xml:id="lc-fl-n1-list-1-7"><p>investigate models to help think about the operations of addition, subtraction, multiplication and division of rational numbers</p></li><li xml:id="lc-fl-n1-list-1-8"><p>consolidate the idea that equality is a relationship in which two mathematical expressions hold the same value</p></li><li xml:id="lc-fl-n1-list-1-9"><p>analyse solution strategies to problems</p></li><li xml:id="lc-fl-n1-list-1-10"><p>calculate percentages</p></li><li xml:id="lc-fl-n1-list-1-11"><p>use the equivalence of fractions, decimals and percentages to compare proportions</p></li><li xml:id="lc-fl-n1-list-1-12"><p>consolidate their understanding and their learning of factors, multiples and prime numbers in N and the relationship between ratio and proportion</p></li><li xml:id="lc-fl-n1-list-1-13"><p>check a result by considering whether it is of the right order of magnitude and by working the problem backwards; round off a result</p></li><li xml:id="lc-fl-n1-list-1-14"><p>make and justify estimates and approximations of calculations</p></li><li xml:id="lc-fl-n1-list-1-15"><p>present numerical answers to the degree of accuracy specified</p></li><li xml:id="lc-fl-n1-list-1-16"><p>express non-zero positive rational numbers in the form <m>a\times10^n</m>, where n <m>\in</m> Z and 1 <m>\le</m> a <m>&lt;</m> 10</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-n2"><title>N2 — Indices</title>
+<p><em>Official syllabus: 3.2; p. 30</em></p>
+<p><alert>Descriptor:</alert> Representing numbers as squares, cubes, square roots, and reciprocals</p>
+<p><ul><li xml:id="lc-fl-n2-list-1-1"><p>solve contextual problems involving numbers represented in the following ways: <m>\sqrt a,\ a^{1/2},\ a^2,\ a^3,\ \frac1a</m></p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-n3"><title>N3 — Arithmetic</title>
+<p><em>Official syllabus: 3.3; p. 32</em></p>
+<p><alert>Descriptor:</alert> Solving everyday problems, including problems involving mobile phone tariffs, currency transactions, shopping, VAT, meter readings, and timetables. Making value for money calculations and judgments. Using ratio and proportion. Measure and time.</p>
+<p><ul><li xml:id="lc-fl-n3-list-1-1"><p>solve problems that involve finding profit or loss, % profit or loss (on the cost price), discount, % discount, selling price, compound interest for not more than 3 years, income tax (standard rate only), net pay (including other deductions of specified amounts)</p></li><li xml:id="lc-fl-n3-list-1-2"><p>calculate, interpret and apply units of measure and time</p></li><li xml:id="lc-fl-n3-list-1-3"><p>solve problems that involve calculating average speed, distance and time</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-n4"><title>N4 — Length, area and volume</title>
+<p><em>Official syllabus: 3.4; p. 32</em></p>
+<p><alert>Descriptor:</alert> 2D shapes and 3D solids, including nets of solids. Using nets to analyse figures and to distinguish between surface area and volume. Problems involving perimeter, surface area and volume. Modelling real-world situations and solving a variety of problems (including multi-step problems) involving surface areas, and volumes of cylinders and rectangular solids. The circle, and develop an understanding of the relationship between its circumference, diameter and <m>\pi</m>.</p>
+<p><ul><li xml:id="lc-fl-n4-list-1-1"><p>investigate the nets of rectangular solids and cylinders</p></li><li xml:id="lc-fl-n4-list-1-2"><p>select and use suitable strategies to find length of the perimeter and the area of the following plane figures: disc, triangle, rectangle, square, and figures made from combinations of these</p></li><li xml:id="lc-fl-n4-list-1-3"><p>select and use suitable strategies to estimate the area of a combination of regular and irregular shapes</p></li><li xml:id="lc-fl-n4-list-1-4"><p>select and use suitable strategies to find the volume and surface area of rectangular solids, cylinders and spheres</p></li><li xml:id="lc-fl-n4-list-1-5"><p>draw and interpret scaled diagrams</p></li></ul></p>
+</subsection>
+</section>
+<section xml:id="lc-fl-geometry-and-trigonometry-strand"><title>Geometry and trigonometry strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="lc-fl-gt1"><title>GT1 — Synthetic geometry</title>
+<p><em>Official syllabus: 2.1; p. 24</em></p>
+<p><alert>Descriptor:</alert> Constructions and how to apply these in real-life situations. Dynamic geometry software. The instruments that are used to perform constructions with precision.</p>
+<p><ul><li xml:id="lc-fl-gt1-list-1-1"><p>revisit constructions 4,5,10,13 and 15 in real-life contexts</p></li><li xml:id="lc-fl-gt1-list-1-2"><p>draw a circle of given radius</p></li><li xml:id="lc-fl-gt1-list-1-3"><p>use the instruments: straight edge, compass, ruler, protractor and set square appropriately when drawing geometric diagrams</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-gt2"><title>GT2 — Co-ordinate geometry</title>
+<p><em>Official syllabus: 2.2; p. 24</em></p>
+<p><alert>Descriptor:</alert> Co-ordinating the plane. Linear relationships in real-life contexts and representing these relationships in tabular and graphical form. Equivalence of the slope of the graph and the rate of change of the relationship. Comparing linear relationships in real-life contexts, paying particular attention to the significance of the start value and the rate of change. The significance of the point of intersection of two linear relationships.</p>
+<p><ul><li xml:id="lc-fl-gt2-list-1-1"><p>select and use suitable strategies (graphic, numeric, mental) for finding solutions to real-life problems involving up to two linear relationships</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-gt3"><title>GT3 — Trigonometry</title>
+<p><em>Official syllabus: 2.3; p. 24</em></p>
+<p><alert>Descriptor:</alert> Right-angled triangles. Trigonometric ratios.</p>
+<p><ul><li xml:id="lc-fl-gt3-list-1-1"><p>apply the result of the theorem of Pythagoras to solve right-angled triangle problems of a simple nature involving heights and distances</p></li><li xml:id="lc-fl-gt3-list-1-2"><p>use trigonometric ratios to solve real world problems involving angles</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-gt4"><title>GT4 — Transformation geometry, enlargements</title>
+<p><em>Official syllabus: 2.4; p. 24</em></p>
+<p><alert>Descriptor:</alert> Translations, central symmetry, axial symmetry and rotations. Enlargements.</p>
+<p><ul><li xml:id="lc-fl-gt4-list-1-1"><p>locate axes of symmetry in simple shapes</p></li><li xml:id="lc-fl-gt4-list-1-2"><p>recognise images of points and objects under translation, central symmetry, axial symmetry and rotation</p></li><li xml:id="lc-fl-gt4-list-1-3"><p>investigate enlargements and their effect on area, paying attention to<ul><li xml:id="lc-fl-gt4-list-1-3-1"><p>centre of enlargement</p></li><li xml:id="lc-fl-gt4-list-1-3-2"><p>scale factor k where 0<m>&lt;</m>k<m>&lt;</m>1, k<m>&gt;</m>1 k <m>\in</m> Q</p></li></ul></p></li><li xml:id="lc-fl-gt4-list-1-4"><p>solve problems involving enlargements</p></li></ul></p>
+</subsection>
+</section>
+<section xml:id="lc-fl-algebra-and-functions-strand"><title>Algebra and functions strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="lc-fl-af1a"><title>AF1a — Generating arithmetic expressions from repeating patterns</title>
+<p><em>Official syllabus: 4.1(a); p. 36</em></p>
+<p><alert>Descriptor:</alert> Patterns and the rules that govern them; students construct an understanding of a relationship as that which involves a set of inputs, a set of outputs and a correspondence from each input to each output.</p>
+<p><ul><li xml:id="lc-fl-af1a-list-1-1"><p>use tables to represent a repeating-pattern situation</p></li><li xml:id="lc-fl-af1a-list-1-2"><p>generalise and explain patterns and relationships in words and numbers</p></li><li xml:id="lc-fl-af1a-list-1-3"><p>w rite arithmetic expressions for particular terms in a sequence</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-af1b"><title>AF1b — Representing situations with tables, diagrams and graphs</title>
+<p><em>Official syllabus: 4.1(b); p. 36</em></p>
+<p><alert>Descriptor:</alert> Relations derived from some kind of context – familiar, everyday situations, imaginary contexts or arrangements of tiles or blocks. Students look at various patterns and make predictions about what comes next.</p>
+<p><ul><li xml:id="lc-fl-af1b-list-1-1"><p>use tables, diagrams and graphs as tools for representing and analysing linear patterns and relationships</p></li><li xml:id="lc-fl-af1b-list-1-2"><p>develop and use their own generalising strategies and ideas and consider those of others</p></li><li xml:id="lc-fl-af1b-list-1-3"><p>present and interpret solutions, explaining and justifying methods, inferences and reasoning</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-af1c"><title>AF1c — Finding formulae</title>
+<p><em>Official syllabus: 4.1(c); p. 36</em></p>
+<p><alert>Descriptor:</alert> Ways to express a general relationship arising from a pattern or context.</p>
+<p><ul><li xml:id="lc-fl-af1c-list-1-1"><p>find the underlying formula written in words from which the data is derived (linear relationships)</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-af1d"><title>AF1d — Examining algebraic relationships</title>
+<p><em>Official syllabus: 4.1(d); p. 36</em></p>
+<p><alert>Descriptor:</alert> Features of a linear relationship and how these features appear in the different representations. Constant rate of change. Proportional relationships.</p>
+<p><ul><li xml:id="lc-fl-af1d-list-1-1"><p>show that relations have features that can be represented in a variety of ways</p></li><li xml:id="lc-fl-af1d-list-1-2"><p>distinguish those features that are especially useful to identify and point out how those features appear in different representations: in tables, graphs, physical models, and formulae expressed in words</p></li><li xml:id="lc-fl-af1d-list-1-3"><p>use the representations to reason about the situation from which the relationship is derived and communicate their thinking to others</p></li><li xml:id="lc-fl-af1d-list-1-4"><p>discuss rate of change and the y-intercept; consider how these relate to the context from which the relationship is derived, and identify how they can appear in a table, in a graph and in a formula</p></li><li xml:id="lc-fl-af1d-list-1-5"><p>decide if two linear relationships have a common value</p></li><li xml:id="lc-fl-af1d-list-1-6"><p>recognise problems involving direct proportion and identify the necessary information to solve them</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-af1e"><title>AF1e — Relations without formulae</title>
+<p><em>Official syllabus: 4.1(e); p. 36</em></p>
+<p><alert>Descriptor:</alert> Using graphs to represent phenomena quantitatively.</p>
+<p><ul><li xml:id="lc-fl-af1e-list-1-1"><p>explore graphs of motion</p></li><li xml:id="lc-fl-af1e-list-1-2"><p>make sense of quantitative graphs and draw conclusions from them</p></li><li xml:id="lc-fl-af1e-list-1-3"><p>make connections between the shape of a graph and the story of a phenomenon</p></li><li xml:id="lc-fl-af1e-list-1-4"><p>describe both quantity and change of quantity on a graph</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-af1f"><title>AF1f — Expressions</title>
+<p><em>Official syllabus: 4.1(f); p. 36</em></p>
+<p><alert>Descriptor:</alert> Evaluating expressions derived from real life contexts.</p>
+<p><ul><li xml:id="lc-fl-af1f-list-1-1"><p>evaluate expressions given the value of the variables</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-af2"><title>AF2 — Solving equations</title>
+<p><em>Official syllabus: 4.2; p. 38</em></p>
+<p><alert>Descriptor:</alert> Solving linear equations set in context.</p>
+<p><ul><li xml:id="lc-fl-af2-list-1-1"><p>select and use suitable strategies (graphic, numeric, mental) for finding solutions to equations of the form: f(x) = g(x), with f(x) = ax+b, g(x) = cx+d, where a, b, c, d <m>\in</m> Q and interpret the results</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-af3"><title>AF3 — Inequalities</title>
+<p><em>Official syllabus: 4.3; p. 38</em></p>
+<p><alert>Descriptor:</alert> Solving linear inequalities set in context.</p>
+<p><ul><li xml:id="lc-fl-af3-list-1-1"><p>select and use suitable strategies (graphic, numeric, mental) for finding solutions to inequalities of the form:<ul><li xml:id="lc-fl-af3-list-1-1-1"><p>g(x) <m>\le</m> k, g(x) <m>\ge</m> k,</p></li><li xml:id="lc-fl-af3-list-1-1-2"><p>g(x) <m>&lt;</m> k, g(x) <m>&gt;</m> k, where g(x) = ax + b and a, b, k <m>\in</m> Q and interpret the results</p></li></ul></p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-af5"><title>AF5 — Functions</title>
+<p><em>Official syllabus: 5.1; p. 42</em></p>
+<p><alert>Descriptor:</alert> Functions as a special type of relationship. Representing linear functions set in context graphically.</p>
+<p><ul><li xml:id="lc-fl-af5-list-1-1"><p>recognise that a function assigns a unique output to a given input</p></li><li xml:id="lc-fl-af5-list-1-2"><p>graph functions of the form ax+b where a,b <m>\in</m> Q, x <m>\in</m> R</p></li></ul></p>
+</subsection>
+</section>
+<section xml:id="lc-fl-statistics-and-probability-strand"><title>Statistics and probability strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="lc-fl-sp1"><title>SP1 — Counting</title>
+<p><em>Official syllabus: 1.1; p. 16</em></p>
+<p><alert>Descriptor:</alert> Listing outcomes of experiments in a systematic way.</p>
+<p><ul><li xml:id="lc-fl-sp1-list-1-1"><p>list all possible outcomes of an experiment</p></li><li xml:id="lc-fl-sp1-list-1-2"><p>apply the fundamental principle of counting</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-sp2"><title>SP2 — Concepts of probability</title>
+<p><em>Official syllabus: 1.2; p. 16</em></p>
+<p><alert>Descriptor:</alert> The probability of an event occurring: students progress from informal to formal descriptions of probability. Predicting and determining probabilities. Difference between experimental and theoretical probability.</p>
+<p><ul><li xml:id="lc-fl-sp2-list-1-1"><p>decide whether an everyday event is likely or unlikely to occur</p></li><li xml:id="lc-fl-sp2-list-1-2"><p>recognise that probability is a measure on a scale of 0-1 of how likely an event is to occur</p></li><li xml:id="lc-fl-sp2-list-1-3"><p>use the language of probability to discuss events, including those with equally likely outcomes</p></li><li xml:id="lc-fl-sp2-list-1-4"><p>estimate probabilities from experimental data</p></li><li xml:id="lc-fl-sp2-list-1-5"><p>recognise that, if an experiment is repeated, there will be different outcomes and that increasing the number of times an experiment is repeated generally leads to better estimates of probability</p></li><li xml:id="lc-fl-sp2-list-1-6"><p>associate the probability of an event with its long-run, relative frequency</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-sp3"><title>SP3 — Outcomes of simple random processes</title>
+<p><em>Official syllabus: 1.3; p. 16</em></p>
+<p><alert>Descriptor:</alert> Finding the probability of equally likely outcomes.</p>
+<p><ul><li xml:id="lc-fl-sp3-list-1-1"><p>construct sample spaces for two independent events</p></li><li xml:id="lc-fl-sp3-list-1-2"><p>apply the principle that, in the case of equally likely outcomes, the probability is given by the number of outcomes of interest divided by the total number of outcomes (examples using coins, dice, spinners, containers with different coloured objects, playing cards, sports results, etc.)</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-sp4"><title>SP4 — Statistical reasoning with an aim to becoming a statistically aware consumer</title>
+<p><em>Official syllabus: 1.4; p. 16</em></p>
+<p><alert>Descriptor:</alert> Situations where statistics are misused and learn to evaluate the reliability and quality of data and data sources. Different types of data.</p>
+<p><ul><li xml:id="lc-fl-sp4-list-1-1"><p>engage in discussions about the purpose of statistics and recognise misconceptions and misuses of statistics</p></li><li xml:id="lc-fl-sp4-list-1-2"><p>discuss populations and samples</p></li><li xml:id="lc-fl-sp4-list-1-3"><p>decide to what extent conclusions can be generalised</p></li><li xml:id="lc-fl-sp4-list-1-4"><p>work with different types of data:<ul><li xml:id="lc-fl-sp4-list-1-4-1"><p>categorical: nominal or ordinal</p></li><li xml:id="lc-fl-sp4-list-1-4-2"><p>numerical: discrete or continuous in order to clarify the problem at hand</p></li></ul></p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-sp5"><title>SP5 — Finding, collecting and organising data</title>
+<p><em>Official syllabus: 1.5; p. 18</em></p>
+<p><alert>Descriptor:</alert> The use of statistics to gather information from a selection of the population with the intention of making generalisations about the whole population. Formulating a statistics question based on data that vary, allowing for distinction between different types of data.</p>
+<p><ul><li xml:id="lc-fl-sp5-list-1-1"><p>clarify the problem at hand</p></li><li xml:id="lc-fl-sp5-list-1-2"><p>formulate one (or more) questions that can be answered with data</p></li><li xml:id="lc-fl-sp5-list-1-3"><p>explore different ways of collecting data</p></li><li xml:id="lc-fl-sp5-list-1-4"><p>generate data, or source data from other sources including the internet</p></li><li xml:id="lc-fl-sp5-list-1-5"><p>select a sample from a population (Simple Random Sample)</p></li><li xml:id="lc-fl-sp5-list-1-6"><p>recognise the importance of representativeness so as to avoid biased samples</p></li><li xml:id="lc-fl-sp5-list-1-7"><p>design a plan and collect data on the basis of above knowledge</p></li><li xml:id="lc-fl-sp5-list-1-8"><p>summarise data in diagrammatic form, including data presented in spreadsheets</p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-sp6"><title>SP6 — Representing data graphically and numerically</title>
+<p><em>Official syllabus: 1.6; p. 18</em></p>
+<p><alert>Descriptor:</alert> Methods of representing data. Students develop a sense that data can convey information and that organising data in different ways can help clarify what the data have to tell us. They see a data set as a whole and so are able to use proportions and measures of centre to describe the data.</p>
+<p><alert>Graphical</alert></p>
+<p><ul><li xml:id="lc-fl-sp6-list-1-1"><p>select appropriate methods to represent and describe the sample (univariate data only)</p></li><li xml:id="lc-fl-sp6-list-1-2"><p>evaluate the effectiveness of different displays in representing the findings of a statistical investigation conducted by others</p></li><li xml:id="lc-fl-sp6-list-1-3"><p>use pie charts, bar charts, line plots, histograms (equal intervals), stem and leaf plots to display data</p></li><li xml:id="lc-fl-sp6-list-1-4"><p>use appropriate graphical displays to compare data sets</p></li></ul></p>
+<p><alert>Numerical</alert></p>
+<p><ul><li xml:id="lc-fl-sp6-list-2-1"><p>use a variety of summary statistics to describe the data:<ul><li xml:id="lc-fl-sp6-list-2-1-1"><p>central tendency mean, median, mode</p></li><li xml:id="lc-fl-sp6-list-2-1-2"><p>variability – range</p></li></ul></p></li></ul></p>
+</subsection>
+<subsection xml:id="lc-fl-sp7"><title>SP7 — Analysing, interpreting and drawing conclusions from data</title>
+<p><em>Official syllabus: 1.7; p. 20</em></p>
+<p><alert>Descriptor:</alert> Drawing conclusions from data; limitations of conclusions.</p>
+<p><ul><li xml:id="lc-fl-sp7-list-1-1"><p>interpret graphical summaries of data</p></li><li xml:id="lc-fl-sp7-list-1-2"><p>relate the interpretation to the original question</p></li><li xml:id="lc-fl-sp7-list-1-3"><p>recognise how sampling variability influences the use of sample information to make statements about the population</p></li><li xml:id="lc-fl-sp7-list-1-4"><p>use appropriate tools to describe variability, drawing inferences about the population from the sample</p></li><li xml:id="lc-fl-sp7-list-1-5"><p>interpret the analysis</p></li><li xml:id="lc-fl-sp7-list-1-6"><p>relate the interpretation to the original question</p></li></ul></p>
+</subsection>
+</section>
+</appendix>

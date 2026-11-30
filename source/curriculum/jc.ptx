@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<appendix xml:id="jc-learning-outcomes-appendix"><title>Junior Cycle Mathematics — Learning Outcomes</title>
+<section xml:id="jc-expectations"><title>Expectations for Students</title>
+<introduction><p><alert>Source:</alert> Junior Cycle Mathematics specification, printed pages 13–20.</p>
+<p>Expectations for students is an umbrella term that links learning outcomes with annotated examples of student work in the subject specification. When teachers, students or parents looking at the online specification scroll over the learning outcomes, a link will sometimes be available to examples of work associated with a specific learning outcome or with a group of learning outcomes. The examples of student work will have been selected to illustrate expectations and will have been annotated by teachers and will be made available alongside this specification. The examples will include work that is:</p>
+<p><ul><li xml:id="jc-expectations-list-1-1"><p>exceptional</p></li><li xml:id="jc-expectations-list-1-2"><p>above expectations</p></li><li xml:id="jc-expectations-list-1-3"><p>in line with expectations.</p></li></ul></p>
+<p>The purpose of the examples of student work is to show the extent to which the learning outcomes are being realised in actual cases.</p></introduction><subsection xml:id="jc-expectations-learning-outcomes"><title>Learning outcomes</title>
+<p>Learning outcomes are statements that describe what knowledge, understanding, skills and values students should be able to demonstrate having studied mathematics in junior cycle. Junior cycle mathematics is offered at Ordinary and Higher level. The majority of the learning outcomes set out in the following tables apply to all students. Additional learning outcomes for those students who take the Higher-level mathematics examination are highlighted in bold. As set out here the learning outcomes represent outcomes for students at the end of their three years of study. The specification stresses that the learning outcomes are for three years and therefore the learning outcomes focused on at a point in time will not have been `completed', but will continue to support students’ learning of mathematics up to the end of junior cycle.</p>
+<p>The outcomes are numbered within each strand. The numbering is intended to support teacher planning in the first instance and does not imply any hierarchy of importance across the outcomes themselves. The examples of student work linked to learning outcomes will offer commentary and insights that support different standards of student work.</p>
+</subsection>
+</section>
+<section xml:id="jc-outcomes-unifying"><title>Unifying strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="jc-outcomes-unifying-u1"><title>U.1</title>
+<p><em>Building blocks.</em> Recall and demonstrate understanding of the fundamental concepts and procedures that underpin each strand.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u2"><title>U.2</title>
+<p><em>Building blocks.</em> Apply the procedures associated with each strand accurately, effectively, and appropriately.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u3"><title>U.3</title>
+<p><em>Building blocks.</em> Recognise that equality is a relationship in which two mathematical expressions have the same value.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u4"><title>U.4</title>
+<p><em>Representation.</em> Represent a mathematical situation in a variety of different ways, including: numerically, algebraically, graphically, physically, in words; and to interpret, analyse, and compare such representations.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u5"><title>U.5</title>
+<p><em>Connections.</em> Make connections within and between strands.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u6"><title>U.6</title>
+<p><em>Connections.</em> Make connections between mathematics and the real world.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u7"><title>U.7</title>
+<p><em>Problem solving.</em> Make sense of a given problem, and if necessary mathematise a situation.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u8"><title>U.8</title>
+<p><em>Problem solving.</em> Apply their knowledge and skills to solve a problem, including decomposing it into manageable parts and/or simplifying it using appropriate assumptions.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u9"><title>U.9</title>
+<p><em>Problem solving.</em> Interpret their solution to a problem in terms of the original question.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u10"><title>U.10</title>
+<p><em>Problem solving.</em> Evaluate different possible solutions to a problem, including evaluating the reasonableness of the solutions, and exploring possible improvements and/or limitations of the solutions (if any).</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u11"><title>U.11</title>
+<p><em>Generalisation and proof.</em> Generate general mathematical statements or conjectures based on specific instances.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u12"><title>U.12</title>
+<p><em>Generalisation and proof.</em> Generate and evaluate mathematical arguments and proofs.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-unifying-u13"><title>U.13</title>
+<p><em>Communication.</em> Communicate mathematics effectively: justify their reasoning, interpret their results, explain their conclusions, and use the language and notation of mathematics to express mathematical ideas precisely.</p>
+</subsection>
+</section>
+<section xml:id="jc-outcomes-number"><title>Number strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="jc-outcomes-number-n1"><title>N.1</title>
+<p>Investigate the representation of numbers and arithmetic operations so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-number-n1-list-1-1"><p>represent the operations of addition, subtraction, multiplication, and division in <m>\mathbb{N}</m>, <m>\mathbb{Z}</m>, and <m>\mathbb{Q}</m> using models including the number line, decomposition, and accumulating groups of equal size</p></li><li xml:id="jc-outcomes-number-n1-list-1-2"><p>perform the operations of addition, subtraction, multiplication, and division and understand the relationship between these operations and the properties: commutative, associative and distributive in <m>\mathbb{N}</m>, <m>\mathbb{Z}</m>, and <m>\mathbb{Q}</m> <alert>and in <m>\mathbb{R}\setminus\mathbb{Q}</m>, including operating on surds</alert></p></li><li xml:id="jc-outcomes-number-n1-list-1-3"><p>explore numbers written as <m>a^b</m> (in index form) so that they can:<ol marker="I."><li xml:id="jc-outcomes-number-n1-list-1-3-1"><p>flexibly translate between whole numbers and index representation of numbers</p></li><li xml:id="jc-outcomes-number-n1-list-1-3-2"><p>use and apply generalisations such as <m>a^p a^q = a^{p+q}</m>; <m>\frac{a^p}{a^q}=a^{p-q}</m>; <m>(a^p)^q=a^{pq}</m>; and <m>n^{1/2}=\sqrt{n}</m>, for <m>a\in\mathbb{Z}</m>, and <m>p,q,p-q,\sqrt{n}\in\mathbb{N}</m>; <alert>and for <m>a,b,\sqrt n\in\mathbb R</m>, and <m>p,q\in\mathbb Q</m></alert></p></li><li xml:id="jc-outcomes-number-n1-list-1-3-3"><p><alert>use and apply generalisations such as <m>a^0=1</m>; <m>a^{p/q}=\sqrt[q]{a^p}=(\sqrt[q]{a})^p</m>; <m>a^{-r}=\frac{1}{a^r}</m>; <m>(ab)^r=a^r b^r</m>; and <m>(\frac{a}{b})^r=\frac{a^r}{b^r}</m>, for <m>a,b\in\mathbb R</m>; <m>p,q\in\mathbb Z</m>; and <m>r\in\mathbb Q</m></alert></p></li><li xml:id="jc-outcomes-number-n1-list-1-3-4"><p>generalise numerical relationships involving operations involving numbers written in index form</p></li><li xml:id="jc-outcomes-number-n1-list-1-3-5"><p>correctly use the order of arithmetic and index operations including the use of brackets</p></li></ol></p></li><li xml:id="jc-outcomes-number-n1-list-1-4"><p>calculate and interpret factors (including the highest common factor), multiples (including the lowest common multiple), and prime numbers</p></li><li xml:id="jc-outcomes-number-n1-list-1-5"><p>present numerical answers to the degree of accuracy specified, for example, correct to the nearest hundred, to two decimal places, or to three significant figures</p></li><li xml:id="jc-outcomes-number-n1-list-1-6"><p>convert the number <m>p</m> in decimal form to the form <m>a\times10^n</m>, where <m>1\le a&lt;10</m>, <m>n\in\mathbb Z</m>, <m>p\in\mathbb Q</m>, and <m>p\ge1</m> <alert>and <m>0&lt;p&lt;1</m></alert></p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-number-n2"><title>N.2</title>
+<p>Investigate equivalent representations of rational numbers so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-number-n2-list-1-1"><p>flexibly convert between fractions, decimals, and percentages</p></li><li xml:id="jc-outcomes-number-n2-list-1-2"><p>use and understand ratio and proportion</p></li><li xml:id="jc-outcomes-number-n2-list-1-3"><p>solve money-related problems including those involving bills, VAT, profit or loss, % profit or loss (on the cost price), cost price, selling price, compound interest for not more than 3 years, income tax (standard rate only), net pay (including other deductions of specified amounts), value for money calculations and judgements, <alert>mark up (profit as a % of cost price), margin (profit as a % of selling price), compound interest, income tax and net pay (including other deductions)</alert></p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-number-n3"><title>N.3</title>
+<p>Investigate situations involving proportionality so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-number-n3-list-1-1"><p>use absolute and relative comparison where appropriate</p></li><li xml:id="jc-outcomes-number-n3-list-1-2"><p>solve problems involving proportionality including those involving currency conversion and those involving average speed, distance, and time</p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-number-n4"><title>N.4</title>
+<p>Analyse numerical patterns in different ways, including making out tables and graphs, and continue such patterns.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-number-n5"><title>N.5</title>
+<p>Explore the concept of a set so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-number-n5-list-1-1"><p>understand the concept of a set as a well-defined collection of elements, and that set equality is a relationship where two sets have the same elements</p></li><li xml:id="jc-outcomes-number-n5-list-1-2"><p>define sets by listing their elements, if finite (including in a 2-set or <alert>3-set</alert> Venn diagram), or by generating rules that define them</p></li><li xml:id="jc-outcomes-number-n5-list-1-3"><p>use and understand suitable set notation and terminology, including null set, <m>\varnothing</m>, subset, <m>\subseteq</m>, complement, element, <m>\in</m>, universal set, cardinal number, <m>\#</m>, intersection, <m>\cap</m>, union, <m>\cup</m>, set difference, <m>\setminus</m>, <m>\mathbb N</m>, <m>\mathbb Z</m>, <m>\mathbb Q</m>, <m>\mathbb R</m>, and <m>\mathbb R\setminus\mathbb Q</m></p></li><li xml:id="jc-outcomes-number-n5-list-1-4"><p>perform the operations of intersection and union on 2 sets <alert>and on 3 sets</alert>, set difference, and complement, including the use of brackets to define the order of operations</p></li><li xml:id="jc-outcomes-number-n5-list-1-5"><p><alert>investigate whether the set operations of intersection, union, and difference are commutative and/or associative</alert></p></li></ol></p>
+</subsection>
+</section>
+<section xml:id="jc-outcomes-geometry"><title>Geometry and trigonometry strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="jc-outcomes-geometry-gt1"><title>GT.1</title>
+<p>Calculate, interpret, and apply units of measure and time.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-geometry-gt2"><title>GT.2</title>
+<p>Investigate 2D shapes and 3D solids so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-geometry-gt2-list-1-1"><p>draw and interpret scaled diagrams</p></li><li xml:id="jc-outcomes-geometry-gt2-list-1-2"><p>draw and interpret nets of rectangular solids, <alert>prisms (polygonal bases), cylinders</alert></p></li><li xml:id="jc-outcomes-geometry-gt2-list-1-3"><p>find the perimeter and area of plane figures made from combinations of discs, triangles, and rectangles, including relevant operations involving pi</p></li><li xml:id="jc-outcomes-geometry-gt2-list-1-4"><p>find the volume of rectangular solids, cylinders, <alert>triangular-based prisms, spheres</alert>, and combinations of these, including relevant operations involving pi</p></li><li xml:id="jc-outcomes-geometry-gt2-list-1-5"><p>find the surface area and <alert>curved surface area (as appropriate)</alert> of rectangular solids, <alert>cylinders, triangular-based prisms, spheres</alert>, and combinations of these</p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-geometry-gt3"><title>GT.3</title>
+<p>Investigate the concept of proof through their engagement with geometry so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-geometry-gt3-list-1-1"><p>perform constructions 1 to 15 in <em>Geometry for Post-Primary School Mathematics</em> (<alert>constructions 3 and 7 at HL only</alert>)</p></li><li xml:id="jc-outcomes-geometry-gt3-list-1-2"><p>recall and use the concepts, axioms, theorems, corollaries and converses, specified in <em>Geometry for Post-Primary School Mathematics</em> (section 9 for OL <alert>and section 10 for HL</alert>)<ol marker="I."><li xml:id="jc-outcomes-geometry-gt3-list-1-2-1"><p>axioms 1, 2, 3, 4 and 5</p></li><li xml:id="jc-outcomes-geometry-gt3-list-1-2-2"><p>theorems 1, 2, 3, 4, 5, 6, 9, 10, 13, 14, 15 and <alert>11, 12, 19</alert>, and appropriate converses, including relevant operations involving square roots</p></li><li xml:id="jc-outcomes-geometry-gt3-list-1-2-3"><p>corollaries 3, 4 and <alert>1, 2, 5</alert> and appropriate converses</p></li></ol></p></li><li xml:id="jc-outcomes-geometry-gt3-list-1-3"><p>use <alert>and explain</alert> the terms: theorem, proof, axiom, corollary, converse, and implies</p></li><li xml:id="jc-outcomes-geometry-gt3-list-1-4"><p>create and evaluate proofs of geometrical propositions</p></li><li xml:id="jc-outcomes-geometry-gt3-list-1-5"><p>display understanding of the proofs of theorems 1, 2, 3, 4, 5, 6, 9, 10, 14, 15, <alert>and 13, 19</alert>; and of corollaries 3, 4, and <alert>1, 2, 5</alert> (full formal proofs are not examinable)</p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-geometry-gt4"><title>GT.4</title>
+<p>Evaluate and use trigonometric ratios (sin, cos, and tan, defined in terms of right-angled triangles) and their inverses, involving angles between <m>0^\circ</m> and <m>90^\circ</m> at integer values <alert>and in decimal form</alert>.</p>
+</subsection>
+<subsection xml:id="jc-outcomes-geometry-gt5"><title>GT.5</title>
+<p>Investigate properties of points, lines and line segments in the co-ordinate plane so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-geometry-gt5-list-1-1"><p>find and interpret: distance, midpoint, slope, point of intersection, and slopes of parallel <alert>and perpendicular</alert> lines</p></li><li xml:id="jc-outcomes-geometry-gt5-list-1-2"><p>draw graphs of line segments and interpret such graphs in context, including discussing the rate of change (slope) and the <m>y</m> intercept</p></li><li xml:id="jc-outcomes-geometry-gt5-list-1-3"><p>find and interpret the equation of a line in the form <m>y=mx+c</m>; <m>y-y_1=m(x-x_1)</m>; <alert>and <m>ax+by+c=0</m></alert> (for <m>a,b,c,m,x_1,y_1\in\mathbb Q</m>); including finding the slope, the <m>y</m> intercept, and other points on the line</p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-geometry-gt6"><title>GT.6</title>
+<p>Investigate transformations of simple objects so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-geometry-gt6-list-1-1"><p>recognise and draw the image of points and objects under translation, central symmetry, axial symmetry, and rotation</p></li><li xml:id="jc-outcomes-geometry-gt6-list-1-2"><p>draw the axes of symmetry in shapes</p></li></ol></p>
+</subsection>
+</section>
+<section xml:id="jc-outcomes-algebra"><title>Algebra and functions strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="jc-outcomes-algebra-af1"><title>AF.1</title>
+<p>Investigate patterns and relationships (linear, quadratic, doubling and tripling) in number, spatial patterns and real-world phenomena involving change so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-algebra-af1-list-1-1"><p>represent these patterns and relationships in tables and graphs</p></li><li xml:id="jc-outcomes-algebra-af1-list-1-2"><p>generate a generalised expression for linear <alert>and quadratic</alert> patterns in words and algebraic expressions and fluently convert between each representation</p></li><li xml:id="jc-outcomes-algebra-af1-list-1-3"><p>categorise patterns as linear, non-linear, <alert>quadratic, and exponential (doubling and tripling)</alert> using their defining characteristics as they appear in the different representations</p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-algebra-af2"><title>AF.2</title>
+<p>Investigate situations in which letters stand for quantities that are variable so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-algebra-af2-list-1-1"><p>generate and interpret expressions in which letters stand for numbers</p></li><li xml:id="jc-outcomes-algebra-af2-list-1-2"><p>find the value of expressions given the value of the variables</p></li><li xml:id="jc-outcomes-algebra-af2-list-1-3"><p>use the concept of equality to generate and interpret equations</p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-algebra-af3"><title>AF.3</title>
+<p>Apply the properties of arithmetic operations and factorisation to generate equivalent expressions so that they can develop and use appropriate strategies to:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-algebra-af3-list-1-1"><p>add, subtract and simplify<ol marker="I."><li xml:id="jc-outcomes-algebra-af3-list-1-1-1"><p>linear expressions in one or more variables with coefficients in <m>\mathbb Q</m></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-1-2"><p>quadratic expressions in one variable with coefficients in <m>\mathbb Z</m></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-1-3"><p><alert>expressions of the form <m>\dfrac{a}{bx+c}</m>, where <m>a,b,c\in\mathbb Z</m></alert></p></li></ol></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-2"><p>multiply expressions of the form<ol marker="I."><li xml:id="jc-outcomes-algebra-af3-list-1-2-1"><p><m>a(bx+cy+d)</m>; <m>a(bx^2+cx+d)</m>; and <m>ax(bx^2+cx+d)</m>, where <m>a,b,c,d\in\mathbb Z</m></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-2-2"><p><m>(ax+b)(cx+d)</m> and <alert><m>(ax+b)(cx^2+dx+e)</m></alert>, where <m>a,b,c,d,e\in\mathbb Z</m></p></li></ol></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-3"><p>divide quadratic <alert>and cubic expressions</alert> by linear expressions, where all coefficients are integers and there is no remainder</p></li><li xml:id="jc-outcomes-algebra-af3-list-1-4"><p>flexibly convert between the factorised and expanded forms of algebraic expressions of the form:<ol marker="I."><li xml:id="jc-outcomes-algebra-af3-list-1-4-1"><p><m>axy</m>, where <m>a\in\mathbb Z</m></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-4-2"><p><m>axy+byz</m>, where <m>a,b\in\mathbb Z</m></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-4-3"><p><m>sx-ty+tx-sy</m>, where <m>s,t\in\mathbb Z</m></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-4-4"><p><m>dx^2+bx</m>; <m>x^2+bx+c</m>; and <alert><m>ax^2+bx+c</m></alert>, where <m>b,c,d\in\mathbb Z</m> <alert>and <m>a\in\mathbb N</m></alert></p></li><li xml:id="jc-outcomes-algebra-af3-list-1-4-5"><p><m>x^2-a^2</m> and <alert><m>a^2x^2-b^2y^2</m></alert>, where <m>a,b\in\mathbb Z</m></p></li></ol></p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-algebra-af4"><title>AF.4</title>
+<p>Select and use suitable strategies (graphic, numeric, algebraic, trial and improvement, working backwards) for finding solutions to:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-algebra-af4-list-1-1"><p>linear equations in one variable with coefficients in <m>\mathbb Q</m> and solutions in <m>\mathbb Z</m> or <alert>in <m>\mathbb Q</m></alert></p></li><li xml:id="jc-outcomes-algebra-af4-list-1-2"><p>quadratic equations in one variable with coefficients and solutions in <m>\mathbb Z</m> <alert>or coefficients in <m>\mathbb Q</m> and solutions in <m>\mathbb R</m></alert></p></li><li xml:id="jc-outcomes-algebra-af4-list-1-3"><p>simultaneous linear equations in two variables with coefficients and solutions in <m>\mathbb Z</m> or <alert>in <m>\mathbb Q</m></alert></p></li><li xml:id="jc-outcomes-algebra-af4-list-1-4"><p>linear inequalities in one variable of the form <m>g(x)&lt;k</m>, and graph the solution sets on the number line for <m>x\in\mathbb N</m>, <m>\mathbb Z</m>, and <m>\mathbb R</m></p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-algebra-af5"><title>AF.5</title>
+<p><alert>Generate quadratic equations given integer roots.</alert></p>
+</subsection>
+<subsection xml:id="jc-outcomes-algebra-af6"><title>AF.6</title>
+<p><alert>Apply the relationship between operations and an understanding of the order of operations including brackets and exponents to change the subject of a formula.</alert></p>
+</subsection>
+<subsection xml:id="jc-outcomes-algebra-af7"><title>AF.7</title>
+<p>Investigate functions so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-algebra-af7-list-1-1"><p>demonstrate understanding of the concept of a function</p></li><li xml:id="jc-outcomes-algebra-af7-list-1-2"><p>represent and interpret functions in different ways—graphically (for <m>x\in\mathbb N</m>, <m>\mathbb Z</m>, and <m>\mathbb R</m>, [continuous functions only], as appropriate), diagrammatically, in words, and algebraically—using the language and notation of functions (domain, range, co-domain, <m>f(x)=</m>, <m>f:x\mapsto</m>, and <m>y=</m>) (drawing the graph of a function given its algebraic expression is limited to linear and quadratic functions at OL)</p></li><li xml:id="jc-outcomes-algebra-af7-list-1-3"><p>use graphical methods to find and interpret approximate solutions of equations such as <m>f(x)=g(x)</m> <alert>and approximate solution sets of inequalities such as <m>f(x)&lt;g(x)</m></alert></p></li><li xml:id="jc-outcomes-algebra-af7-list-1-4"><p>make connections between the shape of a graph and the story of a phenomenon, including identifying and interpreting maximum and minimum points</p></li></ol></p>
+</subsection>
+</section>
+<section xml:id="jc-outcomes-statistics"><title>Statistics and probability strand</title>
+<introduction><p><em>Students should be able to:</em></p></introduction>
+<subsection xml:id="jc-outcomes-statistics-sp1"><title>SP.1</title>
+<p>Investigate the outcomes of experiments so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-statistics-sp1-list-1-1"><p>generate a sample space for an experiment in a systematic way, including tree diagrams for successive events and two-way tables for independent events</p></li><li xml:id="jc-outcomes-statistics-sp1-list-1-2"><p>use the fundamental principle of counting to solve authentic problems</p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-statistics-sp2"><title>SP.2</title>
+<p>Investigate random events so that they can:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-statistics-sp2-list-1-1"><p>demonstrate understanding that probability is a measure on a scale of 0–1 of how likely an event (including an everyday event) is to occur</p></li><li xml:id="jc-outcomes-statistics-sp2-list-1-2"><p>use the principle that, in the case of equally likely outcomes, the probability of an event is given by the number of outcomes of interest divided by the total number of outcomes</p></li><li xml:id="jc-outcomes-statistics-sp2-list-1-3"><p>use relative frequency as an estimate of the probability of an event, given experimental data, and recognise that increasing the number of times an experiment is repeated generally leads to progressively better estimates of its theoretical probability</p></li></ol></p>
+</subsection>
+<subsection xml:id="jc-outcomes-statistics-sp3"><title>SP.3</title>
+<p>Carry out a statistical investigation which includes the ability to:</p>
+<p><ol marker="a."><li xml:id="jc-outcomes-statistics-sp3-list-1-1"><p>generate a statistical question</p></li><li xml:id="jc-outcomes-statistics-sp3-list-1-2"><p>plan and implement a method to generate and/or source unbiased, representative data, and present this data in a frequency table</p></li><li xml:id="jc-outcomes-statistics-sp3-list-1-3"><p>classify data (categorical, numerical)</p></li><li xml:id="jc-outcomes-statistics-sp3-list-1-4"><p>select, draw and interpret appropriate graphical displays of univariate data, including pie charts, bar charts, line plots, histograms (equal intervals), ordered stem and leaf plots, <alert>and ordered back-to-back stem and leaf plots</alert></p></li><li xml:id="jc-outcomes-statistics-sp3-list-1-5"><p>select, calculate and interpret appropriate summary statistics to describe aspects of univariate data. Central tendency: mean <alert>(including of a grouped frequency distribution)</alert>, median, mode. Variability: range</p></li><li xml:id="jc-outcomes-statistics-sp3-list-1-6"><p>evaluate the effectiveness of different graphical displays in representing data</p></li><li xml:id="jc-outcomes-statistics-sp3-list-1-7"><p>discuss misconceptions and misuses of statistics</p></li><li xml:id="jc-outcomes-statistics-sp3-list-1-8"><p>discuss the assumptions and limitations of conclusions drawn from sample data or graphical/numerical summaries of data</p></li></ol></p>
+</subsection>
+</section>
+</appendix>

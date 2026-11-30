@@ -320,30 +320,14 @@
     <backmatter>
 <xi:include href="./shared-glossary.ptx"/>
 <xi:include href="./appendix-b-geometry.ptx"/>
-<appendix xml:id="jc-learning-outcomes-appendix">
-  <title>Junior Cycle Mathematics — Learning Outcomes</title>
-  <xi:include href="./jc-unifying-outcomes-appendix-section.ptx"/>
-  <xi:include href="./jc-number-outcomes-appendix-section.ptx"/>
-  <xi:include href="./jc-geometry-outcomes-appendix-section.ptx"/>
-  <xi:include href="./jc-algebra-outcomes-appendix-section.ptx"/>
-  <xi:include href="./jc-statistics-outcomes-appendix-section.ptx"/>
-</appendix>
-<appendix xml:id="lc-ol-introduction">
-  <title>Leaving Certificate Ordinary Level — Learning Outcomes</title>
-  <xi:include href="./lc-ol-statistics-outcomes-appendix-section.ptx"/>
-  <xi:include href="./lc-ol-geometry-outcomes-appendix-section.ptx"/>
-  <xi:include href="./lc-ol-number-outcomes-appendix-section.ptx"/>
-  <xi:include href="./lc-ol-algebra-outcomes-appendix-section.ptx"/>
-  <xi:include href="./lc-ol-functions-outcomes-appendix-section.ptx"/>
-</appendix>
-<appendix xml:id="lc-hl-introduction">
-  <title>Leaving Certificate Higher Level (including Ordinary Level) — Learning Outcomes</title>
-  <p><url href="https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf" visual="Read the official Higher Level and Ordinary Level syllabus (PDF)"/>. Consult the Ordinary Level and Higher Level columns together.</p>
-</appendix>
-<appendix xml:id="lc-fl-learning-outcomes-appendix">
-  <title>Leaving Certificate Foundation Level — Learning Outcomes</title>
-  <p><url href="https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf#page=7" visual="Read the official Foundation Level syllabus (PDF)"/>. Consult the Foundation Level section of the published syllabus.</p>
-</appendix>
+<xi:include href="./curriculum/jc.ptx"/>
+<xi:include href="./curriculum/ol.ptx"/>
+<xi:include href="./curriculum/hl.ptx"/>
+<xi:include href="./curriculum/fl.ptx"/>
+
+
+
+
 <appendix xml:id="lc-examination-reference"><title>Leaving Certificate Examinations</title>
 <section xml:id="lc-examinations-external-candidates">
     <title>Examinations, Evidence and External Candidates</title>
