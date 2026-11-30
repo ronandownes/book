@@ -158,9 +158,15 @@ if native is not None:
                         fig_id=image.attrib.pop(xmlid)
                         pos=list(holder).index(image)
                         holder.remove(image)
-                        wrapper=ET.Element('sidebyside',{xmlid:fig_id,'widths':image.attrib.pop('width','40%')})
+                        wrapper=ET.Element('sidebyside',{'widths':image.attrib.pop('width','40%')})
                         wrapper.append(image)
                         holder.insert(pos,wrapper)
+                        # PreTeXt sidebyside does not emit its own HTML id.
+                        # Anchor the original caption, which is a native paragraph.
+                        caption=holder[pos+1] if pos+1<len(holder) else None
+                        expected='Figure '+fig_id.rsplit('-',1)[-1]+'.'
+                        assert caption is not None and caption.tag=='p' and ''.join(caption.itertext()).strip()==expected, fig_id
+                        caption.set(xmlid,fig_id)
                 for holder in list(replacement.iter()):
                     if holder.tag=='p': continue
                     for pos, el in enumerate(list(holder)):
