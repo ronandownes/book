@@ -272,6 +272,23 @@ for filename, title in [
     node = etree.parse(str(ROOT / filename)).getroot()
     node.tag = "section"
     node.find("title").text = title
+    # Published appendix: one occurrence of each outcome. The original
+    # numbered subsections are canonical; the generated contents list
+    # already supplies navigation, so do not print a second complete list.
+    opening = node.find("introduction")
+    if opening is not None:
+        if filename == "jc-unifying-outcomes.ptx":
+            for item in list(opening):
+                value = "".join(item.itertext()).strip()
+                if (item.get(ID) == "jc-unifying-complete"
+                    or value == "Complete Unifying Strand learning outcomes"
+                    or value.startswith("All thirteen outcomes are reproduced below")):
+                    opening.remove(item)
+        else:
+            for listing in opening.findall("ol"):
+                opening.remove(listing)
+        if len(opening) == 0:
+            node.remove(opening)
     for child in node.findall("section"):
         child.tag = "subsection"
     save(node, filename.replace(".ptx", "-appendix-section.ptx"))
