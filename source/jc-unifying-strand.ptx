@@ -84,13 +84,39 @@
 
   <section xml:id="unifying-problem-solving">
     <title>4. Problem solving</title>
-    <p><term>Problem solving</term> begins when the method is not immediately supplied. Understand the situation, decide what matters, try a strategy, interpret the answer, and check whether it is reasonable.</p>
+    <p><term>Problem solving</term> runs through all mathematics. When a student first meets a new idea, the problem may be to make sense of it: What do I already know? Which representation might help? Why might the method work? Once a method becomes familiar, a standard exercise still calls on us to interpret the question, choose and apply the method accurately, and check the answer. Practice builds fluency and gives us tools for future problems.</p>
+    <p>George Pólya (1887–1985), a Hungarian mathematician born in Budapest, set out a well-known four-stage framework in <url href="https://press.princeton.edu/books/paperback/9780691164076/how-to-solve-it">How to Solve It</url> (1945): understand the problem, devise a plan, carry it out, and look back. Looking back means reverse-engineering the solution: we examine what happened, why our method worked, and what we can learn for next time.</p>
+    <figure xml:id="unifying-look-back-loop">
+      <caption>Looking back on a solution can create a useful next exercise.</caption>
+      <image width="100%">
+        <description>A four-step cycle: solve a problem, look back and identify why the method worked, change one feature, and try a related exercise. The cycle returns to solving.</description>
+        <latex-image-code><![CDATA[
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily]
+\node[draw=blue!60!black,fill=blue!6,rounded corners,minimum width=2.7cm,minimum height=1.05cm,align=center] (solve) at (0,0) {\bfseries Solve a problem};
+\node[draw=green!60!black,fill=green!6,rounded corners,minimum width=2.7cm,minimum height=1.05cm,align=center] (reflect) at (3.2,0) {\bfseries Look back\\why did it work?};
+\node[draw=purple!55!black,fill=purple!6,rounded corners,minimum width=2.7cm,minimum height=1.05cm,align=center] (change) at (6.4,0) {\bfseries Change one feature};
+\node[draw=orange!70!black,fill=orange!8,rounded corners,minimum width=2.7cm,minimum height=1.05cm,align=center] (next) at (9.6,0) {\bfseries Try a related\\exercise};
+\draw[->,thick,blue!60!black] (solve.east)--(reflect.west);
+\draw[->,thick,blue!60!black] (reflect.east)--(change.west);
+\draw[->,thick,blue!60!black] (change.east)--(next.west);
+\draw[->,thick,orange!80!black] (next.south) .. controls (9.6,-1.55) and (0,-1.55) .. (solve.south);
+\node[fill=white,inner sep=2pt] at (4.8,-1.75) {\small Use reflection to shape future practice};
+\end{tikzpicture}
+]]></latex-image-code>
+      </image>
+    </figure>
+
     <example xml:id="unifying-garden-problem">
       <title>Work backwards from a rectangle</title>
       <p>A rectangular garden has length <m>x+5</m> metres and width <m>x+2</m> metres. Its area is <m>70</m> square metres. Find its dimensions.</p>
       <p>We can draw the rectangle, form the equation <m>(x+5)(x+2)=70</m>, and test or solve for a suitable value of <m>x</m>. Since <m>x=5</m> gives <m>10\cdot7=70</m>, the dimensions are <m>10</m> metres and <m>7</m> metres. A negative value would not suit the stated lengths.</p>
       <p>Check the answer in the original question: the dimensions are positive, and their product is <m>70</m> square metres. The equation was a tool; the final answer is a pair of measurements.</p>
     </example>
+    <exercise xml:id="unifying-look-back-practice">
+      <title>Look back: make the next exercise</title>
+      <statement><p>In the garden example, <m>x=5</m> gives dimensions <m>10</m> metres and <m>7</m> metres, with area <m>70</m> square metres. Reverse-engineer the solution: why did this value work? Then create a related exercise by changing the area to <m>88</m> square metres while keeping the side lengths <m>x+5</m> and <m>x+2</m>. Find and check the new dimensions.</p></statement>
+      <answer><p>At <m>x=5</m>, <m>10\cdot7=70</m>. With area <m>88</m>, <m>x=6</m> gives dimensions <m>11</m> metres and <m>8</m> metres, and <m>11\cdot8=88</m>. The original solution helps us build future practice; changing the area asks us to apply and check the same structure again.</p></answer>
+    </exercise>
     <exercise xml:id="unifying-problem-check">
       <statement><p>Design a different rectangular garden with area <m>70</m> square metres. Does area alone determine its dimensions? Explain.</p></statement>
       <answer><p>No. For example, <m>14</m> metres by <m>5</m> metres also has area <m>70</m> square metres. Additional information, such as a relationship between the side lengths, is needed for a unique answer.</p></answer>
