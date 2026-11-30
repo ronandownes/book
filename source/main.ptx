@@ -116,7 +116,7 @@
     
       <chapter xml:id="jc-cba1-mathematical-investigation">
     <title>CBA 1 — Mathematical Investigation</title>
-    <p>This investigation is placed here for convenience; it may draw on mathematics from any strand. See <xref ref="jc-cba-assessment" text="title"/> for general assessment guidance.</p>
+    <p>This investigation is placed here for convenience; it may draw on mathematics from any strand. </p>
     <p>Begin with a mathematical question worth exploring. Define the problem, make assumptions where necessary, break it into manageable parts, and use mathematical reasoning to investigate possible solutions. Interpret the result in its original context and communicate the choices made along the way.</p>
     <p>A strong investigation records not only an answer but also the reasoning, representations, difficulties and refinements that led to it.</p>
   </chapter>
@@ -234,7 +234,7 @@
     
       <chapter xml:id="jc-cba2-statistical-investigation">
     <title>CBA 2 — Statistical Investigation</title>
-    <p>This investigation connects directly with the statistical enquiry cycle. See <xref ref="jc-cba-assessment" text="title"/> for general assessment guidance.</p>
+    <p>This investigation connects directly with the statistical enquiry cycle. </p>
     <p>Begin with a question that can be investigated using data. Plan how to gather appropriate evidence, consider bias and variability, organise the data, choose suitable visual and numerical summaries, and draw conclusions supported by the analysis.</p>
     <p>The final report should explain the question, methods, findings and limitations in clear mathematical language.</p>
   </chapter>
@@ -310,216 +310,11 @@
     <backmatter>
 <xi:include href="./shared-glossary.ptx"/>
 <xi:include href="./appendix-b-geometry.ptx"/>
-<xi:include href="./curriculum/jc.ptx"/>
-<xi:include href="./curriculum/ol.ptx"/>
-<xi:include href="./curriculum/hl.ptx"/>
-<xi:include href="./curriculum/fl.ptx"/>
-
-
-
-
-<appendix xml:id="lc-examination-reference"><title>Leaving Certificate Examinations</title>
-<section xml:id="lc-examinations-external-candidates">
-    <title>Examinations, Evidence and External Candidates</title>
-    <p>Examination questions are one way of putting mathematical understanding and fluency to the test. They also demand careful reading, selecting an appropriate method, showing reasoning and managing time. Regular practice under realistic conditions can provide useful evidence of progress, but an examination grade is not the whole of mathematical proficiency.</p>
-    <p>As of October 2026, an adult or another person who is not enrolled as a pupil of a recognised post-primary school may still seek entry to Leaving Certificate examinations as an <em>external candidate</em>, subject to the State Examinations Commission's conditions. Candidates must arrange the required permission from the relevant school principal and comply with the examination entry procedures. <url href="https://www.gov.ie/en/department-of-education/publications/state-examinations-2026/" visual="Department of Education: State Examinations information"/>.</p>
-    <p>Under Senior Cycle Redevelopment, revised subjects are introducing Additional Assessment Components (AACs) alongside written examinations. Where coursework is required, teacher authentication and principal verification are important: privately completed coursework cannot automatically be accepted. External candidates should consult the <url href="https://www.examinations.ie/" visual="State Examinations Commission"/> for the arrangements applying to their subject and examination year. The rules can change as revised specifications are introduced.</p>
-  </section>
-
-  <section xml:id="lc-ol-how-marking-works">
-    <title>Make Your Reasoning Count: Partial Credit and Mistakes</title>
-    <p><em>Give yourself the best chance of earning partial credit.</em> An answer is more than its last line. Write down relevant information, set out a sensible method, label diagrams, show substitutions and make the steps in your reasoning clear. That way, if an arithmetic slip or an unexpected result occurs, the examiner can see the valid mathematics you have done. No particular mark is guaranteed: the published marking scheme for the question controls the award.</p>
-    <p>Mathematics marking schemes distinguish levels of credit and describe acceptable work and errors. Some questions permit follow-through from an earlier error, and some provide for an error to be penalised in a particular way; neither is a universal rule. Never assume that every mistake costs marks only once. Consult the <url href="https://www.examinations.ie/" visual="State Examinations Commission marking schemes"/> for the relevant year, paper and level.</p>
-    <p>Develop a habit of checking your answer against the question. If the problem calls for a rational number but your calculation seems to produce an irrational one, return to your assumptions, substitutions and arithmetic. An unexpected result is evidence to investigate, not a reason to conceal the work or force the answer to match an expectation.</p>
-  </section>
-
-  <section xml:id="lc-ol-marking-schemes">
-    <title>Official Marking Schemes (2015–2025)</title>
-    <p>These links open the State Examinations Commission PDFs for Leaving Certificate Mathematics at Ordinary Level in English.</p>
-    <ul>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2025/LC003GLP000EV.pdf" visual="2025 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2024/LC003GLP000EV.pdf" visual="2024 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2023/LC003GLP000EV.pdf" visual="2023 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2022/LC003GLP000EV.pdf" visual="2022 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2021/LC003GLP000EV.pdf" visual="2021 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2020/LC003GLP000EV.pdf" visual="2020 marking scheme (November written exams) (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2019/LC003GLP000EV.pdf" visual="2019 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2018/LC003GLP000EV.pdf" visual="2018 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2017/LC003GLP000EV.pdf" visual="2017 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2016/LC003GLP000EV.pdf" visual="2016 marking scheme (PDF)"/></p></li>
-      <li><p><url href="https://www.examinations.ie/archive/markingschemes/2015/LC003GLP000EV.pdf" visual="2015 marking scheme (PDF)"/></p></li>
-    </ul>
-    <p>The 2020 scheme is for the written examinations held in November 2020. The 2021 scheme is listed separately.</p>
-  </section>
-
-  <section xml:id="lc-ol-opening-and-saving-pdfs">
-    <title>Opening and Saving PDFs in Chrome</title>
-    <p>If the scheme opens in Chrome, you can read it in the PDF viewer. To keep a copy on your device, select the Download button in the viewer.</p>
-    <p>To change the default for the Chrome profile you are using, paste <c>chrome://settings/content/pdfDocuments</c> into the address bar. Select <em>Open PDFs in Chrome</em> to read them in the browser or <em>Download PDFs</em> to save them automatically. This setting applies to PDF links across websites.</p>
-    <p>To see or change the save location, go to Chrome Settings and select <em>Downloads</em>. You can also turn on <em>Ask where to save each file before downloading</em>.</p>
-  </section>
-</appendix>
-
-
-
-
-
-<appendix xml:id="chapter-mathematical-structure">
-  <title>How Mathematics Is Built</title>
-  <introduction>
-    <p>Mathematics is more than a collection of methods. It is a connected system of concepts, precise language, assumptions and logical deductions. When we study a result, we should know what it depends on, what it proves, and what we may deduce from it.</p>
-    <p>The official geometry reference makes this structure especially clear. Its <xref ref="geometry-appendix-b" text="title"/> is part of this book, not a separate website. The same habits of careful definition, reasoning and proof apply to Number, Algebra, Functions, Statistics and Probability.</p>
-  </introduction>
-  <section xml:id="math-structure-vocabulary">
-    <title>The Vocabulary of Mathematical Reasoning</title>
-    <p>These are explanations of mathematical roles, not replacements for the formal numbered definitions in Appendix B.</p>
-    <table xml:id="math-structure-roles">
-      <title>What kind of statement are we reading?</title>
-      <tabular>
-        <row><cell><em>Type</em></cell><cell><em>Role in mathematics</em></cell><cell><em>What to ask</em></cell></row>
-        <row><cell>Undefined or primitive term</cell><cell>A starting concept which the chosen formal system does not define using earlier terms.</cell><cell>What properties are assumed?</cell></row>
-        <row><cell>Definition</cell><cell>Fixes the precise meaning of a term using accepted concepts.</cell><cell>Does the object satisfy the definition?</cell></row>
-        <row><cell>Axiom or postulate</cell><cell>A statement accepted without proof within the chosen mathematical system.</cell><cell>Which consequences follow from it?</cell></row>
-        <row><cell>Conjecture</cell><cell>A claim proposed for investigation, but not yet proved.</cell><cell>Can we prove it or find a counterexample?</cell></row>
-        <row><cell>Proposition or theorem</cell><cell>A statement established by a valid proof from accepted premises.</cell><cell>What earlier results does the proof use?</cell></row>
-        <row><cell>Lemma</cell><cell>A proved result especially useful in proving another result.</cell><cell>What larger proof does it support?</cell></row>
-        <row><cell>Corollary</cell><cell>A result following readily from an established theorem.</cell><cell>What theorem gives it?</cell></row>
-        <row><cell>Converse</cell><cell>Reverses the implication in another statement; it needs its own justification.</cell><cell>Does the reversed claim actually hold?</cell></row>
-        <row><cell>Counterexample</cell><cell>A single valid instance disproving a universally quantified claim.</cell><cell>Which assumption or conclusion fails?</cell></row>
-        <row><cell>Proof</cell><cell>A logically valid argument establishing a claimed result.</cell><cell>Why is every step justified?</cell></row>
-      </tabular>
-    </table>
-  </section>
-  <section xml:id="math-structure-dependencies">
-    <title>From Starting Terms to New Results</title>
-    <p>The basic dependency pattern is:</p>
-    <md>\text{primitive terms and axioms}\longrightarrow\text{definitions and proved results}\longrightarrow\text{new theorems and applications}.</md>
-    <p>The arrows describe logical dependence, not an inflexible teaching order. Investigations, diagrams, experimentation and technology may help us discover a claim; a formal proof is what establishes it as a theorem.</p>
-    <p>As an example, the formal geometry reference begins with <xref ref="geometry-app-b-axiom-1" text="title"/> and introduces collinear points in <xref ref="geometry-app-b-definition-2" text="title"/>. Later results use these foundations rather than redefining them.</p>
-  </section>
-  <section xml:id="math-structure-implication">
-    <title>A Theorem Is Not Automatically Its Converse</title>
-    <p>Suppose a statement has the form <m>P\Rightarrow Q</m>. Its converse is <m>Q\Rightarrow P</m>. Proving the first does not establish the second.</p>
-    <example xml:id="math-structure-converse-example">
-      <title>A Simple Counterexample</title>
-      <statement><p>If an integer is divisible by <m>4</m>, then it is even. Its converse claims: if an integer is even, it is divisible by <m>4</m>. The converse is false, because <m>6</m> is even but is not divisible by <m>4</m>.</p></statement>
-    </example>
-    <p>A mathematical assertion must be read with its precise assumptions. When the converse is valid, it deserves its own proof or an equivalent argument.</p>
-  </section>
-  <section xml:id="math-structure-pretext-environments">
-    <title>How This Book Displays Mathematical Ideas</title>
-    <p>The book uses distinct semantic environments for <term>definition</term>, <term>axiom</term>, <term>theorem</term>, <term>proposition</term>, <term>lemma</term>, <term>corollary</term>, <term>proof</term>, <term>example</term>, and <term>exercise</term> where appropriate. A proof is not merely a blue box, nor is a theorem simply a bold paragraph: their roles must remain visible in navigation, cross-references and accessible text.</p>
-    <p>Each official geometry statement has one canonical home in <xref ref="geometry-appendix-b" text="title"/>. A lesson may refer to it or explain it with a diagram or app, but should not create a competing official wording. Consult <xref ref="chapter-glossary" text="title"/> for the book's general mathematical vocabulary.</p>
-  </section>
-  <section xml:id="math-structure-source-levels">
-    <title>Levels of Rigour</title>
-    <p>The geometry reference distinguishes three levels: a fully rigorous account for advanced readers, a semiformal level suitable for many secondary students, and an informal level suited to younger learners. Different levels of explanation are legitimate, but we must not confuse illustrative evidence with deductive proof.</p>
-    <p>See the opening sections of <xref ref="geometry-appendix-b" text="title"/> as its transcription is completed and verified.</p>
-  </section>
-
-<section xml:id="mathematical-problem-solving"><title>Mathematical Problem-solving</title>
-<paragraphs xml:id="problem-solving-heuristics"><title>A toolkit for mathematical problem-solving</title>
-<p>A <term>heuristic</term><idx>heuristic</idx> is a useful strategy for making progress when a solution is not immediately apparent. It is not a guarantee of success. Pólya's <xref ref="ref-polya"/> contains a dictionary of such strategies. Throughout this book we will develop and revisit a toolkit of our own, including:</p>
-<ul>
-<li><p><em>Specialise.</em> Investigate a simpler or more manageable case.</p></li>
-<li><p><em>Use analogy.</em> Recall a related problem and adapt its solution.</p></li>
-<li><p><em>Change representation.</em> Draw a diagram, construct a table or express the relationship algebraically.</p></li>
-<li><p><em>Work backwards.</em> Start with the desired result and ask what would make it possible.</p></li>
-<li><p><em>Search systematically.</em> Organise possibilities, use constraints and eliminate impossible cases.</p></li>
-<li><p><em>Look for a pattern.</em> Use examples to form a conjecture, then establish whether it is true.</p></li>
-<li><p><em>Look back and generalise.</em> Check the result, compare methods and ask what can be reused.</p></li>
-</ul>
-<p>Learning to learn, or <term>metacognition</term><idx>metacognition</idx>, includes planning, monitoring and evaluating our own thinking. Ask yourself why you chose a method, whether it is working, what to change if you are stuck and what you could learn from the solution. We will return to these questions throughout the book.</p>
-<p>Our worked examples aim to expose the reasoning behind a solution, not just display its completed calculation. We gradually reduce the guidance as learners develop the knowledge and confidence to make their own decisions.</p>
-</paragraphs>
-</section>
-</appendix>
-
-
-
-<appendix xml:id="jc-cba-assessment">
-  <title>Assessment and Feedback</title>
-  <introduction>
-    <p>Assessment in Junior Cycle Mathematics is not limited to finding the correct answer. Investigating, justifying, communicating and reflecting on mathematical ideas are all important. The two Classroom-Based Assessments are explained in their own chapters; here we consider assessment and feedback across the strands.</p>
-    <p>The official <url href="https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/assessment-and-reporting/" visual="NCCA assessment and reporting guidance"/> is the reference for current CBA requirements and arrangements.</p>
-  <p xml:id="part-jc-assessment">See <xref ref="jc-cba1-mathematical-investigation" text="title"/> and <xref ref="jc-cba2-statistical-investigation" text="title"/>.</p>
-  </introduction>
-  
-  
-  <section xml:id="jc-assessment-feedback">
-    <title>Assessment, Feedback and Reflection</title>
-    <p>Assessment for learning can take place through questioning, discussion, observation, short written tasks, worked examples, investigations and student explanations. Feedback should help students identify what they understand, what needs attention and what useful action to take next.</p>
-    <p>Return to the Unifying Strand when reviewing work: accuracy and fluency matter, but so do representations, connections, problem solving, proof and communication.</p>
-  </section>
-</appendix>
-
-
-
-
 
       
-      <appendix xml:id="teaching-approach">
-        <title>To the Teacher</title>
-        <paragraphs xml:id="teacher-book-purpose"><title>Purpose of the Book</title>
-        <p xml:id="preface-mathematical-exposition"><em>Exposition — making mathematics visible.</em> The purpose of <em>Well Connected Maths</em> is to present mathematics clearly and systematically, revealing structures and connections that might otherwise go unnoticed. We investigate how mathematical expressions, objects and relationships behave, identify patterns, move between general principles and special cases, and explain why our methods work.</p>
-        <p>Along the way, you will develop a repertoire of powerful heuristics: practical strategies that help you recognise structure, choose a method and solve unfamiliar problems. Carefully designed visual aids make mathematical thinking visible. They show you not only what to do, but what to look for and why it matters. As your understanding develops, you can adapt these strategies and learn to work independently.</p>
-        <p>Junior Cycle, Leaving Certificate Ordinary Level and Leaving Certificate Higher Level: one connected mathematics resource. Revisit earlier ideas whenever you need them, and see how the same mathematics develops from one level to the next.</p>
-        <p>This book is written with you in mind. Teaching has made me increasingly aware of the barriers that can stand between a learner and an understanding of mathematics. I believe mathematics is for everyone, and I want to make it as accessible as possible.</p>
-        <p><em>Well Connected Maths</em> takes advantage of being digital. You can read, listen, watch, visualise, experiment and explore. Sometimes you can discover a mathematical idea before encountering a single symbol.</p>
-        <p>Where language, numeracy or other difficulties present barriers, we can adapt how we approach the mathematics. We can build understanding first and gradually introduce the challenges of mathematical notation, examination language and working under time constraints.</p>
-        <p>Mathematics is not a collection of disconnected rules, procedures and formulas. It is a network of interconnected ideas. The more connections we make, the more meaningful, memorable and useful mathematics becomes. This book is designed to help you build those connections.</p>
-        <p>Mathematics is dynamic, visual, creative and interconnected. The patterns, reasoning and problem-solving skills you develop extend far beyond the classroom, into science, technology, sport, recreation and everyday life.</p>
-        <p>Keep a pen and paper beside you. Experiment, make mistakes, revisit ideas and follow your curiosity.</p>
-        <p>This book will continue to evolve, and I welcome suggestions that improve your experience of learning mathematics.</p>
-        <p><em>Revisit earlier ideas. Make connections. Extend your understanding.</em></p>
-        </paragraphs>
-        <p>This appendix explains the approach to teaching and learning mathematics that underpins the design of this book.</p>
-        <p>Mathematics is cumulative. Misunderstandings developed at almost any stage can undermine much of the learning that follows. Particular attention is therefore paid to the foundations of each topic. My aim is to bring every learner along, smoothing the path without compromising mathematical rigour.</p>
-        <p>The limitations of working memory are a central consideration in the design of this book. The research of Baddeley and Hitch (<xref ref="ref-baddeley-hitch"/>) and Baddeley (<xref ref="ref-baddeley-2012"/>), together with cognitive load theory (<xref ref="ref-sweller-1998"/> and <xref ref="ref-sweller-2019"/>), informs decisions about the sequence in which new concepts, notation and procedures are introduced. We manage unnecessary cognitive demands without removing worthwhile mathematical challenge.</p>
-        <p>For practical implications for classroom teaching and resource design, see <xref ref="working-memory" text="title"/>.</p>
-        <p>For instance, we initially explore many arithmetic and algebraic structures using positive natural numbers, before introducing further complications. The restriction is on the numbers we use, not on the mathematical ideas we explore. A special case must never be mistaken for a general principle.</p>
-        <p>Worked examples, scaffolded exercises and independent practice provide progressively less guidance as understanding develops. Retrieval practice and spaced practice support retention (<xref ref="ref-dunlosky"/>). Pólya's work on problem-solving (<xref ref="ref-polya"/>) informs our emphasis on heuristics, reasoning and choosing suitable methods. The five strands of mathematical proficiency described in <xref ref="ref-adding-it-up"/> remind us that conceptual understanding, procedural fluency, strategic competence, adaptive reasoning and productive disposition develop together.</p>
-        <p>Learning mathematics is not a journey around a single circle. We return to fundamental ideas repeatedly, each time consolidating previous learning and extending our understanding. This is consistent with Bruner's spiral curriculum (<xref ref="ref-bruner"/>). Retrieval practice asks us to recover knowledge from memory; spaced practice distributes that effort over time; a spiral curriculum also revisits ideas at progressively greater levels of sophistication.</p>
-        <p>Learning involves building and refining schemas: organised structures of knowledge in long-term memory. As related ideas become connected, a previously demanding collection of steps can become a familiar mathematical structure, reducing the demands on working memory. Revisit earlier knowledge, connect it to related ideas, and extend it to new situations. This is the purpose of our spiral approach (<xref ref="ref-sweller-2019"/>).</p>
-        <p><em>Conclusion — What have we learned?</em> Each substantial topic should end with a teacher-provided conclusion: a compact, coherent verbal account of its mathematical language, concepts, relationships and reasoning. It is not another lesson or a list of formulae. Learn the conclusion, understand each statement and practise explaining it aloud and in writing without reading it. The aim is to make the mathematical knowledge accessible through precise language, not to recite words without understanding. Progress from the complete account to missing-keyword prompts, then headings alone, and finally independent recall. Teachers can use these accounts for oral questioning and written retrieval; Worksheets should support cumulative retrieval from selected topics, alongside conceptual and procedural questions.</p>
-        <p>Connecting mathematics to itself is a central purpose of this book. Five recurring prompts guide the development of its resources:</p>
-        <ul>
-          <li><p><em>Connect Back:</em> retrieve and strengthen the knowledge on which a new idea depends.</p></li>
-          <li><p><em>Connect Across:</em> recognise common structures and relationships between mathematical topics.</p></li>
-          <li><p><em>Connect Forward:</em> see how a concept prepares us for more advanced mathematics.</p></li>
-          <li><p><em>Connect Representations:</em> move between numerical, algebraic, graphical, geometric and verbal forms.</p></li>
-          <li><p><em>Connect to the World:</em> use mathematics to model, interpret and solve meaningful problems.</p></li>
-        </ul>
-        <p>These connections should be made where they illuminate the mathematics, rather than added mechanically to every section. The aim is to develop a connected body of knowledge that learners can retrieve, reason with and apply independently.</p>
-        <p>Each return has a purpose. In algebra, for example, a first investigation of expansion and factorisation may use positive natural number coefficients. Later investigations revisit the same general structure, introducing carefully selected sign patterns, further factor distributions and rational coefficients. We do not assume that success in one restricted case automatically transfers to every other case. We retrieve earlier knowledge, connect it to new ideas and practise choosing methods independently.</p>
-        <p>Digital support is a separate dimension of instructional design, not simply another stage between worked examples and independent practice. Interactive visualisations, optional hints and immediate feedback can support exploration at different levels of guidance. Learners also need opportunities to retrieve and apply their knowledge independently, without relying on the technology to perform the reasoning for them.</p>
-        <p><em>Precision in mathematical presentation.</em> The alignment of terms, placement of partial products, curvature of arcs and allocation of writing space are deliberate design decisions. They aim to expose mathematical structure, minimise unnecessary transcription and support learners who find the organisation of written work difficult. Carefully refined visual heuristics are preserved across worksheets, the book and interactive applications. Handwritten video demonstrations reinforce the same conventions while showing how the mathematics develops in real time.</p>
-        <p>We teach learners to choose their own representation. A question presented inline may be rearranged into Display form when that helps reveal structure, particularly in factorisation. The visual support can be retained, restored or gradually withdrawn according to the purpose of the activity and the needs of the learner.</p>
-        <p>Universal Design for Learning (<xref ref="ref-cast"/>) informs the provision of accessible and flexible routes to learning, including alternative representations and ways to engage with mathematics. Research on multimedia learning (<xref ref="ref-mayer"/>) informs our use of diagrams, interactive applications, video and other digital resources.</p>
-        <p>These concerns are not new. Classical texts by Euler (<xref ref="ref-euler"/>), Wentworth (<xref ref="ref-wentworth"/>) and Boyden (<xref ref="ref-boyden"/>) offer valuable perspectives on developing algebra from its foundations. Wentworth, for example, deliberately confined the first two chapters to positive numbers. This book is informed by these and contemporary perspectives, but is not tied to their approaches. The instructional decisions are my own, informed by research, mathematics and classroom experience.</p>
-        <p>In his essay <em>Does One Have to be a Genius to Do Maths?</em> (<xref ref="ref-tao-genius"/>), mathematician Terence Tao challenges the idea that mathematical achievement depends on mysterious innate genius. Five habits worth remembering are: practise persistently; master the foundations; learn from other sources; ask questions and discuss ideas; and look for connections and broader patterns. His essay also reminds us to value partial progress. The resources in this book aim to help learners develop these habits.</p>
-        <p>Mathematics has a literature. We can learn from mathematical texts, historical sources, alternative explanations and the work of other mathematicians. References are offered when they illuminate the mathematics, not as an obstacle to learning it.</p>
-        <p>For further reading, see the <xref ref="book-bibliography" text="title"/>.</p>
-      </appendix>
+      
 
-      <appendix xml:id="working-memory">
-        <title>Working Memory</title>
-        <p>Working memory enables us to hold and manipulate information while thinking. Its capacity is limited. Baddeley and Hitch (<xref ref="ref-baddeley-hitch"/>) proposed an active working-memory system rather than a simple short-term store (STS). The long-term store (LTS) holds previously acquired knowledge, including the mathematical concepts and procedures we can retrieve and use. See also <xref ref="ref-baddeley-2012"/>.</p>
-        <p>When a student expands <m>(x+3)(x+5)</m>, working memory must coordinate the multiplication, retain intermediate results and collect like terms. If multiplication facts, the distributive law and algebraic conventions are already familiar, the student can devote more attention to the structure of the expression and the reasoning involved.</p>
-        <paragraphs xml:id="working-memory-teaching"><title>How I Manage Working Memory</title>
-          <p>In teaching and in designing this book, I aim to manage the demands placed on working memory without reducing mathematical ambition. Cognitive load theory (<xref ref="ref-sweller-1998"/>; <xref ref="ref-sweller-2019"/>) helps inform the following decisions:</p>
-          <ul>
-            <li><p><em>Prerequisites and sequencing.</em> Identify, assess and revisit the knowledge on which a new idea depends. Introduce the underlying structure using manageable examples before adding complications such as negative numbers or fractions.</p></li>
-            <li><p><em>Fluency and automaticity.</em> Develop accurate, readily retrievable foundational knowledge through spaced and cumulative practice. Connect procedures to their meaning so that fluency supports understanding and reasoning rather than replacing them.</p></li>
-            <li><p><em>Visual representations and written organisation.</em> Use purposeful diagrams, aligned terms, grids, arcs and consistent notation to make relationships visible. Encourage students to write down intermediate results instead of having to retain every step mentally. Keep related information together and avoid unnecessary visual clutter.</p></li>
-            <li><p><em>Worked examples and scaffolding.</em> Model the reasoning, introduce unfamiliar elements in manageable stages and provide partially completed examples. Gradually withdraw support as students become able to select and apply methods independently.</p></li>
-            <li><p><em>Language and accessibility.</em> Teach mathematical vocabulary and notation explicitly. Provide readable layouts, alternative representations and optional reading support so that avoidable language or transcription demands do not obscure the mathematical idea.</p></li>
-            <li><p><em>Assessment and feedback.</em> Use diagnostic questions, observation, short retrieval tasks and student explanations to identify missing prerequisites and misconceptions. Adjust the pace or level of scaffolding in response. Revisit learning after a delay and assess independent application, not merely successful completion with support.</p></li>
-          </ul>
-        </paragraphs>
-        <p>The aim is not to remove all difficulty. Mathematical reasoning requires effort. The aim is to reduce unnecessary demands, build connected knowledge in long-term memory and enable students to devote more of their attention to understanding, reasoning and solving unfamiliar problems.</p>
-        <p>See also <xref ref="teaching-approach" text="title"/>, <xref ref="jc-cba-assessment" text="title"/> and the <xref ref="book-bibliography" text="title"/>.</p>
-      </appendix>
+      
 
       <references xml:id="book-bibliography">
         <title>Bibliography</title>
