@@ -307,7 +307,7 @@ jobs:
       - name: Install LaTeX for the print edition
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-latex-extra
+          sudo apt-get install -y --no-install-recommends latexmk texlive-xetex texlive-latex-extra texlive-fonts-extra
       - name: Build print PDF
         run: pretext build print
       - name: Stage the home page, web book and PDF
