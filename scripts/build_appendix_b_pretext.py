@@ -18,6 +18,8 @@ doc=fitz.open(source)
 assert len(doc)==50
 out=Path('source/appendix-b-geometry.ptx'); assets=Path('assets/geometry-appendix-b'); assets.mkdir(parents=True,exist_ok=True); out.parent.mkdir(parents=True,exist_ok=True)
 xmlid='{http://www.w3.org/XML/1998/namespace}id'
+# The checked-in semantic transcription must survive the build.
+native=ET.parse(out).getroot() if out.exists() else None
 root=ET.Element('appendix',{xmlid:'geometry-appendix-b'}); ET.SubElement(root,'title').text='Geometry for Post-primary School Mathematics'
 intro=ET.SubElement(root,'introduction'); p=ET.SubElement(intro,'p');p.text='Updated for the 2018 Junior Cycle Mathematics Specification. '; ET.SubElement(p,'url',{'href':URL,'visual':'Official source PDF (NCCA)'});toc=ET.SubElement(intro,'paragraphs',{xmlid:'geometry-app-b-contents'});ET.SubElement(toc,'title').text='Contents'
 slugs={'1':'introduction','2':'system','3':'guiding-principles','4':'outline','5':'terms','6':'theory','6.1':'length-distance','6.2':'angles','6.3':'degrees','6.4':'congruent-triangles','6.5':'parallels','6.6':'perpendicular-lines','6.7':'quadrilaterals','6.8':'ratios-similarity','6.9':'pythagoras','6.10':'area','6.11':'circles','6.12':'special-triangle-points','7':'constructions','8':'teaching-approaches','9':'jcol','10':'jchl','11':'lcfl','12':'lcol','13':'lchl'}
@@ -111,7 +113,15 @@ for i in range(3,49):
         if re.fullmatch(r'\(a\)\s+\(b\)',t) and j+1<len(groups) and re.fullmatch(r'Figure 8\.', ' '.join(plain(b) for b in groups[j+1])):j+=1;g=groups[j];t=' '.join(plain(b) for b in g);r=fitz.Rect(g[0]['bbox']);f=re.fullmatch(r'Figure (\d+)\.',t)
         if f:
             n=int(f.group(1));figures.add(n); block=None; section=ET.SubElement(current,'paragraphs',{xmlid:f'geometry-app-b-figure-{n}'});ET.SubElement(section,'title').text='Figure '+str(n)+'.'
-            svg(section,page,(137,max(95,previous+2),536,r.y0-1),f'figure-{n}',f'Original Figure {n}', '100%');previous=r.y1;j+=1;continue
+            # Crop the actual vector artwork, not the whole text-column width.
+            artwork=[d['rect'] for d in page.get_drawings() if d['rect'].x0>=130 and d['rect'].y0>=previous-1 and d['rect'].y1<r.y0]
+            assert artwork, f'No vector artwork found for Figure {n}'
+            bounds=fitz.Rect(artwork[0])
+            for ar in artwork[1:]: bounds.include_rect(ar)
+            pad=5
+            clip=fitz.Rect(bounds.x0-pad,bounds.y0-pad,bounds.x1+pad,bounds.y1+pad)
+            if n==8: clip.y1=r.y0-1  # retain both original panel labels
+            svg(section,page,clip,f'figure-{n}',f'Original Figure {n}');previous=r.y1;j+=1;continue
         spans=[s for b in g for l in b['lines'] for s in l['spans']]
         if spans[0]['size']>=14 and spans[0]['font'].startswith('CMBX') and re.match(r'^\d+(?:\.\d+)?\s',t):
             number,title=t.split(' ',1);heading(number,cleaned(title))
@@ -129,6 +139,44 @@ assert set(slugs).issubset({n for n,_,_ in headings}),headings
 for n,title,ident in [('', 'At a glance: Definitions, Axioms, Theorems and Corollaries','geometry-app-b-at-a-glance')]+headings:
     p=ET.SubElement(toc,'p');ET.SubElement(p,'xref',{'ref':ident,'text':'custom'}).text=(n+' '+title).strip()
 para(current,'© 2017 Government of Ireland')
+# Restore the reviewed native opening, including footnotes and LaTeX.
+# Keep the generated remainder, rather than replacing the complete appendix
+# with the incomplete checked-in transcription.
+if native is not None:
+    import copy
+    replace_ids={'geometry-app-b-'+x for x in ('introduction','system','guiding-principles','outline','terms','length-distance','angles','degrees','congruent-triangles')}
+    native_by_id={e.get(xmlid):e for e in native.iter() if e.get(xmlid)}
+    def restore(parent):
+        for idx, child in enumerate(list(parent)):
+            ident=child.get(xmlid)
+            if ident in replace_ids and ident in native_by_id:
+                replacement=copy.deepcopy(native_by_id[ident])
+                # Give the three source figures stable, native block anchors.
+                for holder in list(replacement.iter()):
+                    for image in list(holder):
+                        if image.tag!='image' or not (image.get(xmlid) or '').startswith('geometry-app-b-figure-'): continue
+                        fig_id=image.attrib.pop(xmlid)
+                        pos=list(holder).index(image)
+                        holder.remove(image)
+                        wrapper=ET.Element('sidebyside',{xmlid:fig_id,'widths':image.attrib.pop('width','40%')})
+                        wrapper.append(image)
+                        holder.insert(pos,wrapper)
+                for holder in list(replacement.iter()):
+                    if holder.tag=='p': continue
+                    for pos, el in enumerate(list(holder)):
+                        if el.tag in ('me','md','men','mdn'):
+                            holder.remove(el)
+                            pp=ET.Element('p'); pp.append(el); holder.insert(pos,pp)
+                parent.remove(child);parent.insert(idx,replacement)
+            else: restore(child)
+    restore(root)
+    # Restore the original opening of Section 6, before 6.1.
+    theory=root.find("./section[@"+xmlid+"='geometry-app-b-theory']")
+    native_theory=native.find("./section[@"+xmlid+"='geometry-app-b-theory']")
+    if theory is not None and native_theory is not None and native_theory.find('introduction') is not None:
+        lead=theory.find('introduction')
+        if lead is not None: theory.remove(lead)
+        theory.insert(1,copy.deepcopy(native_theory.find('introduction')))
 ET.indent(root);ET.ElementTree(root).write(out,encoding='utf-8',xml_declaration=True)
 ids=[e.get(xmlid) for e in root.iter() if e.get(xmlid)];assert len(ids)==len(set(ids))
 print('Complete Appendix B:',len(headings),'headings,',len(figures),'figures,',serial,'notation panels;', {k:len(v) for k,v in counts.items()})
