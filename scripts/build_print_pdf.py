@@ -2,6 +2,7 @@
 """Build the PDF edition from PreTeXt's LaTeX output and prepared assets."""
 
 from pathlib import Path
+import re
 import shutil
 import subprocess
 
@@ -10,6 +11,28 @@ LATEX_DIR = ROOT / "output" / "print-latex"
 LATEX_SOURCE = LATEX_DIR / "main.tex"
 LATEX_PDF = LATEX_DIR / "main.pdf"
 PRINT_PDF = ROOT / "output" / "print" / "well-connected-maths.pdf"
+SVG_GRAPHIC = re.compile(r"(external/[^{}\\s]+)\\.svg(?=\\})", re.IGNORECASE)
+
+
+def use_prepared_pdf_graphics() -> int:
+    source = LATEX_SOURCE.read_text(encoding="utf-8")
+
+    def pdf_graphic(match: re.Match[str]) -> str:
+        relative_pdf = Path(match.group(1) + ".pdf")
+        pdf_path = LATEX_DIR / relative_pdf
+        if not pdf_path.is_file():
+            raise SystemExit(
+                "PreTeXt requested an SVG for print, but its prepared PDF is missing: "
+                + relative_pdf.as_posix()
+            )
+        return relative_pdf.as_posix()
+
+    updated, count = SVG_GRAPHIC.subn(pdf_graphic, source)
+    if count == 0:
+        raise SystemExit("No SVG graphics were found in PreTeXt's generated LaTeX.")
+    LATEX_SOURCE.write_text(updated, encoding="utf-8")
+    print(f"Using prepared PDF versions of {count} SVG graphics in the print edition.")
+    return count
 
 
 def main() -> None:
@@ -19,6 +42,7 @@ def main() -> None:
 
     external = LATEX_DIR / "external"
     shutil.copytree(ROOT / "assets", external, dirs_exist_ok=True)
+    use_prepared_pdf_graphics()
     subprocess.run(
         [
             "latexmk",
