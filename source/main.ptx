@@ -13,28 +13,7 @@
         <titlepage-items/>
       </titlepage>
 
-      <preface xml:id="how-to-use-this-book">
-        <title>How to Use Well Connected</title>
-        <p xml:id="preface-accessibility">Would you rather listen? Select the <em>Read Aloud</em> icon. To make the text bigger or add more space between lines, select <em>Aa</em>.</p>
-        <p>You can explore the book in any order. Try an app, watch a video or answer a maths question.</p>
-        <p>This book links to other resources:
-          <ul>
-            <li><p><url href="https://ronandownes.github.io/book/" visual="The Maths Book"/></p></li>
-            <li><p><url href="https://www.youtube.com/@ronandownes3699" visual="My YouTube Channel"/></p></li>
-            <li><p><url href="https://ronandownes.github.io/apps/" visual="Interactive Apps"/></p></li>
-            <li><p><url href="https://ronandownes.github.io/apps/apps/expansion-worksheets/" visual="Worksheets"/></p></li>
-            <li><p><url href="https://ronandownes.github.io/pastpapers/" visual="Past Examination Papers"/></p></li>
-            <li><p><url href="https://ronandownes.github.io/calculator/" visual="Calculators"/></p></li>
-            <li><p><url href="https://ronandownes.github.io/ft/" visual="Official Formula Tables"/></p></li>
-            <li><p><url href="https://ronandownes.github.io/formulas/" visual="Additional Formulas"/></p></li>
-          </ul>
-        </p>
-        <p>Select the five-dot logo to open these resources at any time.</p>
-        <p>The links help you move between the book and its other resources.</p>
-        <p>Choose how you learn: read, listen, watch, try activities and practise.</p>
-        <p>Keep a pen, paper, a calculator, printed formula tables and drawing tools nearby. In exams, you will need to show your working on paper. Use worked examples, apps and videos when they help. Pause, go back and practise again at your own pace.</p>
-        <p>That's why it's called <em>Well Connected</em>.</p>
-      </preface>
+      
 
       <preface xml:id="welcome">
         <title>Preface</title>
@@ -44,7 +23,7 @@
         <p xml:id="preface-values"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p>
         <p><em>How learning works: choose a topic and explore it.</em></p>
         <p xml:id="preface-principles"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-problem-solving" visual="Solve problems"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-formative-assessment" visual="Check what you know"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-immediate-feedback" visual="Get feedback right away"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-individuality" visual="Your learning path"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-language-accessibility" visual="Clear language"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-learning-gradients" visual="Small steps"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-scaffolding" visual="Help as you learn"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Start simply; go further"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-multimodal-learning" visual="Learn in different ways"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-digital-learning" visual="Use digital tools"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-resource-design" visual="Resources made for learning"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-professional-oversight" visual="Teacher checks"/></p>
-        <p><xref ref="how-to-use-this-book" text="title"/>.</p>
+        
       </preface>
     </frontmatter>
 
