@@ -16,7 +16,7 @@ assert len(ids) == len(set(ids)), "Duplicate XML IDs"
 back = book.find(".//backmatter")
 appendices = back.findall("appendix")
 expected = ["chapter-glossary", "geometry-appendix-b", "jc-learning-outcomes-appendix",
-            "lc-fl-learning-outcomes-appendix", "lc-ol-introduction", "lc-hl-introduction"]
+            "lc-ol-introduction", "lc-hl-introduction", "lc-fl-learning-outcomes-appendix"]
 assert [a.get("{http://www.w3.org/XML/1998/namespace}id") for a in appendices[:6]] == expected
 for part in book.findall(".//part"):
     for node in part.iter():
@@ -47,4 +47,4 @@ for ident in wanted:
     nodes = back.xpath(".//*[@xml:id=$ident]", namespaces=ns, ident=ident)
     assert len(nodes) == 1, "Outcome missing from appendix: " + ident
 assert found == set(wanted), "Missing rendered outcomes: " + str(sorted(set(wanted)-found))
-print("Verified 55 official JC/OL outcomes in appendices C and E, no outcome chapters in teaching Parts.")
+print("Verified 55 official JC/OL outcomes in appendices C and D, no outcome chapters in teaching Parts.")
