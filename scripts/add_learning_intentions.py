@@ -74,6 +74,7 @@ def main() -> None:
     ]
     included = sorted({name for name in includes if name and
                       name not in SKIP and
+                      not name.endswith("-appendix-section.ptx") and
                       not any(name.startswith(p) for p in SKIP_PREFIXES)})
     paths = [ROOT / "main.ptx", *(ROOT / name for name in included)]
     total = 0
@@ -85,7 +86,7 @@ def main() -> None:
         tree = etree.parse(str(path))
         count = 0
         for section in tree.getroot().iter():
-            if section.tag not in ("section", "subsection", "subsubsection"):
+            if section.tag not in ("section", "subsection", "subsubsection") or any(a.tag == "backmatter" or a.tag == "appendix" for a in section.iterancestors()):
                 continue
             key = section.get(XML_ID)
             if not key:
