@@ -223,7 +223,7 @@ jobs:
           from lxml import etree
           xmlid="{http://www.w3.org/XML/1998/namespace}id"
           doc=etree.parse("source/main.ptx")
-          expected=["part-jc-number","part-jc-geometry","part-jc-algebra","part-jc-statistics","part-lc-ol-statistics","part-lc-ol-number","part-lc-ol-algebra","part-lc-ol-functions","part-lc-hl-statistics","part-lc-hl-geometry","part-lc-hl-number","part-lc-hl-algebra","part-lc-hl-functions"]
+          expected=["part-jc-number","part-jc-geometry","part-jc-algebra","part-jc-statistics","part-lc-ol-statistics","part-lc-ol-geometry","part-lc-ol-number","part-lc-ol-algebra","part-lc-ol-functions","part-lc-hl-statistics","part-lc-hl-geometry","part-lc-hl-number","part-lc-hl-algebra","part-lc-hl-functions"]
           parts=[p.get(xmlid) for p in doc.findall(".//part")]
           if parts!=expected: raise SystemExit("Wrong Part order: "+str(parts))
           doc.xinclude()
