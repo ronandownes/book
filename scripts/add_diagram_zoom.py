@@ -14,6 +14,9 @@ script = '<script defer src="diagram-zoom.js?v=1" data-maths-diagram-zoom="yes">
 style = '<link rel="stylesheet" href="diagram-zoom.css?v=1" data-maths-diagram-zoom="yes"/>'
 count = 0
 for page in root.glob("*.html"):
+    # Appendix B is a native reference; figures must remain inline.
+    if page.name == "geometry-appendix-b.html" or page.name.startswith("geometry-app-b-"):
+        continue
     html = page.read_text(encoding="utf-8")
     if "</head>" not in html or "</body>" not in html:
         continue
