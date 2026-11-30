@@ -13,29 +13,41 @@
         <titlepage-items/>
       </titlepage>
 
+      <preface xml:id="how-to-use-this-book">
+        <title>How to Use Well Connected</title>
+        <p xml:id="preface-accessibility">Prefer to listen? Click the <em>Read Aloud</em> icon. Want bigger writing or more space between lines? Click <em>Aa</em>.</p>
+        <p>You are free to explore. Play around with an app, watch a few videos or try some maths questions.</p>
+        <p>You can move freely between:
+          <ul>
+            <li><p><url href="https://ronandownes.github.io/book/" visual="The Maths Book"/></p></li>
+            <li><p><url href="https://www.youtube.com/@ronandownes3699" visual="My YouTube Channel"/></p></li>
+            <li><p><url href="https://ronandownes.github.io/apps/" visual="Interactive Apps"/></p></li>
+            <li><p><url href="https://ronandownes.github.io/apps/apps/expansion-worksheets/" visual="Worksheets"/></p></li>
+            <li><p><url href="https://ronandownes.github.io/pastpapers/" visual="Past Examination Papers"/></p></li>
+            <li><p><url href="https://ronandownes.github.io/calculator/" visual="Calculators"/></p></li>
+            <li><p><url href="https://ronandownes.github.io/ft/" visual="Official Formula Tables"/></p></li>
+            <li><p><url href="https://ronandownes.github.io/formulas/" visual="Additional Formulas"/></p></li>
+          </ul>
+        </p>
+        <p>You can reach these resources at any time by clicking the five-dot logo.</p>
+        <p>Don't worry about finding your way around. Everything is connected for you.</p>
+        <p>You are in control of how you learn. You can read, listen, watch, explore and practise.</p>
+        <p>That's why it's called <em>Well Connected</em>.</p>
+      </preface>
+
       <preface xml:id="welcome">
         <title>Preface</title>
         <p>You're very welcome!</p>
-        <p xml:id="preface-accessibility">Prefer to listen? Click the <em>Read Aloud</em> icon. Want bigger writing or more space between lines? Click <em>Aa</em>.</p>
         <p>Perhaps you have found maths difficult in the past. You might be good at art, music, sport or writing. Perhaps you find mathematical symbols difficult, or you find it hard to concentrate.</p>
         <p>Whatever your strengths or difficulties, I want to help you find your own path to success.</p>
         <p><em>Missed a few classes?</em> The next best thing is a recorded class. Each lesson has, or will have, a video to help you learn. You can pause, go back and watch again. You can also join live classes when they are available.</p>
         <p>But watching a lesson is not the only way to learn. You can explore interactive apps, study worked examples and practise at your own pace. Everything is designed to help you learn in short, manageable steps.</p>
-        <p>Click the five-dot logo at any time to find the other resources. Everything is connected for you. That's why it's called <em>Well Connected Maths</em>.</p>
         <p><em>Always have a pen and paper beside you.</em></p>
         <p>Your final written maths exam is a pen-and-paper exam. Although this book gives you access to online versions of the older and newer calculators and to formula tables, get into the habit of using your own calculator and printed formula tables too.</p>
         <p>Keep your drawing equipment close by, especially your pencil and rubber. Have a small ruler, compass and the rest of your drawing kit ready to use.</p>
         <p>When we meet a barrier to learning, we will find a way around it, remove it or make it easier to overcome.</p>
         <p>I want to help you achieve as much as you possibly can — and enjoy yourself along the way.</p>
         <p>Let's get to work and learn together!</p>
-      </preface>
-
-      <preface xml:id="how-to-use-this-book">
-        <title>How to Use This Book</title>
-        <p>Make the book work for you. Click <em>Aa</em> to change the size of the writing, the space between lines or the background. Click the reading icon to listen.</p>
-        <p>Use Contents to find a topic. Read the learning intentions to see what you will learn.</p>
-        <p>Follow the worked examples, then try the tasks yourself. Use the apps to explore ideas. Go back to earlier topics whenever you need to.</p>
-        <p>Keep a pen and paper nearby. Try things out, make mistakes and learn from them.</p>
       </preface>
 
       <preface xml:id="about-the-author">
