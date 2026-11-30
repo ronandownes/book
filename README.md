@@ -12,12 +12,14 @@ Source files use course and strand prefixes, for example `source/jc-algebra-fact
 
 - Run `python -m pip install -r requirements.txt` to install PreTeXt.
 - Run `pretext build web` to generate the HTML textbook in `output/web`.
+- Run `pretext build print` to generate `output/print/well-connected-maths.pdf`.
 - Run `pretext view web` for a local preview.
-- GitHub Actions builds and publishes the web edition when changes are pushed to `main`.
+- Run `pretext deploy --stage-only` to assemble the website in `output/stage` for review.
+- GitHub Actions builds and publishes the home page, web edition and PDF when changes are pushed to `main`.
 
 Enable GitHub Pages under **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-The web address, when deployed, is https://ronandownes.github.io/book/ .
+The home page is https://ronandownes.github.io/book/ . The online book remains at https://ronandownes.github.io/book/mathematics-book-3.html, and the downloadable PDF is published under `downloads/well-connected-maths.pdf`.
 
 This Junior Cycle edition is organised into five Parts, one for each strand: Unifying Strand, Number, Geometry and Trigonometry, Algebra and Functions, and Statistics and Probability. Each Part begins with its official Learning Outcomes. The Number strand currently has thirteen teaching chapters, each with Learning Intentions and an introduction.
 
