@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="lc-ol-geometry-learning-outcomes">
-<title>Learning Outcomes</title>
-<p>Leaving Certificate Mathematics — Ordinary Level: Geometry and Trigonometry. The full official learning outcomes follow.</p>
-<xi:include href="./lc-ol-geometry-outcomes.ptx"/>
+<chapter xml:id="lc-ol-geometry-introduction">
+  <title>Geometry and Trigonometry</title>
+  <introduction>
+    <p>Geometry and trigonometry bring together diagrams, measurement, coordinates and mathematical reasoning.</p>
+    <p>Begin by revisiting the Junior Cycle foundations in <xref ref="part-jc-geometry"/>. Ordinary Level builds on them to solve more demanding problems.</p>
+  </introduction>
+  <objectives>
+    <title>Learning Intentions</title>
+    <introduction><p>In this strand, you will practise how to:</p></introduction>
+    <ol>
+      <li><p>Use constructions, theorems and proofs to explain geometric results.</p></li>
+      <li><p>Use coordinates and slopes to investigate lines, circles and areas.</p></li>
+      <li><p>Apply Pythagoras, triangle area, the sine and cosine rules, and trigonometry in surd form.</p></li>
+      <li><p>Find lengths and areas involving arcs and sectors, and solve problems with enlargements.</p></li>
+    </ol>
+  </objectives>
 </chapter>
