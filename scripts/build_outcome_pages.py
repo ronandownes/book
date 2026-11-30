@@ -253,3 +253,25 @@ if len(actual) != 55 or set(actual) != expected or len(set(actual)) != 55:
     json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8"
 )
 print("Generated 55 source-only outcomes in navigable chapters.")
+
+
+# Keep the generated chapters as audited source, but publish them only as
+# sections of the two curriculum appendices. Preserve every outcome ID.
+for filename, title in [
+    ("jc-unifying-outcomes.ptx", "Unifying Strand"),
+    ("jc-number-outcomes.ptx", "Number"),
+    ("jc-geometry-outcomes.ptx", "Geometry and Trigonometry"),
+    ("jc-algebra-outcomes.ptx", "Algebra and Functions"),
+    ("jc-statistics-outcomes.ptx", "Statistics and Probability"),
+    ("lc-ol-statistics-outcomes.ptx", "Statistics and Probability"),
+    ("lc-ol-geometry-outcomes.ptx", "Geometry and Trigonometry"),
+    ("lc-ol-number-outcomes.ptx", "Number"),
+    ("lc-ol-algebra-outcomes.ptx", "Algebra"),
+    ("lc-ol-functions-outcomes.ptx", "Functions"),
+]:
+    node = etree.parse(str(ROOT / filename)).getroot()
+    node.tag = "section"
+    node.find("title").text = title
+    for child in node.findall("section"):
+        child.tag = "subsection"
+    save(node, filename.replace(".ptx", "-appendix-section.ptx"))
