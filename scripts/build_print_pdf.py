@@ -29,7 +29,22 @@ def use_prepared_pdf_graphics() -> int:
 
     updated, count = SVG_GRAPHIC.subn(pdf_graphic, source)
     if count == 0:
-        raise SystemExit("No SVG graphics were found in PreTeXt's generated LaTeX.")
+        pdf_graphics = set(
+            re.findall(r"(external/[^{}\\s]+)\\.pdf(?=})", source, re.IGNORECASE)
+        )
+        if not pdf_graphics:
+            raise SystemExit(
+                "PreTeXt generated neither SVG references nor explicit prepared PDF graphics."
+            )
+        missing = sorted(
+            graphic + ".pdf"
+            for graphic in pdf_graphics
+            if not (LATEX_DIR / (graphic + ".pdf")).is_file()
+        )
+        if missing:
+            raise SystemExit("Prepared print graphics are missing: " + ", ".join(missing))
+        print(f"PreTeXt selected {len(pdf_graphics)} prepared PDF graphics directly.")
+        return 0
     LATEX_SOURCE.write_text(updated, encoding="utf-8")
     print(f"Using prepared PDF versions of {count} SVG graphics in the print edition.")
     return count
