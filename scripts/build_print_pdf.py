@@ -11,7 +11,7 @@ LATEX_DIR = ROOT / "output" / "print-latex"
 LATEX_SOURCE = LATEX_DIR / "main.tex"
 LATEX_PDF = LATEX_DIR / "main.pdf"
 PRINT_PDF = ROOT / "output" / "print" / "well-connected-maths.pdf"
-SVG_GRAPHIC = re.compile(r"(external/[^{}\\s]+)\\.svg(?=\\})", re.IGNORECASE)
+SVG_GRAPHIC = re.compile(r"(external/[^{}\s]+)\.svg(?=})", re.IGNORECASE)
 
 
 def use_prepared_pdf_graphics() -> int:
