@@ -22,6 +22,7 @@ PARTS = {
     "part-lc-ol-number": "number",
     "part-lc-ol-algebra": "algebra",
     "part-lc-ol-functions": "algebra",
+    "part-lc-ol-geometry": "geometry",
     "part-lc-hl-statistics": "statistics",
     "part-lc-hl-geometry": "geometry",
     "part-lc-hl-number": "number",
