@@ -7,7 +7,7 @@
   <gi xml:id="glossary-algebraic-expression"><title>algebraic expression</title><p>A combination of numbers, variables and operations that represents a value without making a statement of equality.</p></gi>
   <gi xml:id="glossary-algorithm"><title>algorithm</title><p>A precise sequence of steps which, when followed under the stated conditions, completes a calculation or task.</p></gi>
   <gi xml:id="glossary-area"><title>area</title><p>The measure of a two-dimensional region, expressed in square units.</p></gi>
-  <gi xml:id="glossary-associative"><title>associative</title><p>An operation is associative if changing the grouping (moving the brackets), without changing the order of the numbers, always gives the same answer.</p></gi>
+  <gi xml:id="glossary-associative"><title>associative</title><p>An operation is associative if changing only the grouping (the brackets) leaves the result unchanged for every input. Addition, multiplication, set union and set intersection are associative; subtraction, division and set difference are not.</p></gi>
   <gi xml:id="glossary-bracket"><title>bracket</title><p>A symbol used to group quantities or operations and make the structure of a mathematical expression clear.</p></gi>
   <gi xml:id="glossary-coefficient"><title>coefficient</title><p>A factor multiplying a variable term, often a number or a parameter. In <m>5x</m>, the coefficient of <m>x</m> is <m>5</m>.</p></gi>
   <gi xml:id="glossary-commutative"><title>commutative</title><p>An operation is commutative if swapping the two numbers always gives the same answer.</p></gi>
@@ -31,7 +31,7 @@
   <gi xml:id="glossary-heuristic"><title>heuristic</title><p>A problem-solving suggestion, such as drawing a diagram or working backwards, that may help but does not guarantee a solution.</p></gi>
   <gi xml:id="glossary-identity"><title>identity</title><p>An equation that is true for every permitted value of its variables.</p></gi>
   <gi xml:id="glossary-inequality"><title>inequality</title><p>A statement comparing expressions using symbols such as <m>&lt;</m>, <m>&gt;</m>, <m>\leq</m> or <m>\geq</m>.</p></gi>
-  <gi xml:id="glossary-intersection"><title>intersection</title><p>The set of elements common to two or more sets.</p></gi>
+  <gi xml:id="glossary-intersection"><title>intersection</title><p>The intersection contains only elements that belong to every set being compared.</p></gi>
   <gi xml:id="glossary-like-terms"><title>like terms</title><p>Terms containing the same variable factors raised to the same powers, whose coefficients can be combined.</p></gi>
   <gi xml:id="glossary-linear-expression"><title>linear expression</title><p>A polynomial expression of total degree one in one or more variables, such as <m>3x+2</m> or <m>2x-5y+7</m>.</p></gi>
   <gi xml:id="glossary-mathematical-model"><title>mathematical model</title><p>A mathematical representation of a situation that helps describe, analyse or predict it.</p></gi>
@@ -54,7 +54,7 @@
   <gi xml:id="glossary-strategic-competence"><title>strategic competence</title><p>The ability to formulate, represent and solve mathematical problems, including choosing suitable approaches.</p></gi>
   <gi xml:id="glossary-surface-area"><title>surface area</title><p>The total area of the outside surfaces of a three-dimensional object.</p></gi>
   <gi xml:id="glossary-term"><title>term</title><p>One of the additive parts of an expression, including its sign. In <m>3x-5</m>, the terms are <m>3x</m> and <m>-5</m>.</p></gi>
-  <gi xml:id="glossary-union"><title>union</title><p>The set of elements belonging to at least one of the given sets.</p></gi>
+  <gi xml:id="glossary-union"><title>union</title><p>The union contains every element in either set, or in both. List each element once.</p></gi>
   <gi xml:id="glossary-variable"><title>variable</title><p>A symbol used to represent a quantity whose value may change or may be unknown.</p></gi>
   <gi xml:id="glossary-volume"><title>volume</title><p>The amount of three-dimensional space occupied by an object, measured in cubic units.</p></gi>
   <gi xml:id="glossary-care"><title>Care</title><p>Taking an active interest in students' wellbeing and learning.</p></gi>
