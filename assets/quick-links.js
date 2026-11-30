@@ -33,3 +33,40 @@
  }
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
+
+
+/* Live accessibility shortcuts in the student preface only. */
+(function wcmPrefaceControls(){
+  function init(){
+    const para=document.getElementById("preface-accessibility");
+    if(!para)return;
+    const targets=[
+      ["Read Aloud","#ptx-read-aloud-button, .ptx-read-aloud-button, button[title='Read aloud']"],
+      ["Aa","#ptx-readability-options-button, .ptx-readability-options-button, button[title='Readability settings']"]
+    ];
+    for(const [label,selector] of targets){
+      const native=document.querySelector(selector);
+      const original=[...para.querySelectorAll("em")].find(e=>e.textContent.trim()===label);
+      if(!native||!original)continue;
+      const button=document.createElement("button");
+      button.type="button";
+      button.className="wcm-preface-control";
+      button.setAttribute("aria-label",label==="Aa"?"Open reading and display settings":"Open Read Aloud controls");
+      button.title=button.getAttribute("aria-label");
+      button.style.cssText="display:inline-flex;align-items:center;gap:.22em;vertical-align:middle;padding:.08em .3em;border:1px solid currentColor;border-radius:.25em;background:transparent;color:inherit;font:inherit;cursor:pointer;line-height:1.3";
+      const symbol=[...native.children].find(e=>!e.classList.contains("name"));
+      if(symbol&&label!=="Aa"){
+        const copy=symbol.cloneNode(true);
+        if(copy.hasAttribute("id"))copy.removeAttribute("id");
+        copy.querySelectorAll("[id]").forEach(e=>e.removeAttribute("id"));
+        copy.setAttribute("aria-hidden","true");
+        copy.style.cssText="display:inline-block;width:1.3em;height:1.3em;font-size:1.3em;vertical-align:middle;line-height:1";
+        button.append(copy);
+      }
+      const text=document.createElement("span");text.textContent=label;button.append(text);
+      button.addEventListener("click",()=>{native.click();native.scrollIntoView({block:"nearest",inline:"nearest"});});
+      original.replaceWith(button);
+    }
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
+})();

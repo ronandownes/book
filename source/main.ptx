@@ -15,13 +15,12 @@
 
       <preface xml:id="welcome">
         <title>Preface</title>
-        <p>If you would prefer to listen, click the reading icon above. To make the writing bigger or more spaced out, click <em>Aa</em>.</p>
-        <p>Perhaps you have found maths difficult in the past. Perhaps you have not always enjoyed it.</p>
-        <p>This book is designed to help you.</p>
-        <p>You can learn at your own pace. You can explore ideas using interactive apps, follow worked examples and get more practice when you need it.</p>
-        <p>You can change how the book looks, simplify the language or listen instead of reading.</p>
-        <p>Maths is about understanding ideas and seeing how they connect.</p>
-        <p>Take out a pen and some paper, and let's get started.</p>
+        <p xml:id="preface-accessibility">Prefer to listen? Click the <em>Read Aloud</em> icon. Want bigger writing or more space between lines? Click <em>Aa</em>.</p>
+        <p>Perhaps you have found maths difficult in the past. This book is designed to help you.</p>
+        <p>If you find it difficult to concentrate, you can learn in short steps, one step at a time, at your own pace.</p>
+        <p>Explore ideas using apps, follow worked examples and get extra practice whenever you need it.</p>
+        <p>Click the five-dot logo at any time to find the other resources. Everything is connected for you. That's why it's called <em>Well Connected Maths</em>.</p>
+        <p>Take out a pen and some paper. Let's get started.</p>
         <p>Enjoy!</p>
       </preface>
 
