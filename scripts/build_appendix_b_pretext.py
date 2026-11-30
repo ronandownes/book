@@ -44,7 +44,7 @@ def svg(parent,page,rect,name,description,width=None,mask=None):
         new.draw_rect(rr,fill=(1,1,1),color=None,overlay=True)
     (assets/(name+'.svg')).write_text(new.get_svg_image(text_as_path=True),encoding='utf8');temp.close()
     sb=ET.SubElement(parent,'sidebyside',{'widths':width or str(min(100,max(12,round(clip.width/389*100))))+'%'})
-    im=ET.SubElement(sb,'image',{'source':'geometry-appendix-b/'+name+'.svg'}); ET.SubElement(im,'description').text=description
+    im=ET.SubElement(sb,'image',{'source':'geometry-appendix-b/'+name}); ET.SubElement(im,'description').text=description
 
 def heading(number,title):
     global main,current,block
