@@ -3,6 +3,9 @@
   <source>
     <directories external="../assets"/>
   </source>
+  <latex>
+    <cover front="well-connected-maths-cover.pdf"/>
+  </latex>
   <common>
     <!-- Show Parts, chapters and sections in the contents panel. -->
     <tableofcontents level="3"/>
