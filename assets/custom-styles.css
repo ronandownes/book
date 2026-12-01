@@ -277,3 +277,133 @@
   white-space: nowrap !important;
   border: 0 !important;
 }
+
+/* Preface values: use the same red, green and blue as the Well Connected mark. */
+#preface-values-heading,
+#preface-principles-heading {
+  margin: 1.5rem 0 0.45rem !important;
+  color: #1a1a1a;
+  font-size: clamp(1.2rem, 2.4vw, 1.55rem) !important;
+  font-style: italic;
+}
+#preface-values-heading { margin-top: 1.8rem !important; }
+#preface-values {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0.7rem 0 1.65rem !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+#preface-values > li {
+  display: flex;
+  min-height: 9.2rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 !important;
+  padding: 1rem 0.65rem !important;
+  border: 1px solid #d5dad8 !important;
+  border-radius: 0.85rem !important;
+  background: #fff !important;
+  text-align: center;
+}
+#preface-values > li::before {
+  display: block;
+  margin: 0 0 0.45rem;
+  font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", sans-serif;
+  font-size: 2.15rem;
+  font-weight: 700;
+  line-height: 1;
+}
+#preface-care-value::before { content: "♡"; color: #e63329; }
+#preface-respect-value::before { content: "◇"; color: #2d7dd2; }
+#preface-community-value::before { content: "◎"; color: #3fae49; }
+#preface-fair-chance-value::before {
+  content: "=";
+  color: #1a1a1a;
+  font-family: Arial, sans-serif;
+  font-size: 2.4rem;
+}
+#preface-values > li > p {
+  margin: 0 !important;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.22;
+}
+#preface-values a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+#preface-values a:hover { text-decoration: underline; }
+#preface-values a:focus-visible {
+  border-radius: 0.15rem;
+  outline: 3px solid #2d7dd2;
+  outline-offset: 3px;
+}
+
+/* Small coloured markers give the linked learning principles the same palette. */
+#preface-principles {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem 0.65rem;
+  margin: 0.6rem 0 1.25rem !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+#preface-principles > li {
+  --preface-accent: #2d7dd2;
+  --preface-tint: #f1f7fc;
+  position: relative;
+  margin: 0 !important;
+  padding: 0.55rem 0.65rem 0.55rem 1.45rem !important;
+  border: 1px solid #e1e6e6 !important;
+  border-left: 3px solid var(--preface-accent) !important;
+  border-radius: 0.45rem !important;
+  background: var(--preface-tint) !important;
+}
+#preface-principles > li:nth-child(3n + 1) {
+  --preface-accent: #e63329;
+  --preface-tint: #fff5f4;
+}
+#preface-principles > li:nth-child(3n + 2) {
+  --preface-accent: #3fae49;
+  --preface-tint: #f2f8f3;
+}
+#preface-principles > li:nth-child(3n) {
+  --preface-accent: #2d7dd2;
+  --preface-tint: #f1f7fc;
+}
+#preface-principles > li::before {
+  position: absolute;
+  top: calc(50% - 0.24rem);
+  left: 0.55rem;
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  background: var(--preface-accent);
+  content: "";
+}
+#preface-principles > li > p {
+  margin: 0 !important;
+  line-height: 1.35;
+}
+#preface-principles a {
+  color: #293640;
+  text-decoration: none;
+}
+#preface-principles a:hover { text-decoration: underline; }
+#preface-principles a:focus-visible {
+  border-radius: 0.15rem;
+  outline: 3px solid #2d7dd2;
+  outline-offset: 3px;
+}
+@media (max-width: 860px) {
+  #preface-values { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #preface-principles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  #preface-values { grid-template-columns: 1fr; }
+  #preface-principles { grid-template-columns: 1fr; }
+}
+
