@@ -4,6 +4,17 @@
 <introduction><p>In F2 (Calculus), we connect differentiation with the shape of a graph. Recognise the shape first; use a systematic test when necessary.</p></introduction>
 <section xml:id="lc-ol-stationary-quadratics"><title>Recognise the Shape</title>
 <p>A quadratic <m>f(x)=ax^2+bx+c</m>, with <m>a\ne0</m>, has one turning point. If <m>a&gt;0</m>, the parabola opens upwards and its turning point is a minimum. If <m>a&lt;0</m>, it opens downwards and its turning point is a maximum.</p>
+<definition xml:id="quadratic-vertex-form"><title>Vertex Form</title><statement><p>The vertex form of a quadratic function is</p><me>f(x)=a(x-h)^2+k,\qquad a\ne0.</me><p>The vertex (turning point) is <m>(h,k)</m>. The axis of symmetry is <m>x=h</m>.</p></statement></definition>
+<figure xml:id="quadratic-vertex-interactive"><caption>Explore the vertex and concavity of a parabola.</caption>
+<interactive xml:id="quadratic-vertex-original-graph" iframe="https://runestone.academy/ns/books/published/applied-precalculus/fig_3_3_vertex_form-2-if.html" width="80%" aspect="1:1"/>
+</figure>
+<p><url href="https://runestone.academy/ns/books/published/applied-precalculus/fig_3_3_vertex_form-2.html" visual="Open the original interactive graph"/>. Original figure 3.3.2 from <url href="https://runestone.academy/ns/books/published/applied-precalculus/sec_3_3.html" visual="Applied Precalculus"/> by Erin Denette and Barbara Kaskosz, University of Rhode Island; embedded unchanged under <url href="https://creativecommons.org/licenses/by-nc-nd/4.0/" visual="CC BY-NC-ND 4.0"/>.</p>
+<exercise xml:id="task-quadratic-vertex"><title>Explore the Vertex and Concavity</title><introduction><p>Drag the vertex around the graph and move the slider for <m>a</m>. Observe how the equation changes.</p></introduction>
+<task><statement><p>Move the vertex to <m>(2,3)</m>. Set <m>a=1</m>. Write the equation.</p></statement><answer><p><m>f(x)=(x-2)^2+3</m>.</p></answer></task>
+<task><statement><p>Keep the vertex fixed and change <m>a</m> from positive to negative. What changes? What stays the same?</p></statement><answer><p>The parabola changes from concave up to concave down. The vertex and axis of symmetry stay the same.</p></answer></task>
+<task><statement><p>Compare <m>a=1</m> with <m>a=2</m>, and then with <m>a=0.5</m>. What happens to the width of the parabola?</p></statement><answer><p>Larger absolute values of <m>a</m> make the parabola narrower; smaller nonzero absolute values make it wider.</p></answer></task>
+</exercise>
+<p>A parabola is <term>concave up</term> if <m>a&gt;0</m> and <term>concave down</term> if <m>a&lt;0</m>. Its vertex is respectively a minimum or a maximum. When <m>a=0</m>, the expression becomes a constant function, not a quadratic.</p>
 <example><title>Recognise Before Calculating</title><p>For <m>f(x)=-x^2+6x-4</m>, the negative coefficient of <m>x^2</m> tells us the turning point is a maximum. To find its coordinates, solve <m>f'(x)=-2x+6=0</m>, giving <m>x=3</m>. Since <m>f(3)=5</m>, the maximum occurs at <m>(3,5)</m>.</p></example>
 <exercise><statement><p>Without differentiating, decide whether the turning point of <m>g(x)=2x^2-8x+1</m> is a maximum or minimum. Explain.</p></statement><answer><p>A minimum: the coefficient of <m>x^2</m> is positive.</p></answer></exercise>
 </section>
