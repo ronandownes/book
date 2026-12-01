@@ -1,17 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="jc-looking-at-numbers"><title>Looking at Numbers</title>
 <introduction>
-<p><em>How old were you when you first learned to count?</em></p>
-<p>Were you two years old? Three years old? Can you remember?</p>
-<p>If you would like, you could ask someone who knew you when you were very young. You can also make a guess. You do not have to share your answer.</p>
-<p>You probably learned to count before you could read or write. Someone may have taught you to say the words:</p>
+<p><em>Can you remember when you first learned to count?</em></p>
+<p>How old do you think you were? Two? Three? Perhaps you could ask someone who knew you when you were very young. Or you could simply make a guess.</p>
+<p>You probably couldn't read or write at the time, but you were already learning mathematics.</p>
+<p>You were learning to say words:</p>
 <p><em>One, two, three, four, five, six …</em></p>
-<p>Perhaps you counted your toys, your fingers or the steps on a staircase. At first, you may simply have learned the words in order. Later, you learned to connect those words to actual quantities.</p>
-<p>Did you begin counting at zero? Almost certainly not. Did you ever consider negative numbers? Probably not.</p>
-<p>Why would you need negative numbers to count your toys?</p>
-<p>There is an interesting connection between your own experience of learning mathematics and the history of mathematics itself. Counting objects is a natural starting point, but treating zero and negative numbers as numbers in their own right was a much greater challenge for many mathematicians. Some European mathematicians even regarded negative numbers as absurd.</p>
-<p>We will explore these ideas when we discover a reason to need them.</p>
-<p>For now, let us begin where you probably began, many years ago: <em>counting.</em></p>
+<p>You were learning to count things around you. You probably never even considered zero or negative numbers. Why would you?</p>
+<p>Interestingly, throughout the history of mathematics, many mathematicians also struggled to accept zero and negative numbers.</p>
+<p>In this chapter, we are going to learn to count again — but in some interesting and perhaps unfamiliar ways.</p>
+<p>We are going to play with numbers, discover patterns and investigate the relationships between numbers.</p>
+<p>We will discover multiples, look backwards from multiples to factors, and explore what happens when we have remainders.</p>
+<p>Of course, we are also going to meet prime numbers. But rather than beginning with a definition of a prime number, we will wait until we discover why we need one.</p>
+<p>For now, let us go back to where your mathematical journey probably began.</p>
+<p><em>Let's count!</em></p>
 </introduction>
 <section xml:id="looking-counting">
 <title>Counting objects</title>
