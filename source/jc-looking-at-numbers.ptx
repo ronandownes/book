@@ -10,20 +10,16 @@
 </introduction>
 <section xml:id="looking-counting">
 <title>Counting objects</title>
-<p>Here is a story about Carl Friedrich Gauss. His mother, Dorothea, is preparing soup and puts six potatoes on the table. Carl takes two and asks what comes next in the count. His mother helps him continue to six. He repeats the number words forwards and backwards. Later, he asks what comes after six.</p>
-<figure xml:id="figure-counting-potatoes">
-<caption>An imagined scene in Brunswick, Germany: Carl has picked up two of the six potatoes; four remain on the table.</caption>
-<image source="images/carl-counts-six-potatoes.svg"><description>A toddler holds two irregular potatoes while four more lie separately on the table. His mother is preparing soup in a modest kitchen and guiding their spoken count.</description></image>
-</figure>
-<p>This is counting with physical objects and spoken number words. The potatoes are things; “six” is a word Carl says. We did not need zero to count these potatoes: we counted what was there, from one to six. No written numerals are needed yet.</p>
-<p><em>Try it together.</em> Put six counters on a table. Touch one counter for each number word as you count from one to six. Move the counters around and count again. Then remove one counter at a time as you count backwards.</p>
-<p><em>About the story.</em> This scene is retold from M. B. W. Tent, <em>The Prince of Mathematics</em> (2005), pp. 4–5. Tent describes the conversations as reconstructions from historical reports. The potato memory comes before a later scene in which Carl is called three, so he may have been about two; the exact age is not stated.</p>
+<p>Put six counters on a table. Count them aloud, touching one counter as you say each number.</p>
+<p><em>One, two, three, four, five, six.</em></p>
+<p>Move the counters around and count them again. Does the number change?</p>
+<p>Now take away one counter at a time and count backwards. What happens when there are none left?</p>
 </section>
 <section xml:id="looking-numerals">
 <title>Writing numerals</title>
-<p>The potatoes are physical objects. The word “six” is spoken. The written numeral <m>6</m> represents the same number. These are different ways to express the same quantity.</p>
+<p>The counters are objects. The word “six” is spoken. The written numeral <m>6</m> represents the same number. These are different ways to express the same quantity.</p>
 <definition xml:id="definition-digit-and-numeral"><title>Digits and Numerals</title><statement><p>A <term>digit</term> is one of the ten symbols <m>0,1,2,3,4,5,6,7,8,9</m>. A <term>numeral</term> is a written way to represent a number, using one or more digits. For example, <m>6</m>, <m>12</m> and <m>405</m> are numerals.</p></statement></definition>
-<p>Now we need zero. The numeral <m>0</m> can represent an empty collection. It also lets us hold an empty place in a written number, as in <m>204</m>. Zero was not needed while Carl and his mother counted the potatoes that were there.</p>
+<p>Now we need zero. The numeral <m>0</m> can represent an empty collection. It also lets us hold an empty place in a written number, as in <m>204</m>. We need zero to tell us how many counters are left when we take them all away.</p>
 <p>We can learn to write numerals just as we learn to write letters. Practise each digit from a clear starting point and follow a consistent stroke direction. I cross my sevens to help distinguish <m>7</m> from <m>1</m>. Do you? The handwritten numeral <m>4</m> has common open-top and closed-top forms; both represent four.</p>
 <exercise xml:id="exercise-writing-numerals"><title>Practise Writing the Digits</title><statement><p>Write each digit from <m>0</m> to <m>9</m>. Say its name as you write it. Write a crossed <m>7</m> beside <m>1</m>, then compare the open-top and closed-top forms of <m>4</m>. Which forms do you use?</p></statement></exercise>
 </section>
