@@ -273,7 +273,10 @@
   for(const id of ["preface-values","preface-principles"]){
     const group=document.getElementById(id);
     if(!group)continue;
-    const links=[...group.querySelectorAll("a[href]")];
+    const links=[...group.querySelectorAll("a[href]")].filter(link=>{
+      const url=new URL(link.href,document.baseURI);
+      return url.origin===location.origin && url.pathname.endsWith("/chapter-glossary.html") && url.hash.startsWith("#glossary-");
+    });
     if(!links.length)continue;
     group.classList.add("wc-preface-grid");
     group.replaceChildren(...links.map(link=>{

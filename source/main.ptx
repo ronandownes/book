@@ -23,27 +23,9 @@
         <p>Welcome to Well Connected Maths.</p>
         <p>This book and its online resources are here to help you learn maths, enjoy learning it and make progress.</p>
         <p xml:id="preface-values-heading"><em>What matters to us</em></p>
-        <ul xml:id="preface-values">
-          <li xml:id="preface-care-value"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-care" visual="Care"/></p></li>
-          <li xml:id="preface-respect-value"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-respect" visual="Respect"/></p></li>
-          <li xml:id="preface-community-value"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-community" visual="Community"/></p></li>
-          <li xml:id="preface-fair-chance-value"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p></li>
-        </ul>
+        <p xml:id="preface-values"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p>
         <p xml:id="preface-principles-heading"><em>How learning works: choose a topic and explore it.</em></p>
-        <ul xml:id="preface-principles">
-          <li xml:id="preface-principle-problem-solving"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-problem-solving" visual="Solve problems"/></p></li>
-          <li xml:id="preface-principle-formative-assessment"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-formative-assessment" visual="Check what you know"/></p></li>
-          <li xml:id="preface-principle-immediate-feedback"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-immediate-feedback" visual="Get feedback right away"/></p></li>
-          <li xml:id="preface-principle-individuality"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-individuality" visual="Your learning path"/></p></li>
-          <li xml:id="preface-principle-language-accessibility"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-language-accessibility" visual="Clear language"/></p></li>
-          <li xml:id="preface-principle-learning-gradients"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-learning-gradients" visual="Small steps"/></p></li>
-          <li xml:id="preface-principle-scaffolding"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-scaffolding" visual="Help as you learn"/></p></li>
-          <li xml:id="preface-principle-low-floor-high-ceiling"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Start simply; go further"/></p></li>
-          <li xml:id="preface-principle-multimodal-learning"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-multimodal-learning" visual="Learn in different ways"/></p></li>
-          <li xml:id="preface-principle-digital-learning"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-digital-learning" visual="Use digital tools"/></p></li>
-          <li xml:id="preface-principle-resource-design"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-resource-design" visual="Resources made for learning"/></p></li>
-          <li xml:id="preface-principle-professional-oversight"><p><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-professional-oversight" visual="Teacher checks"/></p></li>
-        </ul>
+        <p xml:id="preface-principles"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-problem-solving" visual="Solve problems"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-formative-assessment" visual="Check what you know"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-immediate-feedback" visual="Get feedback right away"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-individuality" visual="Your learning path"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-language-accessibility" visual="Clear language"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-learning-gradients" visual="Small steps"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-scaffolding" visual="Help as you learn"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-low-floor-high-ceiling" visual="Start simply; go further"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-multimodal-learning" visual="Learn in different ways"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-digital-learning" visual="Use digital tools"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-resource-design" visual="Resources made for learning"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-professional-oversight" visual="Teacher checks"/></p>
         
       </preface>
     </frontmatter>

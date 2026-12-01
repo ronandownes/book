@@ -134,7 +134,13 @@
 .wc-preface-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.22rem;padding:.45rem .3rem;border:1px solid #87939d66;border-radius:.5rem;min-height:4rem;text-decoration:none!important;font-size:.88rem;line-height:1.2;color:inherit!important}
 .wc-preface-tile:hover,.wc-preface-tile:focus-visible{outline:2px solid #3478c8;outline-offset:2px}
 .wc-preface-icon{font-size:1.6rem;line-height:1;color:#3478c8;font-weight:600}
-#preface-values a:nth-child(1) .wc-preface-icon{color:#d84545}#preface-values a:nth-child(2) .wc-preface-icon{color:#3478c8}#preface-values a:nth-child(3) .wc-preface-icon{color:#329854}#preface-values a:nth-child(4) .wc-preface-icon{color:inherit}
+#preface-values a:nth-child(1) .wc-preface-icon{color:#E63329}
+#preface-values a:nth-child(2) .wc-preface-icon{color:#2D7DD2}
+#preface-values a:nth-child(3) .wc-preface-icon{color:#3FAE49}
+#preface-values a:nth-child(4) .wc-preface-icon{color:#1A1A1A}
+#preface-principles a:nth-child(3n + 1) .wc-preface-icon{color:#E63329}
+#preface-principles a:nth-child(3n + 2) .wc-preface-icon{color:#3FAE49}
+#preface-principles a:nth-child(3n) .wc-preface-icon{color:#2D7DD2}
 .frayer-full-entry{grid-column:1/-1;text-align:right;font-size:.85rem}
 
 /* Reusable, print-friendly glossary line art. */
