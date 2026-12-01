@@ -5,10 +5,40 @@
 <section xml:id="lc-ol-stationary-quadratics"><title>Recognise the Shape</title>
 <p>A quadratic <m>f(x)=ax^2+bx+c</m>, with <m>a\ne0</m>, has one turning point. If <m>a&gt;0</m>, the parabola opens upwards and its turning point is a minimum. If <m>a&lt;0</m>, it opens downwards and its turning point is a maximum.</p>
 <definition xml:id="quadratic-vertex-form"><title>Vertex Form</title><statement><p>The vertex form of a quadratic function is</p><me>f(x)=a(x-h)^2+k,\qquad a\ne0.</me><p>The vertex (turning point) is <m>(h,k)</m>. The axis of symmetry is <m>x=h</m>.</p></statement></definition>
-<figure xml:id="quadratic-vertex-interactive"><caption>Explore the vertex and concavity of a parabola.</caption>
-<interactive xml:id="quadratic-vertex-original-graph" iframe="https://runestone.academy/ns/books/published/applied-precalculus/fig_3_3_vertex_form-2-if.html" width="80%" aspect="1:1"/>
+<figure xml:id="quadratic-vertex-interactive"><caption>Move the vertex and change the shape of the parabola.</caption>
+<interactive xml:id="quadratic-vertex-graph" platform="jsxgraph" width="85%" aspect="1:1">
+<slate xml:id="quadratic-vertex-board" surface="jessiecode" axis="true" grid="true" boundingbox="-8,8,8,-8">
+a = slider([-6,-6.8], [2,-6.8], [-3,-0.5,3])
+  &lt;&lt; name:"a", snapWidth:0.1, precision:1, point1: &lt;&lt; frozen:true &gt;&gt;, point2: &lt;&lt; frozen:true &gt;&gt; &gt;&gt;;
+V = point(1,2) &lt;&lt; name:"Drag me", size:5, strokeColor:"#b91c1c", fillColor:"#dc2626", snapToGrid:true, snapSizeX:0.5, snapSizeY:0.5 &gt;&gt;;
+curve = functiongraph(function(x) {
+  return a.Value()*(x-V.X())^2+V.Y();
+}) &lt;&lt; strokeColor:"#2563eb", strokeWidth:3, highlight:false &gt;&gt;;
+equation = text(-7.3,7.2,function() {
+  h = trunc(V.X(),2);
+  k = trunc(V.Y(),2);
+  av = trunc(a.Value(),2);
+  middle = "x";
+  if (h &gt; 0) { middle = "x − "+h; }
+  if (h &lt; 0) { middle = "x + "+abs(h); }
+  tail = "";
+  if (k &gt; 0) { tail = " + "+k; }
+  if (k &lt; 0) { tail = " − "+abs(k); }
+  coefficient = ""+av;
+  if (av == 1) { coefficient = ""; }
+  if (av == -1) { coefficient = "−"; }
+  if (av == 0) { return "f(x) = "+k; }
+  return "f(x) = "+coefficient+"("+middle+")²"+tail;
+}) &lt;&lt; frozen:true, fontSize:18 &gt;&gt;;
+status = text(-7.3,6.1,function() {
+  if (a.Value() &gt; 0) { return "Concave up · Minimum"; }
+  if (a.Value() &lt; 0) { return "Concave down · Maximum"; }
+  return "Constant function · Not quadratic";
+}) &lt;&lt; frozen:true, fontSize:14 &gt;&gt;;
+</slate>
+<instructions><p>Drag the red vertex. Move the slider to vary <m>a</m>. Watch the equation and concavity change. Use the graph's navigation controls to adjust the view.</p></instructions>
+</interactive>
 </figure>
-<p><url href="https://runestone.academy/ns/books/published/applied-precalculus/fig_3_3_vertex_form-2.html" visual="Open the original interactive graph"/>. Original figure 3.3.2 from <url href="https://runestone.academy/ns/books/published/applied-precalculus/sec_3_3.html" visual="Applied Precalculus"/> by Erin Denette and Barbara Kaskosz, University of Rhode Island; embedded unchanged under <url href="https://creativecommons.org/licenses/by-nc-nd/4.0/" visual="CC BY-NC-ND 4.0"/>.</p>
 <exercise xml:id="task-quadratic-vertex"><title>Explore the Vertex and Concavity</title><introduction><p>Drag the vertex around the graph and move the slider for <m>a</m>. Observe how the equation changes.</p></introduction>
 <task><statement><p>Move the vertex to <m>(2,3)</m>. Set <m>a=1</m>. Write the equation.</p></statement><answer><p><m>f(x)=(x-2)^2+3</m>.</p></answer></task>
 <task><statement><p>Keep the vertex fixed and change <m>a</m> from positive to negative. What changes? What stays the same?</p></statement><answer><p>The parabola changes from concave up to concave down. The vertex and axis of symmetry stay the same.</p></answer></task>
