@@ -3,299 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Well Connected Maths by Ronan Downes: a connected mathematics book for Junior Cycle and Leaving Certificate. Read online or download the PDF.">
-  <meta name="theme-color" content="#f7f8f6">
-  <title>Well Connected Maths | Read online or download</title>
+  <meta name="description" content="Well Connected Maths by Ronan Downes. Open the Junior Cycle and Leaving Certificate book online or download the PDF.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Maths | Well Connected</title>
   <link rel="icon" href="well-connected-favicon.svg" type="image/svg+xml">
   <style>
-
-    :root {
-      color-scheme: light;
-      --ink: #1d2b34;
-      --muted: #596971;
-      --paper: #f7f8f6;
-      --white: #fff;
-      --blue: #246786;
-      --blue-deep: #174b68;
-      --red: #c83c3b;
-      --green: #378d4f;
-      --line: #dce4e6;
-      --soft-blue: #edf4f7;
-      --soft-red: #faf0f0;
-      --soft-green: #eff6f0;
-      --shadow: 0 12px 30px rgba(29, 43, 52, .12);
+    :root{color-scheme:light;--ink:#1d2b34;--muted:#596971;--blue:#174b68;--line:#dce4e6}
+    *{box-sizing:border-box}
+    body{margin:0;background:#fff;color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--blue);text-underline-offset:.2em}
+    a:focus-visible{outline:3px solid #c83c3b;outline-offset:5px}
+    .wrap{width:min(1080px,calc(100% - 2.5rem));margin-inline:auto}
+    .skip-link{position:absolute;left:1rem;top:-5rem;z-index:20;background:#fff;padding:.6rem .9rem}
+    .skip-link:focus{top:1rem}
+    .site-header{border-bottom:1px solid var(--line)}
+    .header-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:1.2rem}
+    .brand{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;color:var(--ink);font-weight:750;font-size:1.15rem;white-space:nowrap}
+    .brand img{width:34px;height:34px}
+    .main-nav{display:flex;align-items:center;gap:1.3rem}
+    .direction-link{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;text-decoration:none;font-weight:600}
+    .direction-link:hover{text-decoration:underline}
+    .arrow{display:block;width:1.1em;height:1.1em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .hero{display:grid;grid-template-columns:minmax(210px,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(2rem,7vw,5.5rem);padding:clamp(2rem,5vw,4.5rem) 0}
+    .book-figure{margin:0;justify-self:center;width:min(100%,290px)}
+    .cover-link{display:block;border-radius:4px}
+    .book-cover{display:block;width:100%;height:auto;border-radius:3px;box-shadow:0 12px 30px #1d2b3424}
+    .eyebrow{margin:0 0 .7rem;color:var(--muted);font-size:.9rem;font-weight:650}
+    h1{margin:0 0 .6rem;font:700 clamp(3rem,6.5vw,5rem)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-.04em}
+    .tagline{margin:0 0 .7rem;color:var(--blue);font:1.5rem/1.3 Georgia,"Times New Roman",serif}
+    .author{margin:0 0 1.8rem;color:var(--muted)}
+    .actions{display:flex;flex-wrap:wrap;gap:.7rem}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.65rem 1rem;border:1.5px solid var(--blue);border-radius:5px;font-weight:700;text-decoration:none}
+    .button-primary{background:var(--blue);color:#fff}
+    .button-primary:hover{background:#123a50}
+    .button-secondary{background:#fff}
+    .button-secondary:hover{background:#edf4f7}
+    .reader-note{max-width:39ch;margin:1.1rem 0 0;color:var(--muted)}
+    .topics{padding:1.3rem 0 2rem;border-top:1px solid var(--line)}
+    .topics h2{margin:0 0 .75rem;font-size:1rem;font-weight:650}
+    .topic-links{display:flex;flex-wrap:wrap;gap:.65rem 1.7rem}
+    .topic-links a{min-height:44px;display:inline-flex;align-items:center;font-size:1rem}
+    .site-footer{border-top:1px solid var(--line);padding:.8rem 0;color:var(--muted)}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .footer-inner p{margin:0;font-size:.9rem}
+    @media(max-width:700px){
+      .hero{grid-template-columns:1fr;gap:2rem;padding:2rem 0}
+      .book-figure{width:min(58vw,230px)}
+      .hero-copy{text-align:center}
+      .actions{justify-content:center}
+      .reader-note{margin-inline:auto}
+      .header-inner{flex-wrap:wrap;justify-content:center;gap:.2rem;padding:.65rem 0}
+      .main-nav{justify-content:space-between;width:100%;gap:.6rem}
+      .author{margin-bottom:1.3rem}
+      .topic-links{gap:.15rem 1.3rem}
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
-    }
-    a { color: var(--blue-deep); text-underline-offset: .18em; }
-    a:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
-    .skip-link {
-      position: absolute; left: 1rem; top: -5rem; z-index: 20;
-      background: var(--white); padding: .6rem .9rem; border-radius: .4rem;
-    }
-    .skip-link:focus { top: 1rem; }
-    .wrap { width: min(1080px, calc(100% - 2.25rem)); margin: 0 auto; }
-    .site-header { background: var(--white); border-bottom: 1px solid var(--line); }
-    .header-inner {
-      min-height: 64px; display: flex; align-items: center;
-      justify-content: space-between; gap: 1.25rem;
-    }
-    .brand {
-      display: inline-flex; align-items: center; gap: .6rem;
-      color: var(--ink); text-decoration: none; font-weight: 720; letter-spacing: -.02em;
-      font-size: 1.08rem; white-space: nowrap;
-    }
-    .brand img { width: 34px; height: 34px; }
-    .main-nav { display: flex; flex-wrap: wrap; gap: 1rem; }
-    .main-nav a { color: var(--muted); font-size: .9rem; text-decoration: none; }
-    .main-nav a:hover { color: var(--blue-deep); text-decoration: underline; }
-    .hero {
-      display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(220px, .8fr);
-      align-items: center; gap: clamp(1.5rem, 4vw, 3rem);
-      padding: clamp(2.2rem, 4.7vw, 3.8rem) 0 2rem;
-    }
-    .eyebrow {
-      margin: 0 0 .5rem; color: var(--blue); font-size: .76rem;
-      font-weight: 760; letter-spacing: .1em; text-transform: uppercase;
-    }
-    h1, h2, h3, p { margin-top: 0; }
-    h1 {
-      max-width: 14ch; margin-bottom: .35rem;
-      font: 700 clamp(2.35rem, 4.8vw, 3.9rem)/1.04 Georgia, "Times New Roman", serif;
-      letter-spacing: -.04em;
-    }
-    .tagline {
-      margin-bottom: .85rem; color: var(--blue-deep);
-      font: 1.4rem/1.2 Georgia, "Times New Roman", serif;
-    }
-    .hero-copy > p:not(.eyebrow):not(.tagline) {
-      max-width: 58ch; margin-bottom: .75rem; color: var(--muted); font-size: 1rem;
-    }
-    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin: 1.2rem 0 .65rem; }
-    .button {
-      display: inline-flex; min-height: 44px; align-items: center; justify-content: center;
-      border: 1.5px solid var(--blue); border-radius: .45rem; padding: .5rem .9rem;
-      font-weight: 700; text-align: center; text-decoration: none;
-      transition: transform .14s ease, box-shadow .14s ease, background-color .14s ease;
-    }
-    .button:hover { transform: translateY(-1px); box-shadow: 0 5px 14px rgba(29,43,52,.12); }
-    .button-primary { background: var(--blue); color: var(--white); }
-    .button-primary:hover { background: var(--blue-deep); color: var(--white); }
-    .button-secondary { background: var(--white); color: var(--blue-deep); }
-    .hero-note { margin: .55rem 0 0; color: var(--muted); font-size: .88rem; }
-    .book-figure { margin: 0; justify-self: center; width: min(100%, 250px); }
-    .book-cover {
-      display: block; width: 100%; height: auto; border-radius: .2rem;
-      box-shadow: var(--shadow);
-    }
-    figcaption { margin-top: .55rem; color: var(--muted); text-align: center; font-size: .82rem; }
-    .quick-facts {
-      display: flex; flex-wrap: wrap; align-items: center; gap: .45rem;
-      margin: 0 0 1.75rem;
-    }
-    .quick-facts div {
-      padding: .35rem .65rem; border: 1px solid var(--line); border-radius: 999px;
-      background: var(--white); color: var(--muted); font-size: .8rem; line-height: 1.35;
-    }
-    .quick-facts div + div { border-left: 1px solid var(--line); }
-    .quick-facts strong { color: var(--ink); font-size: inherit; }
-    .section { padding: clamp(2.25rem, 4vw, 3rem) 0; }
-    .section-white { background: var(--white); }
-    .section-heading { max-width: 680px; margin-bottom: 1.35rem; }
-    h2 {
-      margin-bottom: .45rem; font: 700 clamp(1.8rem, 3.2vw, 2.5rem)/1.12 Georgia, "Times New Roman", serif;
-      letter-spacing: -.025em;
-    }
-    .section-heading > p:last-child { margin-bottom: 0; color: var(--muted); font-size: .98rem; }
-    .approach-grid, .strand-grid, .format-grid {
-      display: grid; gap: .75rem;
-    }
-    .approach-grid { grid-template-columns: repeat(3, 1fr); }
-    .strand-grid { grid-template-columns: repeat(4, 1fr); }
-    .format-grid { grid-template-columns: repeat(2, 1fr); }
-    .card {
-      height: 100%; padding: 1rem; border: 1px solid var(--line); border-radius: .6rem;
-      background: var(--white); transition: border-color .14s ease, transform .14s ease;
-    }
-    .card:hover { border-color: #b9cbd1; transform: translateY(-1px); }
-    .approach-card:nth-child(1) { border-top: 3px solid var(--blue); }
-    .approach-card:nth-child(2) { border-top: 3px solid var(--red); }
-    .approach-card:nth-child(3) { border-top: 3px solid var(--green); }
-    .step {
-      display: inline-block; margin-bottom: .5rem; color: var(--muted);
-      font-size: .74rem; font-weight: 750; letter-spacing: .09em;
-    }
-    h3 { margin-bottom: .35rem; font-size: 1.05rem; line-height: 1.3; }
-    .card p { margin-bottom: 0; color: var(--muted); font-size: .94rem; line-height: 1.48; }
-    .strand-card { background: var(--soft-blue); border-color: #e2edf1; }
-    .strand-card:nth-child(2) { background: var(--soft-red); border-color: #f0dfdf; }
-    .strand-card:nth-child(3) { background: var(--soft-green); border-color: #deeadf; }
-    .strand-card:nth-child(4) { background: #f1f0f5; border-color: #e6e2ec; }
-    .strand-card h3 { color: var(--ink); }
-    .course-note { margin: .9rem 0 0; color: var(--muted); font-size: .9rem; }
-    .format-card { display: flex; flex-direction: column; align-items: flex-start; gap: .6rem; }
-    .format-card .button { margin-top: auto; }
-    .format-label {
-      display: inline-block; padding: .2rem .5rem; border-radius: 999px;
-      background: var(--soft-blue); color: var(--blue-deep); font-size: .72rem;
-      font-weight: 750; letter-spacing: .05em; text-transform: uppercase;
-    }
-    .format-card p { margin-bottom: .15rem; }
-    .format-card h3 { font: 700 1.3rem/1.2 Georgia, "Times New Roman", serif; }
-    .site-footer { padding: 1.25rem 0; background: #eaf0f1; color: var(--muted); font-size: .9rem; }
-    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1.5rem; }
-    .footer-inner p { margin: 0; }
-    @media (max-width: 780px) {
-      .hero { grid-template-columns: 1fr; gap: 1.2rem; }
-      .book-figure { width: min(52%, 210px); }
-      .strand-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 560px) {
-      .wrap { width: min(100% - 1.4rem, 1080px); }
-      .header-inner { align-items: flex-start; flex-direction: column; padding: .65rem 0; gap: .35rem; }
-      .main-nav { gap: .8rem; }
-      .hero { padding: 2rem 0 1.5rem; }
-      .book-figure { width: min(56%, 190px); }
-      .quick-facts { margin-bottom: 1.2rem; gap: .35rem; }
-      .quick-facts div { padding: .32rem .55rem; font-size: .76rem; }
-      .approach-grid, .strand-grid, .format-grid { grid-template-columns: 1fr; }
-      .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
-      .button { min-height: 44px; padding: .45rem .6rem; font-size: .91rem; }
-      .section { padding: 2rem 0; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; }
-    }
-  
+    @media(max-width:380px){.wrap{width:calc(100% - 1.5rem)}.actions{flex-direction:column}.main-nav{font-size:.9rem}}
+    @media print{.main-nav,.actions,.topics,.site-footer{display:none}.book-cover{box-shadow:none}.hero{padding:1rem 0}}
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="index.html">
-        <img src="external/four-dots.svg" alt="" width="38" height="38">
-        <span>Well Connected Maths</span>
+      <a class="brand" href="https://ronandownes.github.io/" aria-label="Well Connected, all resources">
+        <img src="external/four-dots.svg" alt="" width="34" height="34">
+        <span>Well Connected</span>
       </a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#approach">Approach</a>
-        <a href="#inside">Inside the book</a>
-        <a href="#formats">Read and download</a>
+      <nav class="main-nav" aria-label="Book navigation">
+        <a class="direction-link" href="https://ronandownes.github.io/">
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+          All resources
+        </a>
+        <a class="direction-link" href="mathematics-book.html">
+          Open book
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+        </a>
       </nav>
     </div>
   </header>
-
-  <main id="main">
-    <div class="wrap">
-      <section class="hero" aria-labelledby="book-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Junior Cycle · Leaving Certificate</p>
-          <h1 id="book-title">Well Connected Maths</h1>
-          <p class="tagline">Revisit. Connect. Extend.</p>
-          <p>
-            A mathematics book by Ronan Downes, built around a simple idea:
-            students learn by bringing earlier ideas back, seeing how they fit
-            together, and using them to reach new mathematics.
-          </p>
-          <div class="actions">
-            <a class="button button-primary" href="mathematics-book-3.html">Read the book online</a>
-            <a class="button button-secondary" href="downloads/well-connected-maths.pdf" download>Download the PDF</a>
-          </div>
-          <p class="hero-note">Use the online book for navigation and interactive activities, or keep the PDF for offline reading and printing.</p>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="book-title">
+      <figure class="book-figure">
+        <a class="cover-link" href="mathematics-book.html" aria-label="Open the Maths book">
+          <img class="book-cover" src="external/well-connected-maths-cover.webp" alt="Well Connected Maths, Revisit. Connect. Extend., by Ronan Downes" width="1024" height="1536" fetchpriority="high">
+        </a>
+      </figure>
+      <div class="hero-copy">
+        <p class="eyebrow">Junior Cycle · Leaving Certificate</p>
+        <h1 id="book-title">Maths</h1>
+        <p class="tagline">Revisit. Connect. Extend.</p>
+        <p class="author">Ronan Downes</p>
+        <div class="actions">
+          <a class="button button-primary" href="mathematics-book.html">
+            Open the online book
+            <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+          <a class="button button-secondary" href="downloads/well-connected-maths.pdf" download>Download PDF</a>
         </div>
-        <figure class="book-figure">
-          <img class="book-cover" src="external/well-connected-maths-cover.webp" alt="Front cover of Well Connected Maths, with the subtitle Revisit. Connect. Extend. and author Ronan Downes." width="1024" height="1536" fetchpriority="high">
-          <figcaption>The book cover</figcaption>
-        </figure>
-      </section>
-
-      <div class="quick-facts" aria-label="Book at a glance">
-        <div><strong>For students</strong>Build understanding step by step</div>
-        <div><strong>Connected learning</strong>Return to ideas and use them in new ways</div>
-        <div><strong>Two ways to read</strong>Online or in a downloadable PDF</div>
-      </div>
-    </div>
-
-    <section class="section section-white" id="approach">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">The learning cycle</p>
-          <h2>Maths makes sense when ideas connect</h2>
-          <p>The subtitle describes how the book works: earlier learning stays useful as students move into new topics and more demanding problems.</p>
-        </div>
-        <div class="approach-grid">
-          <article class="card approach-card">
-            <span class="step">01 · REVISIT</span>
-            <h3>Bring learning back</h3>
-            <p>Recall and strengthen ideas students have already met, so they are ready to use them again.</p>
-          </article>
-          <article class="card approach-card">
-            <span class="step">02 · CONNECT</span>
-            <h3>See the relationships</h3>
-            <p>Link mathematical ideas, representations and methods instead of treating every topic as a separate trick.</p>
-          </article>
-          <article class="card approach-card">
-            <span class="step">03 · EXTEND</span>
-            <h3>Go further</h3>
-            <p>Use what is known to investigate unfamiliar questions, explain reasoning and solve richer problems.</p>
-          </article>
-        </div>
+        <p class="reader-note">Choose a topic from the contents, search the book or explore an activity.</p>
       </div>
     </section>
-
-    <section class="section" id="inside">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">Inside the book</p>
-          <h2>Explore connected areas of mathematics</h2>
-          <p>Use the online contents and search to move through the course, return to a key idea or follow a connection to another topic.</p>
-        </div>
-        <div class="strand-grid">
-          <article class="card strand-card"><h3>Number</h3><p>Patterns, operations, factors, fractions, sequences and more.</p></article>
-          <article class="card strand-card"><h3>Algebra and Functions</h3><p>Build meaning for symbols, expressions, equations and functions.</p></article>
-          <article class="card strand-card"><h3>Geometry and Trigonometry</h3><p>Reason with shapes, measurement, diagrams and relationships.</p></article>
-          <article class="card strand-card"><h3>Statistics and Probability</h3><p>Make sense of data, chance and the evidence they provide.</p></article>
-        </div>
-        <p class="course-note">Junior Cycle and Leaving Certificate pathways are available through the book’s contents.</p>
-      </div>
-    </section>
-
-    <section class="section section-white" id="formats">
-      <div class="wrap">
-        <div class="section-heading">
-          <p class="eyebrow">Choose how to use it</p>
-          <h2>Read online or take the book with you</h2>
-          <p>Both editions come from the same book source. Choose the format that suits the lesson or the moment.</p>
-        </div>
-        <div class="format-grid">
-          <article class="card format-card">
-            <span class="format-label">Online edition</span>
-            <h3>Navigate and explore</h3>
-            <p>Read the complete book in your browser, use the contents and search, and work with the digital activities.</p>
-            <a class="button button-primary" href="mathematics-book-3.html">Open the online book</a>
-          </article>
-          <article class="card format-card">
-            <span class="format-label">PDF edition</span>
-            <h3>Read offline or print</h3>
-            <p>Download a copy for offline study, annotation or printing. The online edition remains available for interactive work.</p>
-            <a class="button button-secondary" href="downloads/well-connected-maths.pdf" download>Download Well Connected Maths</a>
-          </article>
-        </div>
-      </div>
+    <section class="topics" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Start with Junior Cycle</h2>
+      <nav class="topic-links" aria-label="Junior Cycle topics">
+        <a href="part-jc-number.html">Number</a>
+        <a href="part-jc-algebra.html">Algebra and functions</a>
+        <a href="part-jc-geometry.html">Geometry and trigonometry</a>
+        <a href="part-jc-statistics.html">Statistics and probability</a>
+      </nav>
+      <a class="direction-link" href="mathematics-book.html">All contents, including Leaving Certificate</a>
     </section>
   </main>
-
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p><strong>Well Connected Maths</strong> · Ronan Downes</p>
-      <p>Revisit. Connect. Extend.</p>
+      <a class="direction-link" href="https://ronandownes.github.io/">
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+        All resources
+      </a>
+      <p>Books, learning outcomes and teaching tools</p>
     </div>
   </footer>
 </body>

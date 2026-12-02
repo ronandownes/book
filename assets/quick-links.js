@@ -8,11 +8,22 @@
   const image=document.querySelector('img[src*="four-dots.svg"],img[src*="maths-logo.svg"],img[src*="brand-inline.svg"]');
   const target=(image&&(image.closest("a")||image))||document.querySelector("header .logo");
   const home=document.createElement("a");
-  home.className="wcm-trigger";home.dataset.wcmHome="true";home.href=base;
-  home.title="Well Connected home";home.setAttribute("aria-label","Well Connected home");
+  home.className="wcm-trigger";home.dataset.wcmHome="true";home.href=base+"book/";
+  home.title="Return to the Maths book cover";home.setAttribute("aria-label","Book cover, Maths");
   if(window.parent!==window)home.target="_top";
-  home.innerHTML='<svg viewBox="0 0 40 40" aria-hidden="true" width="29" height="29"><circle cx="7" cy="7" r="5.5" fill="#E63329"/><circle cx="33" cy="7" r="5.5" fill="#3FAE49"/><circle cx="7" cy="33" r="5.5" fill="#2D7DD2"/><circle cx="33" cy="33" r="5.5" fill="#1A1A1A" stroke="#aaa" stroke-width=".5"/><circle cx="20" cy="20" r="5.5" fill="#858585"/></svg><span>Well Connected</span>';
+  home.innerHTML='<svg viewBox="0 0 40 40" aria-hidden="true" width="29" height="29"><circle cx="7" cy="7" r="5.5" fill="#E63329"/><circle cx="33" cy="7" r="5.5" fill="#3FAE49"/><circle cx="7" cy="33" r="5.5" fill="#2D7DD2"/><circle cx="33" cy="33" r="5.5" fill="#1A1A1A" stroke="#aaa" stroke-width=".5"/><circle cx="20" cy="20" r="5.5" fill="#858585"/></svg><span>Book cover</span>';
   if(target)target.replaceWith(home);else{const head=document.querySelector("header,.sitehead,.topbar");if(head)head.prepend(home);else{home.classList.add("wcm-fallback");document.body.append(home);}}
+  const contents=document.querySelector(".ptx-banner-heading a, .ptx-banner .heading a");
+  if(contents){contents.href=base+"book/mathematics-book.html";contents.title="Maths contents";contents.setAttribute("aria-label","Maths contents");}
+  // The reader's Home control, where present, belongs to its contents.
+  document.querySelectorAll(".ptx-navbar a,.ptx-toolbar a").forEach(link=>{
+    const label=link.querySelector(".name");
+    if((label||link).textContent.trim()==="Home"){
+      link.href=base+"book/mathematics-book.html";
+      if(label)label.textContent="Contents";else link.textContent="Contents";
+      link.title="Book contents";link.setAttribute("aria-label","Book contents");
+    }
+  });
   const here="Well Connected Maths Book";
   const glossary=document.createElement("a");glossary.className="wcm-glossary";glossary.href=base+"book/chapter-glossary.html";glossary.textContent="Glossary";home.after(glossary);
   if(here==="Well Connected Maths Book"){const author=document.querySelector(".ptx-banner .byline,#masthead .byline,.ptx-masthead .byline");if(author){author.style.margin="0";author.style.whiteSpace="nowrap";author.style.fontSize=".85rem";const title=author.parentElement;if(title){title.style.display="flex";title.style.alignItems="baseline";title.style.flexWrap="wrap";title.style.columnGap="1rem";}}document.querySelectorAll(".ptx-navbar button,.ptx-navbar a,.ptx-toolbar button,.ptx-toolbar a").forEach(e=>{if(e.textContent.trim()==="F2")e.style.display="none";});}
