@@ -4,6 +4,13 @@
   <section xml:id="algebra-factorisation-intro">
     <title>Introduction</title>
     <introduction><p>To factorise an expression is to rewrite it as a product. Factorisation reverses expansion. A common factor can be taken outside brackets; other patterns require recognising how products expand.</p></introduction>
+    <paragraphs xml:id="quadratics-classroom"><title>Classroom slides: expand, factorise and graph</title>
+      <p><url href="https://ronandownes.github.io/apps/apps/quadratics-classroom/" visual="Open the classroom app full size"/> for classroom projection. Each set has six questions and an extension. Start with unit firsts, then unit lasts, unit diagonal and unit factor; continue with common factors and perfect squares. Switch between expansion and factorisation to recognise the same structure in both directions.</p>
+      <p><strong>Learning intention:</strong> use the distributive law with positive and negative terms, explain the four partial products, reverse the expansion and connect the factors to the graph's roots.</p>
+      <p>Use <em>Six questions</em> for whole-class practice. Select a question and choose <em>Graph &amp; working</em> for a live graph on the left and step-by-step algebra on the right. Drag the divider to change their widths. Positive and negative examples are paired from the beginning; each sign stays with its term.</p>
+      <figure xml:id="quadratics-classroom-figure"><caption>Six questions, one learning intention and an extension. Select a question to connect its factors, expanded expression and graph.</caption><interactive xml:id="quadratics-classroom-interactive" iframe="https://ronandownes.github.io/apps/apps/quadratics-classroom/" width="100%" aspect="3:5"/></figure>
+      <p>The graph illustrates the relationship; algebra using the distributive law establishes the identity. For the plotted function, roots are the values of <m>x</m> satisfying <m>f(x)=0</m>. In these classroom labels, <em>unit</em> refers to a coefficient of magnitude <m>1</m>. A <em>unit factor</em> is our label for a bracket whose two coefficients both have magnitude <m>1</m>, such as <m>x+1</m> or <m>x-1</m>.</p>
+    </paragraphs>
     <p><em>Common factors first.</em> Examine the terms for a common factor before attempting any other factorisation method. If a non-unit HCF exists, extract it first. For example, <m>24x^2+96x+90=6(4x^2+16x+15)=6(2x+3)(2x+5)</m>. Unless otherwise stated, our subsequent positive-integer trinomial investigations assume that the HCF of the coefficients is 1.</p>
     <p>For teachers: if <m>\gcd(a,b)=\gcd(c,d)=1</m>, the product <m>(ax+b)(cx+d)=Ax^2+Bx+C</m> has <m>\gcd(A,B,C)=1</m>. This is the primitive-polynomial form of Gauss's lemma. Removing common factors first therefore gives a mathematically consistent starting point in both directions.</p>
     <p>Always check a factorisation by expanding the result. A correct answer must reproduce every term of the original expression.</p>
@@ -223,3 +230,4 @@
     </exercise>
   </section>
 </chapter>
+
