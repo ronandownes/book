@@ -18,4 +18,76 @@
       <answer><p>Dividing by −2 reverses the inequality, so x&gt;−3.</p></answer>
     </exercise>
   </section>
+  <section xml:id="simultaneous-equations-chipper">
+    <title>Simultaneous Equations: Two Orders at the Chipper</title>
+    <introduction>
+      <p>Imagine two orders from the chipper down the road. Every burger has the same price, and every portion of chips has the same price. There are no meal discounts. The prices below are invented for our classroom, and we keep the same chipper and the same prices throughout.</p>
+    </introduction>
+    <example xml:id="example-chipper-compare-orders">
+      <title>What does the extra portion cost?</title>
+      <statement>
+        <p>Place the two pictured orders beside each other. What is the same? What is different? Can you find the price of one portion of chips, then the price of one burger?</p>
+        <figure xml:id="figure-simultaneous-chipper-orders">
+          <caption>Two orders have the same number of burgers and different numbers of portions of chips.</caption>
+          <image source="diagrams/simultaneous-chipper-orders" width="100%">
+            <shortdescription>Order 1 contains two burgers and two portions of chips and costs 18 euro. Order 2 contains two burgers and one portion of chips and costs 15 euro.</shortdescription>
+            <description><p>Two takeaway orders are shown side by side. Both contain two burgers, aligned in the top row. Order 1 has two portions of chips underneath and a total of 18 euro. Order 2 has one portion of chips underneath and a total of 15 euro.</p></description>
+          </image>
+        </figure>
+      </statement>
+      <solution>
+        <p>Both orders contain two burgers, so their burger costs are equal. Order 1 contains one extra portion of chips and costs <m>18-15=3</m> euro more. That extra portion therefore costs €3.</p>
+        <p>In Order 2, the chips account for €3 of the €15 total. The two burgers cost <m>15-3=12</m> euro, so one burger costs <m>12\div 2=6</m> euro. Check: Order 1 costs <m>2(6)+2(3)=18</m> euro.</p>
+      </solution>
+    </example>
+    <paragraphs xml:id="chipper-language-and-notation">
+      <title>Say it, picture it, write it</title>
+      <p>Our spoken explanation, the pictures and the equations express the same reasoning. Let <m>b</m> be the price of one burger in euro and <m>c</m> the price of one portion of chips in euro. These letters represent unit prices. The coefficient 2 in <m>2b</m> tells us that we are paying for two burgers.</p>
+      <me>2b+2c=18,\qquad 2b+c=15.</me>
+      <p>These are <term>simultaneous linear equations</term>: we seek prices that satisfy both equations together. One order alone allows several possible pairs of prices. The second order gives us new information about the same two unknowns.</p>
+      <p>Subtract the whole second equation from the first:</p>
+      <me>(2b+2c)-(2b+c)=18-15,\qquad c=3.</me>
+      <p>The equal burger costs subtract to zero. This is <term>elimination</term>. Replace <m>c</m> with 3 in the second equation: <m>2b+3=15</m>, so <m>2b=12</m> and <m>b=6</m>. Replacing an unknown with its known value is <term>substitution</term>.</p>
+    </paragraphs>
+    <example xml:id="example-chipper-scale-one">
+      <title>Make the burger numbers match</title>
+      <statement>
+        <p>At the same chipper, two burgers and three portions of chips cost €21. One burger and one portion of chips cost €9. How could you compare equal numbers of burgers?</p>
+      </statement>
+      <solution>
+        <p>Imagine buying two copies of the €9 order. Double both quantities and the total: two burgers and two portions of chips cost €18. Comparing this with the €21 order leaves one extra portion of chips for €3.</p>
+        <me>2b+3c=21,\qquad b+c=9.</me>
+        <p><term>Scaling</term> the second equation by 2 gives <m>2b+2c=18</m>. Subtract it from the first to obtain <m>c=3</m>. Then <m>b+3=9</m>, so <m>b=6</m>.</p>
+      </solution>
+    </example>
+    <example xml:id="example-chipper-scale-both">
+      <title>Scale both orders</title>
+      <statement>
+        <p>Three burgers and two portions of chips cost €24. Two burgers and one portion of chips cost €15. What equal number of burgers could you make?</p>
+      </statement>
+      <solution>
+        <p>Two copies of the first order contain six burgers and four portions of chips, costing €48. Three copies of the second contain six burgers and three portions of chips, costing €45.</p>
+        <me>2(3b+2c)=2(24),\qquad 3(2b+c)=3(15).</me>
+        <p>Now subtract <m>6b+3c=45</m> from <m>6b+4c=48</m>. Again, <m>c=3</m> and <m>b=6</m>. We changed the number of copies of each order; the unit prices stayed the same.</p>
+      </solution>
+    </example>
+    <paragraphs xml:id="chipper-independent-practice">
+      <title>Your turn</title>
+      <p>Use the order totals to establish the prices. Explain each elimination using this sentence stem: <q>I can eliminate the burger costs because …, leaving … .</q></p>
+    </paragraphs>
+    <exercise xml:id="exercise-chipper-matching-burgers">
+      <statement><p>Compare <m>3b+2c=24</m> and <m>3b+c=21</m>. Find both unit prices and check both totals.</p></statement>
+      <answer><p>Subtract to obtain <m>c=3</m>. Then <m>3b+3=21</m>, so <m>b=6</m>. Checks: <m>18+6=24</m> and <m>18+3=21</m>.</p></answer>
+    </exercise>
+    <exercise xml:id="exercise-chipper-scaling-one">
+      <statement><p>Compare <m>2b+3c=21</m> and <m>b+2c=12</m>. Scale one equation, then eliminate the burger costs.</p></statement>
+      <answer><p>Double the second equation to obtain <m>2b+4c=24</m>. Subtract the first: <m>c=3</m>. Then <m>b+6=12</m>, so <m>b=6</m>.</p></answer>
+    </exercise>
+    <exercise xml:id="exercise-chipper-scaling-both">
+      <statement><p>Compare <m>3b+2c=24</m> and <m>2b+3c=21</m>. Make six burgers in each equation, then find both prices.</p></statement>
+      <answer><p>Double the first and triple the second: <m>6b+4c=48</m> and <m>6b+9c=63</m>. Subtract to obtain <m>5c=15</m>, so <m>c=3</m>. Substitution gives <m>b=6</m>.</p></answer>
+    </exercise>
+    <p>Explore the pictures, language and notation in the <url href="https://ronandownes.github.io/apps/algebra/mathematical-literacy/index.html" visual="Mathematical Literacy app"/>.</p>
+  </section>
 </chapter>
+

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="550" viewBox="0 0 960 550" role="img" aria-labelledby="title description">
+  <title id="title">Compare two orders from the same chipper</title>
+  <desc id="description">Two takeaway orders side by side. Order 1 has two burgers and two portions of chips for 18 euro. Order 2 has two burgers and one portion of chips for 15 euro. Both pairs of burgers are aligned in the top row.</desc>
+  <defs>
+    <g id="burger" stroke="#67462d" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M5 31 C8 11 25 3 50 3 C75 3 92 11 95 31 Z" fill="#edb353"/>
+      <path d="M9 34 L91 34 L94 42 L6 42 Z" fill="#6c993c"/>
+      <path d="M8 42 L92 42 L90 50 L10 50 Z" fill="#bb4e33"/>
+      <path d="M10 50 L90 50 L90 59 L10 59 Z" fill="#70442e"/>
+      <path d="M10 58 L39 58 L51 65 L62 58 L90 58 L88 67 L12 67 Z" fill="#f1cc59"/>
+      <path d="M8 66 L92 66 Q90 78 79 78 L21 78 Q10 78 8 66 Z" fill="#edb353"/>
+      <g stroke="#fff2ca" stroke-width="3.5" stroke-linecap="round">
+        <path d="M27 18 l4 -2 M47 12 l4 1 M66 17 l4 2 M43 25 l4 -1 M78 27 l3 1"/>
+      </g>
+    </g>
+    <g id="chips" stroke-linejoin="round">
+      <g fill="#f2cb62" stroke="#b58730" stroke-width="2">
+        <path d="M14 50 L8 11 L19 9 L26 51 Z"/>
+        <path d="M25 51 L24 4 L36 4 L37 51 Z"/>
+        <path d="M37 50 L41 12 L53 13 L49 53 Z"/>
+        <path d="M50 54 L56 3 L68 5 L61 55 Z"/>
+        <path d="M62 54 L70 19 L81 22 L73 58 Z"/>
+      </g>
+      <path d="M7 39 Q44 52 82 39 L72 108 L18 108 Z" fill="#c75b3d" stroke="#803c2a" stroke-width="2.5"/>
+      <path d="M17 53 L24 99 M72 53 L66 99" fill="none" stroke="#df896d" stroke-width="3"/>
+      <path d="M34 65 Q44 61 54 65 L52 88 Q44 92 36 88 Z" fill="#fff2d6"/>
+    </g>
+  </defs>
+  <rect width="960" height="550" fill="#ffffff"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#203c42">
+    <g transform="translate(20 20)">
+      <rect x="0" y="0" width="440" height="510" rx="18" fill="#fbfaf4" stroke="#b9c9c7" stroke-width="2"/>
+      <path d="M19 0 H421 Q440 0 440 19 V73 H0 V19 Q0 0 19 0 Z" fill="#e8f0ed"/>
+      <text x="220" y="47" text-anchor="middle" font-size="29" font-weight="700">Order 1</text>
+      <use xlink:href="#burger" transform="translate(100 105) scale(1.05)"/>
+      <use xlink:href="#burger" transform="translate(235 105) scale(1.05)"/>
+      <text x="220" y="219" text-anchor="middle" font-size="23">2 burgers</text>
+      <use xlink:href="#chips" transform="translate(109 254)"/>
+      <use xlink:href="#chips" transform="translate(244 254)"/>
+      <text x="220" y="395" text-anchor="middle" font-size="23">2 portions of chips</text>
+      <path d="M28 427 H412" stroke="#b9c9c7" stroke-width="2"/>
+      <text x="32" y="479" font-size="23">Total</text>
+      <text x="407" y="481" text-anchor="end" font-size="39" font-weight="700">€18</text>
+    </g>
+    <g transform="translate(500 20)">
+      <rect x="0" y="0" width="440" height="510" rx="18" fill="#fbfaf4" stroke="#b9c9c7" stroke-width="2"/>
+      <path d="M19 0 H421 Q440 0 440 19 V73 H0 V19 Q0 0 19 0 Z" fill="#e8f0ed"/>
+      <text x="220" y="47" text-anchor="middle" font-size="29" font-weight="700">Order 2</text>
+      <use xlink:href="#burger" transform="translate(100 105) scale(1.05)"/>
+      <use xlink:href="#burger" transform="translate(235 105) scale(1.05)"/>
+      <text x="220" y="219" text-anchor="middle" font-size="23">2 burgers</text>
+      <use xlink:href="#chips" transform="translate(109 254)"/>
+      <text x="220" y="395" text-anchor="middle" font-size="23">1 portion of chips</text>
+      <path d="M28 427 H412" stroke="#b9c9c7" stroke-width="2"/>
+      <text x="32" y="479" font-size="23">Total</text>
+      <text x="407" y="481" text-anchor="end" font-size="39" font-weight="700">€15</text>
+    </g>
+  </g>
+</svg>
