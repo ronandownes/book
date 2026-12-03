@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="jc-second-year-practice">
+  <title>Second Year: Algebra, Proportion and Area</title>
+  <introduction>
+    <p>Work through the examples in order. Cover each answer, try it on paper, then uncover one line at a time. Check the step where your method first differs.</p>
+    <p><url href="https://ronandownes.github.io/apps/algebra/second-year-practice/" visual="Try the interactive Second Year practice in the same order"/>.</p>
+    <p><xref ref="jcsy-distribution"/> · <xref ref="jcsy-proportion"/> · <xref ref="jcsy-linear"/> · <xref ref="jcsy-modelling"/> · <xref ref="jcsy-measure"/> · <xref ref="jcsy-percentages"/></p>
+  </introduction>
+  <section xml:id="jcsy-distribution">
+    <title>Distribute, then reverse</title>
+    <objectives><ol><li><p>Multiply every term in a bracket. Take out a common factor to reverse the process.</p></li></ol></objectives>
+    <example>
+      <title>One monomial outside a bracket</title>
+      <p>In <m>5x(x-3)</m>, multiply both terms by <m>5x</m>.</p>
+      <figure><caption>One multiplier, two products.</caption>
+        <image source="diagrams/jcsy-distribution" width="72%">
+          <shortdescription>Two arrows connect 5x to x and to negative 3. The products are 5x squared and negative 15x.</shortdescription>
+        </image>
+      </figure>
+      <p><m>5x(x-3)=5x^2-15x</m>. Read the equality from right to left to factorise.</p>
+    </example>
+    <example>
+      <title>Two brackets: compare the methods</title>
+      <p>You can split the first bracket and distribute twice. This is worth doing to see why it works; the frame records the same four products without rewriting the second bracket twice.</p>
+      <me>(2x+3)(x-4)=2x(x-4)+3(x-4)=2x^2-8x+3x-12=2x^2-5x-12.</me>
+      <table><title>Frame for the same expansion</title><tabular>
+        <row header="yes"><cell></cell><cell><m>x</m></cell><cell><m>-4</m></cell></row>
+        <row><cell><m>2x</m></cell><cell><m>2x^2</m></cell><cell><m>-8x</m></cell></row>
+        <row><cell><m>3</m></cell><cell><m>3x</m></cell><cell><m>-12</m></cell></row>
+      </tabular></table>
+      <p>Check the middle: <m>-8x+3x=-5x</m>. To factorise <m>2x^2-5x-12</m>, find the two brackets that produce those four entries.</p>
+    </example>
+    <example>
+      <title>Take out the HCF first</title>
+      <p><m>10x^2+230x+600=10(x^2+23x+60)</m>. The HCF is <m>10</m>. The quadratic left behind has two unit starts. Find two numbers whose <em>sum</em> is <m>23</m> and whose product is <m>60</m>: <m>20</m> and <m>3</m>. So the factors are <m>10(x+20)(x+3)</m>.</p>
+      <p>With a unit diagonal, the middle may be a product plus or minus one: <m>(2x-1)(x+3)=2x^2+(6-1)x-3</m>.</p>
+    </example>
+  </section>
+  <section xml:id="jcsy-proportion">
+    <title>Proportions: four positions for the unknown</title>
+    <objectives><ol><li><p>Use equal diagonal products to find an unknown in any corner. Simplify only where it helps.</p></li></ol></objectives>
+    <p>A proportion is an equation between two ratios. In <m>\frac{a}{b}=\frac{c}{d}</m>, the diagonal products are equal: <m>ad=bc</m>. Multiply along the complete diagonal and divide by the number on the other diagonal.</p>
+    <table><title>Find the unknown in any corner</title><tabular>
+      <row header="yes"><cell>Unknown</cell><cell>Proportion</cell><cell>Equal diagonals</cell><cell>Answer</cell></row>
+      <row><cell>Top left</cell><cell><m>\frac{x}{6}=\frac{4}{8}</m></cell><cell><m>8x=6\cdot4</m></cell><cell><m>x=3</m></cell></row>
+      <row><cell>Top right</cell><cell><m>\frac{5}{10}=\frac{x}{14}</m></cell><cell><m>10x=5\cdot14</m></cell><cell><m>x=7</m></cell></row>
+      <row><cell>Bottom left</cell><cell><m>\frac{8}{x}=\frac{4}{9}</m></cell><cell><m>4x=8\cdot9</m></cell><cell><m>x=18</m></cell></row>
+      <row><cell>Bottom right</cell><cell><m>\frac{6}{9}=\frac{10}{x}</m></cell><cell><m>6x=9\cdot10</m></cell><cell><m>x=15</m></cell></row>
+    </tabular></table>
+    <example>
+      <title>Cancel 2 and 6 after forming the diagonal products</title>
+      <p>For <m>\frac{4x+5}{6}=\frac{7}{2}</m>, the diagonal products give <m>2(4x+5)=6\cdot7</m>. Divide both sides by <m>2</m> straight away.</p>
+      <me>4x+5=3\cdot7=21,\qquad 4x=16,\qquad x=4.</me>
+      <p>You can expand to <m>8x+10=42</m> instead. Same equation; cancelling lets you keep the arithmetic mental. Do not cancel the <m>4x</m> alone with the <m>6</m>: the numerator is a whole group.</p>
+    </example>
+  </section>
+  <section xml:id="jcsy-linear">
+    <title>Linear equations: choose the side for the unknown</title>
+    <objectives><ol><li><p>Distribute and simplify both sides before choosing where to collect the unknown.</p></li></ol></objectives>
+    <example>
+      <title>Distribute to postpone fractions</title>
+      <p>Start with <m>3(x-2)=10</m>. Dividing first is valid and gives <m>x-2=\frac{10}{3}</m>. Here, expand first to keep whole numbers until the last step.</p>
+      <me>3x-6=10,\qquad 3x=16,\qquad x=\frac{16}{3}.</me>
+    </example>
+    <example>
+      <title>Keep a positive coefficient</title>
+      <p>Expand <m>2(x+4)=3(x-2)</m> to give <m>2x+8=3x-6</m>. Keep the unknown on the right, where the larger coefficient is. Subtract <m>2x</m> from both sides, then add <m>6</m>.</p>
+      <me>8=x-6,\qquad 14=x.</me>
+      <p>“Change side, change sign” is shorthand for adding or subtracting the same term on both sides. A negative coefficient is valid; choosing a positive one often makes the arithmetic easier.</p>
+    </example>
+    <example>
+      <title>Collect like terms on each side first</title>
+      <p><m>-2(4-x)=6(x+2)+3x</m>. Distribute on both sides: <m>-8+2x=6x+12+3x</m>. Then simplify the right side before deciding where to put <m>x</m>.</p>
+      <me>-8+2x=9x+12,\qquad -20=7x,\qquad x=-\frac{20}{7}.</me>
+    </example>
+  </section>
+  <section xml:id="jcsy-modelling">
+    <title>One unknown for related quantities</title>
+    <objectives><ol><li><p>Name one unknown. Write every related quantity using that same letter.</p></li></ol></objectives>
+    <example>
+      <title>Two ages</title>
+      <p>Let <m>R</m> be Ronnie’s age. His father is 24 years older, so his age is <m>R+24</m>. Their total is 46.</p>
+      <me>R+(R+24)=46,\qquad 2R=22,\qquad R=11.</me>
+      <p>Ronnie is 11 and his father is 35. Check both the difference and the total.</p>
+    </example>
+    <example>
+      <title>Choose the smallest number</title>
+      <p>Three numbers add to 58. The second is 4 more than the first; the third is 8 more than the second.</p>
+      <table><title>Express all three numbers using the same unknown</title><tabular>
+        <row header="yes"><cell>First (smallest)</cell><cell>Second</cell><cell>Third</cell></row>
+        <row><cell><m>x</m></cell><cell><m>x+4</m></cell><cell><m>x+12</m></cell></row>
+      </tabular></table>
+      <me>x+(x+4)+(x+12)=58,\qquad 3x=42,\qquad x=14.</me>
+      <p>The numbers are 14, 18 and 26. Choosing the smallest first keeps the offsets positive.</p>
+    </example>
+    <example>
+      <title>Consecutive odd or even numbers</title>
+      <p>Two consecutive even numbers are two apart. So are two consecutive odd numbers. Use <m>x</m> and <m>x+2</m>, then check the parity.</p>
+      <p>Even example: <m>x+(x+2)=30</m> gives <m>14,16</m>. Odd example: <m>x+(x+2)=32</m> gives <m>15,17</m>. Three consecutive odd numbers with sum 45 are <m>13,15,17</m>: use <m>x,x+2,x+4</m>.</p>
+    </example>
+  </section>
+  <section xml:id="jcsy-measure">
+    <title>Circles, triangles and compound areas</title>
+    <objectives><ol><li><p>Pick the dimensions needed. Subtract any pieces that do not belong to the requested area.</p></li></ol></objectives>
+    <example>
+      <title>Find a radius or diameter from circumference</title>
+      <figure><caption>A radius goes from the centre to the edge. A diameter goes all the way across through the centre.</caption>
+        <image source="diagrams/jcsy-circle" width="67%"><shortdescription>A circle has a horizontal diameter through the marked centre and a vertical radius from the centre to the circle.</shortdescription></image>
+      </figure>
+      <p><m>C=\pi d=2\pi r</m> and <m>A=\pi r^2</m>. If <m>C=10\pi\,\mathrm{cm}</m>, divide by <m>\pi</m> to get <m>d=10\,\mathrm{cm}</m>. Halve to get <m>r=5\,\mathrm{cm}</m>. Then <m>A=25\pi\,\mathrm{cm}^2</m>.</p>
+    </example>
+    <example>
+      <title>Use the perpendicular height</title>
+      <figure><caption>Left: two perpendicular sides. Right: the dashed line is the height, not the sloping side.</caption>
+        <image source="diagrams/jcsy-triangles" width="94%"><shortdescription>A right triangle has base 6 cm and height 8 cm. A second triangle has base 16 m and a dashed perpendicular height of 7 m.</shortdescription></image>
+      </figure>
+      <p><m>A=\tfrac{1}{2} bh</m>. The areas are <m>\tfrac{1}{2}(6)(8)=24\,\mathrm{cm}^2</m> and <m>\tfrac{1}{2}(16)(7)=56\,\mathrm{m}^2</m>. No sloping side length is needed.</p>
+    </example>
+    <example>
+      <title>Garden: find the grass area</title>
+      <figure><caption>Subtract the patio, doghouse footprint and flower bed from the whole rectangular garden.</caption>
+        <image source="diagrams/jcsy-garden" width="96%"><shortdescription>Plan of a 40 by 25 foot garden. The patio is 12 by 5 feet, the doghouse is 6 by 4 feet, and the flower bed is 10 by 3 feet. The three regions do not overlap.</shortdescription></image>
+      </figure>
+      <p>Grass in square feet: <m>40\cdot25-12\cdot5-6\cdot4-10\cdot3=886\,\mathrm{ft}^2</m>. Then convert the area, keeping the squared units straight.</p>
+      <me>\frac{x\,\mathrm{m}^2}{886\,\mathrm{ft}^2}=\frac{0.09290304\,\mathrm{m}^2}{1\,\mathrm{ft}^2},\qquad x\approx82.31.</me>
+      <p>So approximately <m>82.31\,\mathrm{m}^2</m> needs fertiliser. The area conversion is <m>0.3048^2</m>, not just <m>0.3048</m>.</p>
+    </example>
+  </section>
+  <section xml:id="jcsy-percentages">
+    <title>Percentage change and compound interest</title>
+    <objectives><ol><li><p>Distinguish a euro amount from a percentage rate. Apply the same multiplier once per year.</p></li></ol></objectives>
+    <example>
+      <title>Discount: amount, new price and rate</title>
+      <p>A €40 coat is reduced by 17%. The discount amount is <m>40(0.17)=6.80</m> euro and the new price is <m>40(0.83)=33.20</m> euro. These are amounts. A percentage discount compares the change with the <em>original</em> price.</p>
+      <p>Runners fall from €140 to €93.80. <m>93.80/140=0.67</m>, so the sale price is 67% of the original and the discount is 33%. To find a markup rate, compare the increase with the original cost in exactly the same way.</p>
+    </example>
+    <example>
+      <title>One year first; then use a power</title>
+      <p>At 12% a year, €100 becomes <m>100(1.12)=112</m> after one year. Multiply the <em>new balance</em> by 1.12 again in year two: <m>100(1.12)^2=125.44</m>. The interest earned is <m>125.44-100=25.44</m> euro.</p>
+      <table><title>One multiplication for each year</title><tabular>
+        <row header="yes"><cell>Annual rate</cell><cell>Multiplier</cell><cell>Balance after 2 years on €100</cell><cell>Balance after 3 years on €100</cell></row>
+        <row><cell>12%</cell><cell><m>1.12</m></cell><cell>€125.44</cell><cell>€140.49</cell></row>
+        <row><cell>15%</cell><cell><m>1.15</m></cell><cell>€132.25</cell><cell>€152.09</cell></row>
+        <row><cell>17%</cell><cell><m>1.17</m></cell><cell>€136.89</cell><cell>€160.16</cell></row>
+      </tabular></table>
+      <p>At 3.2%, use <m>1+0.032=1.032</m>. For <m>n</m> years use <m>A=P(1.032)^n</m>. Keep the full result until you round the final amount to cents.</p>
+    </example>
+  </section>
+</chapter>

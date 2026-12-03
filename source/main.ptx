@@ -22,6 +22,7 @@
         <title>Preface</title>
         <p>Welcome to Well Connected Maths.</p>
         <p>This book and its online resources are here to help you learn maths, enjoy learning it and make progress.</p>
+        <p>Start here for <xref ref="jc-second-year-practice" text="title"/>.</p>
         <p xml:id="preface-values-heading"><em>What matters to us</em></p>
         <p xml:id="preface-values"><url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-care" visual="Care"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-respect" visual="Respect"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-community" visual="Community"/> · <url href="https://ronandownes.github.io/book/chapter-glossary.html#glossary-equality-of-opportunity" visual="A fair chance for everyone"/></p>
         <p xml:id="preface-principles-heading"><em>How learning works: choose a topic and explore it.</em></p>
@@ -132,6 +133,7 @@
     <p>Begin with a mathematical question worth exploring. Define the problem, make assumptions where necessary, break it into manageable parts, and use mathematical reasoning to investigate possible solutions. Interpret the result in its original context and communicate the choices made along the way.</p>
     <p>A strong investigation records not only an answer but also the reasoning, representations, difficulties and refinements that led to it.</p>
   </chapter>
+      <xi:include href="./jc-second-year-practice.ptx" />
     </part>
 
 <part xml:id="part-jc-statistics">

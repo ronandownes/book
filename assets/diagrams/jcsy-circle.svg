@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 395 190" role="img" aria-labelledby="title">
+  <title id="title">Radius and diameter of a circle</title>
+  <rect x="1" y="1" width="393" height="188" rx="12" fill="#f3f8fa"/>
+  <circle cx="194" cy="93" r="67" fill="#fff" stroke="#18374a" stroke-width="2.5"/>
+  <path d="M127 93H261M194 93V26" stroke="#17627b" stroke-width="2.6"/>
+  <circle cx="194" cy="93" r="3.6" fill="#18374a"/>
+  <g fill="#18374a" font-family="sans-serif" font-size="16"><text x="210" y="62">radius r</text><text x="205" y="114">centre</text><text x="145" y="179">diameter d</text></g>
+  <path d="M127 148V160 M127 153H261 M261 148V160" stroke="#17627b" stroke-width="1.6"/>
+</svg>

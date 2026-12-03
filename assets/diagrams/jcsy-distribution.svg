@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 146" role="img" aria-labelledby="title">
+  <title id="title">Distribute 5x to x and negative 3</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#17627b"/></marker></defs>
+  <rect x="1" y="1" width="418" height="144" rx="12" fill="#f3f8fa"/>
+  <g fill="#18374a" font-family="sans-serif" font-size="25" text-anchor="middle">
+    <text x="202" y="31">5x (x − 3)</text><text x="112" y="95">5x × x</text><text x="305" y="95">5x × (−3)</text>
+    <text x="112" y="128">5x²</text><text x="305" y="128">−15x</text>
+  </g>
+  <g fill="none" stroke="#17627b" stroke-width="2.2" marker-end="url(#arrow)">
+    <path d="M157 39 Q132 46 112 69"/><path d="M157 39 Q250 42 303 69"/>
+  </g>
+</svg>
