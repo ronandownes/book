@@ -135,10 +135,10 @@
                         return (-b.Value()+sqrt(disc()))/(2*a.Value());
                       };
                       fGraph = functiongraph(f) &lt;&lt; strokeColor:"#334155", strokeWidth:3 &gt;&gt;;
-                      yCut = point([0, function() { return c.Value(); }]) &lt;&lt; name:"y-intercept", fixed:true, size:4, fillColor:"#2563eb", strokeColor:"#1d4ed8", label: &lt;&lt; offset:[9,-13] &gt;&gt; &gt;&gt;;
-                      root1 = point([firstRootX, 0]) &lt;&lt; name:"root", fixed:true, size:4, fillColor:"#168343", strokeColor:"#166534", visible:function() { if (a.Value() == 0) { if (b.Value() == 0) { return false; } return true; } return disc() &gt;= 0; }, label: &lt;&lt; offset:[-22,-15] &gt;&gt; &gt;&gt;;
-                      root2 = point([secondRootX, 0]) &lt;&lt; name:"root", fixed:true, size:4, fillColor:"#168343", strokeColor:"#166534", visible:function() { if (a.Value() == 0) { return false; } return disc() &gt; 0; }, label: &lt;&lt; offset:[9,-15] &gt;&gt; &gt;&gt;;
-                      turning = point([turnX, function() { return f(turnX()); }]) &lt;&lt; name:"turning point", fixed:true, size:4, fillColor:"#dc2626", strokeColor:"#b91c1c", visible:function() { if (a.Value() == 0) { return false; } return true; }, label: &lt;&lt; offset:[-65,-15] &gt;&gt; &gt;&gt;;
+                      yCut = point(0, function() { return c.Value(); }) &lt;&lt; name:"y-intercept", fixed:true, size:4, fillColor:"#2563eb", strokeColor:"#1d4ed8", label: &lt;&lt; offset:[9,-13] &gt;&gt; &gt;&gt;;
+                      root1 = point(firstRootX, 0) &lt;&lt; name:"root", fixed:true, size:4, fillColor:"#168343", strokeColor:"#166534", visible:function() { if (a.Value() == 0) { if (b.Value() == 0) { return false; } return true; } return disc() &gt;= 0; }, label: &lt;&lt; offset:[-22,-15] &gt;&gt; &gt;&gt;;
+                      root2 = point(secondRootX, 0) &lt;&lt; name:"root", fixed:true, size:4, fillColor:"#168343", strokeColor:"#166534", visible:function() { if (a.Value() == 0) { return false; } return disc() &gt; 0; }, label: &lt;&lt; offset:[9,-15] &gt;&gt; &gt;&gt;;
+                      turning = point(turnX, function() { return f(turnX()); }) &lt;&lt; name:"turning point", fixed:true, size:4, fillColor:"#dc2626", strokeColor:"#b91c1c", visible:function() { if (a.Value() == 0) { return false; } return true; }, label: &lt;&lt; offset:[-65,-15] &gt;&gt; &gt;&gt;;
                     </slate>
                     <instructions><p><em>Predict:</em> If you increase <m>c</m> from <m>-3</m> to <m>-1</m>, which marked points move and how? Then move the slider and explain what you see.</p></instructions>
                   </interactive>
