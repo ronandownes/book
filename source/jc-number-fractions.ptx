@@ -13,6 +13,12 @@
     <p>Every rational number is <m>\frac{a}{b}</m> for integers <m>a,b</m>, where <m>b\ne0</m>. Dividing a whole into equal parts explains why <m>\frac{2}{3}=\frac{4}{6}</m>.</p>
     <p>To add fractions, use a common denominator. To multiply fractions, multiply numerators and denominators, then simplify where possible.</p>
   </section>
+  <section xml:id="add-with-fraction-strips">
+    <title>Add Fractions With Strips</title>
+    <p><url href="https://ronandownes.github.io/apps/number/fraction-strips/" visual="Open the interactive fraction strips"/>. The strips all show the same-sized whole.</p>
+    <p>Predict <m>\frac12+\frac13</m>. Is <m>\frac25</m> possible? Compare it with the half you started with. Then partition both strips into sixths and explain why <m>\frac36+\frac26=\frac56</m>.</p>
+    <p><em>Try independently:</em> calculate <m>\frac12+\frac15</m> on paper. Explain your choice of denominator before revealing the answer in the app.</p>
+  </section>
   <section xml:id="fractions-practice">
     <title>Worked Example and Practice</title>
     <example xml:id="example-fractions">
