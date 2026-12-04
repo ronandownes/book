@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="470" viewBox="0 0 680 470" role="img" aria-labelledby="graph-title graph-desc">
+  <title id="graph-title">Two upward-opening parabolas with the same leading coefficient</title>
+  <desc id="graph-desc">The solid curve y equals six x squared plus twenty-one x and the dashed curve y equals six x squared plus eleven x plus seventeen meet at x equals 1.7 and y equals 53.04. Before x equals 1.7 the dashed curve is above the solid curve. After x equals 1.7 the solid curve is above the dashed curve.</desc>
+  <rect width="680" height="470" fill="white"/>
+  <g stroke="#d8e0e8" stroke-width="1">
+    <path d="M 85 348 H 618"/>
+    <path d="M 85 286 H 618"/>
+    <path d="M 85 224 H 618"/>
+    <path d="M 85 162 H 618"/>
+    <path d="M 85 100 H 618"/>
+    <path d="M 187.5 100 V 410"/>
+    <path d="M 290 100 V 410"/>
+    <path d="M 392.5 100 V 410"/>
+    <path d="M 495 100 V 410"/>
+    <path d="M 597.5 100 V 410"/>
+  </g>
+  <g stroke="#1e293b" stroke-width="2" fill="none">
+    <path d="M 85 94 V 410 H 625"/>
+    <path d="M 80 101 L 85 94 L 90 101 M 617 405 L 625 410 L 617 415"/>
+  </g>
+  <g font-family="sans-serif" font-size="16" fill="#172334">
+    <text x="635" y="415" font-style="italic">x</text>
+    <text x="76" y="87" font-style="italic">y</text>
+    <text x="76" y="430" text-anchor="end">0</text>
+    <text x="73" y="354" text-anchor="end">20</text>
+    <text x="73" y="292" text-anchor="end">40</text>
+    <text x="73" y="230" text-anchor="end">60</text>
+    <text x="73" y="168" text-anchor="end">80</text>
+    <text x="73" y="106" text-anchor="end">100</text>
+    <text x="187.5" y="434" text-anchor="middle">0.5</text>
+    <text x="290" y="434" text-anchor="middle">1</text>
+    <text x="392.5" y="434" text-anchor="middle">1.5</text>
+    <text x="495" y="434" text-anchor="middle">2</text>
+    <text x="597.5" y="434" text-anchor="middle">2.5</text>
+    <text x="142" y="35" fill="#174c8f">y = 6x² + 21x</text>
+    <text x="342" y="35" fill="#9a3e18">y = 6x² + 11x + 17</text>
+  </g>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M 90 29 H 131 M 85 410 Q 351.5 325.37 618 115.00400000000002" stroke="#174c8f"/>
+    <path d="M 290 29 H 331 M 85 357.3 Q 351.5 312.97 618 142.904" stroke="#9a3e18" stroke-dasharray="9 6"/>
+  </g>
+  <path d="M 433.5 245.576 V 410" fill="none" stroke="#475569" stroke-width="2" stroke-dasharray="3 5"/>
+  <path d="M 426.5 238.576 l -17 -24 h -39" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="366.5" y="219.576" text-anchor="end" font-family="sans-serif" font-size="17" font-weight="bold" fill="#172334">(1.7, 53.04)</text>
+  <circle cx="433.5" cy="245.576" r="6" fill="#172334" stroke="white" stroke-width="2"/>
+</svg>
