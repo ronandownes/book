@@ -89,5 +89,40 @@
     </exercise>
     <p>Explore the pictures, language and notation in the <url href="https://ronandownes.github.io/apps/algebra/mathematical-literacy/index.html" visual="Mathematical Literacy app"/>.</p>
   </section>
+  <section xml:id="same-leading-coefficient-intersections">
+    <title>Can We Subtract the Same Quadratic Term?</title>
+    <p>Yes. Subtract the same expression from <em>both</em> sides. You can add it back to recover the original equation, so no solutions are lost or gained. This is subtraction, not division by <m>x^2</m>.</p>
+    <example xml:id="example-common-quadratic-term">
+      <title>Two parabolas, one solution</title>
+      <statement><p>Solve <m>3x(2x+7)=6x^2+11x+17</m>. What does your solution tell you about the two graphs?</p></statement>
+      <solution>
+        <me>6x^2+21x=6x^2+11x+17</me>
+        <p>Expand the left-hand side.</p>
+        <me>21x=11x+17</me>
+        <p>Subtract <m>6x^2</m> from both sides.</p>
+        <me>10x=17</me>
+        <p>Subtract <m>11x</m> from both sides. Then divide both sides by 10.</p>
+        <me>\boxed{x=\frac{17}{10}}</me>
+        <p>Check: when <m>x=1.7</m>, both original expressions equal <m>53.04</m>. The two curves meet at <m>(1.7,53.04)</m>.</p>
+      </solution>
+    </example>
+    <figure xml:id="figure-common-quadratic-term">
+      <caption>Both graphs open upwards. The solid curve is the expanded left-hand side; the dashed curve is the right-hand side. Their vertical difference (solid minus dashed) is <m>10x-17</m>, which is zero at exactly one value of <m>x</m>.</caption>
+      <image source="diagrams/same-leading-coefficient-intersection" width="95%">
+        <shortdescription>Two upward-opening parabolas meet at (1.7, 53.04).</shortdescription>
+        <description><p>The solid curve is <m>y=6x^2+21x</m> and the dashed curve is <m>y=6x^2+11x+17</m>. The solid curve is below the dashed curve to the left of the intersection, and above it to the right. A dotted guide joins the intersection to <m>x=1.7</m> on the horizontal axis.</p></description>
+      </image>
+    </figure>
+    <paragraphs xml:id="same-concavity-not-same-coefficient">
+      <title>Same concavity is not the same coefficient</title>
+      <p>The sign of the coefficient of <m>x^2</m> tells you which way the parabola opens: positive means upwards and negative means downwards. To eliminate the squared term by subtraction, the two coefficients must be <em>equal</em>, not just have the same sign.</p>
+      <p><em>Equal coefficients:</em> after subtraction, there is one intersection if the remaining equation is linear with a nonzero coefficient of <m>x</m>. There are no intersections if the graphs differ by a nonzero constant. If the graphs are identical, every point on either graph is shared.</p>
+      <p><em>Different coefficients:</em> the remaining equation is quadratic and may have zero, one or two real solutions. Even two upward-opening parabolas can meet twice: <m>y=x^2</m> and <m>y=2x^2-1</m> meet at <m>x=-1</m> and <m>x=1</m>.</p>
+    </paragraphs>
+    <exercise xml:id="exercise-parabola-intersection-count">
+      <statement><p>Compare <m>y=x^2</m> with each downward-opening graph in turn: <m>y=-x^2-2</m>, <m>y=-x^2</m> and <m>y=-x^2+2</m>. Sketch the pairs and use algebra to check how many points they share.</p></statement>
+      <answer><p>Equating the heights gives <m>x^2=-1</m>, <m>x^2=0</m> and <m>x^2=1</m>, respectively: no intersection, one intersection where the curves touch at the origin, and two intersections.</p></answer>
+    </exercise>
+  </section>
 </chapter>
 
