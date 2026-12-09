@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project ptx-version="2" site="site" stage="output/stage">
   <targets>
-    <target name="web" format="html" deploy-dir=".">
+    <target name="web" format="html" xsl="web.xsl" deploy-dir=".">
       <stringparams html.css.extra="external/custom-styles.css"/>
     </target>
     <target name="print-latex" format="latex" output-dir="print-latex" output-filename="main.tex"/>
