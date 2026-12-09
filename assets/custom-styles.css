@@ -407,3 +407,10 @@
   #preface-principles { grid-template-columns: 1fr; }
 }
 
+
+/* The native Contents button adds .visible when the reader opens the menu. */
+@media screen and (scripting: enabled) {
+  #ptx-sidebar:not(.visible) {
+    display: none;
+  }
+}
