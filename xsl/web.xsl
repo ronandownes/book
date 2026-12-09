@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:import href="core/pretext-html.xsl"/>
+
+  <!-- The counting app reports its content height as pupils change modes and open controls. -->
+  <xsl:template match="interactive[@xml:id='looking-counting-app']" mode="iframe-interactive">
+    <xsl:apply-imports/>
+    <script>
+      (() => {
+        const frame = document.currentScript.parentElement.querySelector("iframe");
+        const origin = new URL(frame.src).origin;
+        window.addEventListener("message", (event) => {
+          if (event.origin !== origin || event.source !== frame.contentWindow) return;
+          const size = event.data;
+          if (size?.type !== "wcm-count-height" || !Number.isFinite(size.height) || size.height &lt; 1) return;
+          frame.style.height = Math.ceil(size.height) + "px";
+        });
+      })();
+    </script>
+  </xsl:template>
+
   <!-- The part summary emits its permalink immediately after the chapter links. -->
   <xsl:template match="part[@xml:id='part-jc-statistics' or @xml:id='part-lc-ol-statistics' or @xml:id='part-lc-hl-statistics']" mode="permalink">
     <div id="local-rainfall" class="rainfall-activity">

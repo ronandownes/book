@@ -14,6 +14,15 @@
 <p><em>One, two, three, four, five, six.</em></p>
 <p>Move the counters around and count them again. Does the number change?</p>
 <p>Now take away one counter at a time and count backwards. What happens when there are none left?</p>
+<figure xml:id="looking-counting-potatoes">
+  <caption>Count the potatoes, choose <em>Rearrange</em> and check your total.</caption>
+  <interactive xml:id="looking-counting-app"
+               iframe="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap&amp;embed=1"
+               width="100%" aspect="4:5" resize-behavior="responsive">
+    <shortdescription>Count them. Tap six potatoes to count forwards and back to one.</shortdescription>
+  </interactive>
+</figure>
+<p><url href="https://ronandownes.github.io/apps/number/count-them/?theme=allotment&amp;scene=potato&amp;count=6&amp;mode=tap" visual="ronandownes.github.io/apps/number/count-them/">Open Count them on its own</url></p>
 </section>
 <section xml:id="looking-numerals">
 <title>Writing numerals</title>
